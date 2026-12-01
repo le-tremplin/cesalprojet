@@ -70,6 +70,26 @@ def main():
     zones["bar-du-restaurant-rdc-haut"] = bar
     zones["restaurant-rdc-haut"] = resto.difference(bar.buffer(0.01))
 
+    # --- RDC bas : local technique 6 (soufflage) = compartiment sud du local de rangement (cloisons du DXF)
+    cvb = c.Conv(ezdxf.readfile(RACINE / "plans" / "cad" / "rdc-bas.dxf"))
+    mb = cvb.murs()
+    px = lambda X, Y: ((X / c.ECHELLE) + cvb.x0, cvb.y1 - Y / c.ECHELLE)
+    mb_ = json.loads((RACINE / "plans" / "rdc-bas.salles.json").read_text(encoding="utf-8"))
+    sr = next(x for x in mb_["salles"] if x["nom"] == "Local de rangement")
+    rang = Polygon([px(a, b) for a, b in sr["contour"]]).buffer(0)          # zone complète du plan (44 m²)
+    (ax, ay), (bx, by) = px(100, 1725), px(340, 1845)                         # compartiment sud, entre cloisons
+    lt6 = rang.intersection(box(min(ax, bx), min(ay, by), max(ax, bx), max(ay, by)))
+    zones_b = {"local-techn-6": lt6, "local-de-rangement-rdc-bas": rang.difference(lt6.buffer(0.02))}
+    for i, g in zones_b.items():
+        if isinstance(g, MultiPolygon):
+            g = max(g.geoms, key=lambda q: q.area)
+        g = g.simplify(0.03)
+        loc[i]["forme"] = {"type": "poly", "points": [[round(a, 1), round(b, 1)] for a, b in (cvb.P(*q) for q in list(g.exterior.coords)[:-1])]}
+        loc[i]["surface"] = f"{g.area:.1f} m²".replace(".", ",")
+        loc[i]["contour_fixe"] = True
+        loc[i]["remarques"] = (loc[i].get("remarques") or "").replace("Contour recalé automatiquement : à vérifier en mode édition.", "").strip()
+        print(f"{i:34s} {g.area:6.1f} m²")
+
     for i, g in zones.items():
         if i not in loc:
             print("absent :", i)

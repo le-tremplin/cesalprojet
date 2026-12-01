@@ -2897,12 +2897,6 @@
    "date_prise": "2026-11-27"
   },
   {
-   "fichier": "photos/actuel--escalier-vers-rdc-haut-entre-futur-cinema-et-futur-atelier-dart.webp",
-   "categorie": "existant",
-   "legende": "Escalier vers le RDC haut, entre le futur cinéma et le futur atelier d'art",
-   "date_prise": "2026-11-27"
-  },
-  {
    "fichier": "photos/futur-interieur--atelier-art.webp",
    "categorie": "futur",
    "legende": "Atelier art : ambiance intérieure (projet)",
@@ -3033,12 +3027,26 @@
    "categorie": "futur",
    "legende": "Proue : rendu réaliste (projet)",
    "date_prise": null
+  }
+ ],
+ "escalier-rdc-haut-4": [
+  {
+   "fichier": "photos/actuel--rdc-haut-escalier-au-niveau-de-l-du-centre-du-bati.webp",
+   "categorie": "existant",
+   "legende": "Escalier au centre du bâtiment, RDC haut",
+   "date_prise": "2026-11-27"
   },
   {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue intérieure du RDC haut (projet)",
-   "date_prise": null
+   "fichier": "photos/actuel--escalier-vers-rdc-haut-entre-futur-cinema-et-futur-atelier-dart.webp",
+   "categorie": "existant",
+   "legende": "Escalier vers le RDC haut, entre le futur cinéma et le futur atelier d'art",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--escalier-rdc-haut-vers-rdc-bas-entre-cinema-et-atelier-d-art.webp",
+   "categorie": "existant",
+   "legende": "Escalier du RDC haut vers le RDC bas",
+   "date_prise": "2026-11-27"
   }
  ],
  "restaurant-rdc-haut": [
@@ -3081,24 +3089,28 @@
    "date_prise": null
   }
  ],
- "amphitheatre": [
+ "escalier-rdc-haut-3": [
+  {
+   "fichier": "photos/actuel--rdc-haut-escalier-vers-le-restaurant.webp",
+   "categorie": "existant",
+   "legende": "Escalier vers le restaurant, RDC haut",
+   "date_prise": "2026-11-27"
+  }
+ ],
+ "escalier-rdc-bas-6": [
   {
    "fichier": "photos/actuel--escalier-vers-rdc-haut-entre-futur-cinema-et-futur-atelier-dart.webp",
    "categorie": "existant",
    "legende": "Escalier vers le RDC haut, entre le futur cinéma et le futur atelier d'art",
    "date_prise": "2026-11-27"
-  },
+  }
+ ],
+ "escalier-rdc-bas-7": [
   {
-   "fichier": "photos/futur-interieur--cinema.webp",
-   "categorie": "futur",
-   "legende": "Cinéma : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--cinema.webp",
-   "categorie": "futur",
-   "legende": "Cinéma : rendu réaliste (projet)",
-   "date_prise": null
+   "fichier": "photos/actuel--escalier-vers-rdc-haut-entre-futur-cinema-et-futur-atelier-dart.webp",
+   "categorie": "existant",
+   "legende": "Escalier vers le RDC haut, entre le futur cinéma et le futur atelier d'art",
+   "date_prise": "2026-11-27"
   }
  ],
  "circulation-rdc-haut": [
@@ -3232,6 +3244,20 @@
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
    "legende": "Parking : rendu réaliste (projet)",
+   "date_prise": null
+  }
+ ],
+ "amphitheatre": [
+  {
+   "fichier": "photos/futur-interieur--cinema.webp",
+   "categorie": "futur",
+   "legende": "Cinéma : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--cinema.webp",
+   "categorie": "futur",
+   "legende": "Cinéma : rendu réaliste (projet)",
    "date_prise": null
   }
  ],
@@ -3831,12 +3857,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "cuisine": [
@@ -3844,12 +3864,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -3891,12 +3905,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-vmc-2": [
@@ -3904,12 +3912,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -3919,12 +3921,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-ecs": [
@@ -3932,12 +3928,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -3947,12 +3937,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-techn-3": [
@@ -3960,12 +3944,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -3975,12 +3953,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-techn-5": [
@@ -3988,12 +3960,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4003,12 +3969,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "escalier-r1": [
@@ -4016,12 +3976,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4031,12 +3985,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "escalier-est-r1": [
@@ -4045,12 +3993,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "ascenseur-r1": [
@@ -4058,12 +4000,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4169,12 +4105,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "wc-pmr-rdc-bas": [
@@ -4182,12 +4112,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4197,12 +4121,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-de-rangement-rdc-bas": [
@@ -4210,12 +4128,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4225,12 +4137,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-rdc-bas": [
@@ -4238,12 +4144,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4253,12 +4153,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "reprographie-rdc-haut": [
@@ -4266,12 +4160,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4281,12 +4169,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "stockage-rdc-haut": [
@@ -4294,12 +4176,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4309,12 +4185,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "wc-pmr-rdc-haut": [
@@ -4322,12 +4192,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4337,12 +4201,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "reserves-rdc-haut": [
@@ -4350,12 +4208,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4365,12 +4217,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "circulation-rdc-haut-2": [
@@ -4378,12 +4224,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4393,12 +4233,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "bureau-rdc-haut": [
@@ -4407,12 +4241,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "sanitaires-rdc-haut": [
@@ -4420,12 +4248,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4539,12 +4361,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "couloir-r1": [
@@ -4552,12 +4368,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4567,12 +4377,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-g1-r1": [
@@ -4580,12 +4384,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4595,12 +4393,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-g3-r1": [
@@ -4608,12 +4400,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4623,12 +4409,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-g5-r1": [
@@ -4636,12 +4416,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4651,12 +4425,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "ascenseur-nord-r1": [
@@ -4664,12 +4432,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -4803,7 +4565,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4817,7 +4579,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4831,7 +4593,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4845,7 +4607,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4859,7 +4621,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4873,7 +4635,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4887,7 +4649,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4901,7 +4663,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4915,7 +4677,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4929,7 +4691,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4943,7 +4705,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4957,7 +4719,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4971,7 +4733,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4985,7 +4747,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -4999,7 +4761,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5013,7 +4775,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5027,7 +4789,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5041,7 +4803,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5055,7 +4817,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5069,7 +4831,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5083,7 +4845,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5097,7 +4859,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5111,7 +4873,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5125,7 +4887,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5139,7 +4901,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5153,7 +4915,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5167,7 +4929,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5181,7 +4943,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5195,7 +4957,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5209,7 +4971,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5223,7 +4985,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5237,7 +4999,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5251,7 +5013,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5265,7 +5027,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5279,7 +5041,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5293,7 +5055,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5307,7 +5069,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5321,7 +5083,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5335,7 +5097,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5349,7 +5111,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5363,7 +5125,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5377,7 +5139,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5391,7 +5153,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5405,7 +5167,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5419,7 +5181,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5433,7 +5195,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5447,7 +5209,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5461,7 +5223,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5475,7 +5237,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5489,7 +5251,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5503,7 +5265,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5517,7 +5279,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5531,7 +5293,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5545,7 +5307,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5559,7 +5321,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5573,7 +5335,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5587,7 +5349,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5601,7 +5363,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5615,7 +5377,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5629,7 +5391,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5643,7 +5405,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5657,7 +5419,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5671,7 +5433,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5685,7 +5447,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5699,7 +5461,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5713,7 +5475,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5727,7 +5489,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5741,7 +5503,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5755,7 +5517,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5769,7 +5531,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5783,7 +5545,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5797,7 +5559,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5811,7 +5573,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5825,7 +5587,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5839,7 +5601,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5853,7 +5615,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5867,7 +5629,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5881,7 +5643,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5895,7 +5657,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5909,7 +5671,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5923,7 +5685,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5937,7 +5699,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5951,7 +5713,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5965,7 +5727,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5979,7 +5741,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -5993,7 +5755,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6007,7 +5769,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6021,7 +5783,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6035,7 +5797,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6049,7 +5811,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6063,7 +5825,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6077,7 +5839,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6091,7 +5853,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6105,7 +5867,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6119,7 +5881,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6133,7 +5895,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6147,7 +5909,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6161,7 +5923,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6175,7 +5937,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6189,7 +5951,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6203,7 +5965,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6217,7 +5979,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6231,7 +5993,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6245,7 +6007,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6259,7 +6021,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6273,7 +6035,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6283,12 +6045,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "bar-rdc-haut": [
@@ -6296,12 +6052,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6311,12 +6061,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "sanitaires-pmr-rdc-haut": [
@@ -6324,12 +6068,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6339,12 +6077,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-a-identifier-1-rdc-haut": [
@@ -6352,12 +6084,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6367,12 +6093,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-a-identifier-3-rdc-haut": [
@@ -6380,12 +6100,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6395,12 +6109,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-a-identifier-5-rdc-haut": [
@@ -6408,12 +6116,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6423,12 +6125,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-a-identifier-7-rdc-haut": [
@@ -6436,12 +6132,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6451,12 +6141,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-a-identifier-9-rdc-haut": [
@@ -6464,12 +6148,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6479,12 +6157,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "escalier-rdc-haut-2": [
@@ -6492,40 +6164,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
-  }
- ],
- "escalier-rdc-haut-3": [
-  {
-   "fichier": "photos/futur-general--plan-rdch.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
-  }
- ],
- "escalier-rdc-haut-4": [
-  {
-   "fichier": "photos/futur-general--plan-rdch.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6535,12 +6173,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "escalier-rdc-haut-6": [
@@ -6548,12 +6180,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6563,12 +6189,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "local-a-identifier-2-rdc-bas": [
@@ -6576,12 +6196,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6591,12 +6205,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "escalier-rdc-bas-3": [
@@ -6604,12 +6212,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6619,12 +6221,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "escalier-rdc-bas-5": [
@@ -6632,40 +6228,6 @@
    "fichier": "photos/futur-general--plan-rdcb.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
-  }
- ],
- "escalier-rdc-bas-6": [
-  {
-   "fichier": "photos/futur-general--plan-rdcb.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
-  }
- ],
- "escalier-rdc-bas-7": [
-  {
-   "fichier": "photos/futur-general--plan-rdcb.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdcb.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6679,7 +6241,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6693,7 +6255,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6707,7 +6269,7 @@
   {
    "fichier": "photos/futur-realiste--parking.webp",
    "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
+   "legende": "Parking : rendu du projet",
    "date_prise": null
   }
  ],
@@ -6716,12 +6278,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6755,12 +6311,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-s1-r1": [
@@ -6768,12 +6318,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6783,12 +6327,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-s3-r1": [
@@ -6796,12 +6334,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6811,12 +6343,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-s5-r1": [
@@ -6824,12 +6350,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6839,12 +6359,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-s7-r1": [
@@ -6852,12 +6366,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -6867,12 +6375,6 @@
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
-   "date_prise": null
   }
  ],
  "gaine-s9-r1": [
@@ -6880,12 +6382,6 @@
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-etage1.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ],
@@ -7110,12 +6606,6 @@
    "fichier": "photos/futur-general--plan-rdch.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-general--interieur-rdch.webp",
-   "categorie": "futur",
-   "legende": "Vue d'ensemble du niveau (projet)",
    "date_prise": null
   }
  ]

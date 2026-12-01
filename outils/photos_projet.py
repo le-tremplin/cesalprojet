@@ -46,11 +46,11 @@ A = [
     ("actuel--centre-du-bati", ["circulation-rdc-bas"], E, "Centre du bâtiment (puits central), RDC bas"),
     ("actuel--centre-du-bati-2", ["circulation-rdc-bas"], E, "Centre du bâtiment (puits central), RDC bas"),
     ("actuel--centre-du-bati-rdc-haut", ["hall-accueil"], E, "Centre du bâtiment, RDC haut"),
-    ("actuel--rdc-haut-escalier-au-niveau-de-l-du-centre-du-bati", ["hall-accueil"], E, "Escalier au centre du bâtiment, RDC haut"),
-    ("actuel--rdc-haut-escalier-vers-le-restaurant", ["restaurant-rdc-haut", "cafeteria-rdc-haut"], E, "Escalier vers le restaurant, RDC haut"),
-    ("actuel--escalier-vers-rdc-haut-entre-futur-cinema-et-futur-atelier-dart", ["circulation-rdc-bas", "amphitheatre", "atelier-art-rdc-bas"], E,
+    ("actuel--rdc-haut-escalier-au-niveau-de-l-du-centre-du-bati", ["hall-accueil", "escalier-rdc-haut-4"], E, "Escalier au centre du bâtiment, RDC haut"),
+    ("actuel--rdc-haut-escalier-vers-le-restaurant", ["restaurant-rdc-haut", "cafeteria-rdc-haut", "escalier-rdc-haut-3"], E, "Escalier vers le restaurant, RDC haut"),
+    ("actuel--escalier-vers-rdc-haut-entre-futur-cinema-et-futur-atelier-dart", ["circulation-rdc-bas", "escalier-rdc-haut-4", "escalier-rdc-bas-6", "escalier-rdc-bas-7"], E,
      "Escalier vers le RDC haut, entre le futur cinéma et le futur atelier d'art"),
-    ("actuel--escalier-rdc-haut-vers-rdc-bas-entre-cinema-et-atelier-d-art", [circ_haut], E, "Escalier du RDC haut vers le RDC bas"),
+    ("actuel--escalier-rdc-haut-vers-rdc-bas-entre-cinema-et-atelier-d-art", [circ_haut, "escalier-rdc-haut-4"], E, "Escalier du RDC haut vers le RDC bas"),
     ("actuel--rdc-bas-couloir-vers-muscu", ["circulation-rdc-bas", "muscu-rdc-bas"], E, "Couloir du RDC bas vers la future musculation"),
     ("actuel--rdc-bas-couloir-vers-muscu-1", ["circulation-rdc-bas", "muscu-rdc-bas"], E, "Couloir du RDC bas vers la future musculation"),
     ("actuel--toillette-rdc-bas", ["wc-rdc-bas", "wc-rdc-bas-2"], E, "Sanitaires du RDC bas"),
@@ -76,7 +76,7 @@ NOMS = {"etage-2": "étage 2", "etage-1": "étage 1", "cafeteria": "cafétéria"
         "entree": "entrée", "aerienne": "aérienne", "wc": "WC"}
 GENERAL = [
     ("futur-general--interieur-rdcb", ["bat-1", "bat-1-sous-sol"], "futur", "Vue intérieure du RDC bas (projet)"),
-    ("futur-general--interieur-rdch", ["bat-1", "hall-accueil"], "futur", "Vue intérieure du RDC haut (projet)"),
+    ("futur-general--interieur-rdch", ["bat-1"], "futur", "Vue intérieure du RDC haut (projet)"),
     ("futur-general--interieur-etage1", ["foyer"], "futur", "Vue intérieure de l'étage 1 (projet)"),
     ("futur-general--proue-entree", ["bat-1", "entree-rdc-haut"], "futur", "Proue d'entrée (projet)"),
     ("futur-general--vue-aerienne-nord-ouest", ["bat-1", "foyer", "bat-restaurant"], "futur", "Vue aérienne nord-ouest (projet)"),
@@ -144,8 +144,8 @@ def main():
             continue
         plan, vue = PLAN[l["niveau"]]
         ajouter(plan, [l["id"]], "autres" if "plan" in plan else "futur", "Plan du niveau (projet)" if "plan" in plan else "Vue d'ensemble (projet)")
-        if vue:
-            ajouter(vue, [l["id"]], "futur", "Vue d'ensemble du niveau (projet)")
+        if vue and l["niveau"] == "sous-sol":
+            ajouter(vue, [l["id"]], "futur", "Parking : rendu du projet")
     sans_photo = [l["id"] for l in D["locaux"] if l["id"] not in out]
     print("locaux sans aucune image :", len(sans_photo), sans_photo[:10])
     (RACINE / "data" / "photos.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -142,14 +142,23 @@ function boite(forme) {
   const xs = forme.points.map(p => p[0]), ys = forme.points.map(p => p[1]);
   return { x1: Math.min(...xs), y1: Math.min(...ys), x2: Math.max(...xs), y2: Math.max(...ys) };
 }
-function centrerSur(forme) {
+function centrerSur(forme, immersif) {
   const b = boite(forme); if (!b) return;
   const r = rectVisible();
   const bw = Math.max(b.x2 - b.x1, 1), bh = Math.max(b.y2 - b.y1, 1);
-  let s = b.pt ? S.fit * 3 : Math.min(r.w / (bw * 2.4), r.h / (bh * 2.4));
-  s = Math.min(Math.max(s, S.fit * 1.15), S.fit * 7);
+  const marge = immersif ? 1.7 : 2.4;
+  let s = b.pt ? S.fit * 3.5 : Math.min(r.w / (bw * marge), r.h / (bh * marge));
+  s = Math.min(Math.max(s, S.fit * 1.3), S.fit * (immersif ? 9 : 7));
   const cx = (b.x1 + b.x2) / 2, cy = (b.y1 + b.y2) / 2;
-  allerA(s, r.w / 2 - cx * s, r.h / 2 - cy * s, true);
+  if (!immersif || matchMedia("(prefers-reduced-motion: reduce)").matches) { allerA(s, r.w / 2 - cx * s, r.h / 2 - cy * s, true); return; }
+  // plongée : léger recul, puis zoom fluide sur le local
+  el.ct.classList.remove("anime", "plonge");
+  const s0 = S.v.s * 0.94;
+  allerA(s0, r.w / 2 - (r.w / 2 - S.v.x) * s0 / S.v.s, r.h / 2 - (r.h / 2 - S.v.y) * s0 / S.v.s);
+  void el.ct.offsetWidth;
+  el.ct.classList.add("plonge");
+  clearTimeout(centrerSur.t); centrerSur.t = setTimeout(() => el.ct.classList.remove("plonge"), 1100);
+  requestAnimationFrame(() => { S.v = { x: r.w / 2 - cx * s, y: r.h / 2 - cy * s, s }; appliquer(); });
 }
 function majHD() {
   const n = S.niveau; if (!n || !n.plan.src || S.hd) return;
@@ -221,7 +230,7 @@ function toucher(cx, cy) {
   const maintenant = Date.now();
   const cible = document.elementFromPoint(cx, cy);
   const z = cible && cible.closest("[data-id]");
-  if (z) { ouvrir(z.dataset.id, { kind: z.dataset.kind, centrer: false }); dernierTap = 0; return; }
+  if (z) { ouvrir(z.dataset.id, { kind: z.dataset.kind, immersif: true }); dernierTap = 0; return; }
   if (maintenant - dernierTap < 320) {
     const r = el.vp.getBoundingClientRect();
     el.ct.classList.add("anime"); setTimeout(() => el.ct.classList.remove("anime"), 650);
@@ -418,14 +427,16 @@ function ouvrir(id, o = {}) {
   ouvrir.dernier = S.sel.id;
   rendreFiche();
   el.fiche.hidden = false; el.zone.classList.remove("sans-fiche");
+  el.vp.classList.add("focus");
   requestAnimationFrame(() => {
-    if (o.centrer !== false) centrerSur(item.forme);
+    if (o.centrer !== false) centrerSur(item.forme, o.immersif || o.centrer === undefined);
     marquer(S.sel, true);
   });
   if (kind === "local") majUrl({ local: id });
   window.TREMPLIN && window.TREMPLIN.surSelection && window.TREMPLIN.surSelection(S.sel);
 }
 function fermerFiche(silencieux) {
+  el.vp.classList.remove("focus");
   S.sel = null; el.fiche.hidden = true; el.zone.classList.add("sans-fiche");
   marquer(null);
   if (!silencieux && S.niveau) majUrl({ niveau: S.niveau.id });
@@ -450,7 +461,7 @@ function rendreFiche() {
       <div class="f-tags"><span class="tag"><i class="pastille" style="background:${c.couleur}"></i>${esc(c.nom)}</span>
         <span class="tag">${esc(n ? n.nom : l.niveau)}</span><span class="tag fia fia-H">H · zonage projet</span></div>
       <p class="f-resume">${esc(l.texte || "Zone du projet.")}</p>
-      <div class="f-actions"><button data-a="existant">Voir l'existant</button><button data-a="recentrer">Recentrer</button></div>
+      <div class="f-actions"><button data-a="recentrer">Recentrer</button></div>
       <p class="source">${esc(l.source || "")}. Zonage interprété : ajustable en mode édition.</p>`;
     return;
   }
@@ -592,6 +603,7 @@ async function partager(l) {
 
 // ---------------------------------------------------------------- calques
 function etat(e) {
+  e = "existant";                                   // bascule Existant / Projet retirée de l'interface
   S.etat = e; stock.set("etat", e);
   document.body.classList.toggle("etat-projet", e === "projet");
   document.querySelectorAll(".segment button").forEach(b => { const on = b.dataset.etat === e; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
@@ -637,11 +649,11 @@ function accueil() {
   a.innerHTML = `<div class="acc">
     <img class="logo-accueil" src="icones/logo-clair.svg" alt="Le Tremplin — CESAL · Bourges">
     <p class="sous">Plans interactifs et suivi de la réhabilitation · ${esc(S.data.site.adresse || "")}</p>
-    <div class="bloc"><h2>Locaux techniques et coupures</h2>
-      <div class="tuiles">${tech.map(l => `<button class="tuile" data-id="${esc(l.id)}" ${dl()}><i style="background:${cat(l.categorie).couleur}"></i><b>${esc(l.nom)}</b><small>${esc((niv(l.niveau) || {}).nom || "")}${l.fiabilite === "H" ? " · à confirmer" : ""}</small></button>`).join("")}</div></div>
     <div class="bloc"><h2>Choisir un niveau</h2>
       <div class="coupe">${ordre.map(n => `<button data-niv="${n.id}" ${dl()}><span class="e">${esc(n.court)}</span><span>${esc(n.nom)}</span><span class="alt">${esc(n.alt || "")}</span></button>${n.id === "rdc-haut" ? `<div class="sol" title="niveau de la rue"></div>` : ""}`).join("")}</div></div>
     <button class="entrer" data-niv="site">Explorer le plan de masse →</button>
+    <div class="bloc"><h2>Locaux techniques et coupures</h2>
+      <div class="tuiles">${tech.map(l => `<button class="tuile" data-id="${esc(l.id)}" ${dl()}><i style="background:${cat(l.categorie).couleur}"></i><b>${esc(l.nom)}</b><small>${esc((niv(l.niveau) || {}).nom || "")}${l.fiabilite === "H" ? " · à confirmer" : ""}</small></button>`).join("")}</div></div>
     <div class="bloc synthese-finale" id="synthese-accueil"></div>
     <p class="mention">${esc(C.MENTION || "")}</p></div>`;
   a.onclick = e => {
