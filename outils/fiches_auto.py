@@ -136,9 +136,10 @@ def fiche(l):
              "vigilance": "Amiante : DTA 2017 négatif pour les parties communes, chambres non visitées → repérage avant travaux obligatoire.",
              "observations": vigil_site}
         F = {"description": f"[Projet] {'Maintien de la structure existante' if conserve else 'Chambre conservée'} et transformation en "
-                            f"studio fonctionnel : salle d'eau neuve {'PMR (aire de rotation Ø 1,50 m) ' if pmr else ''}avec douche de plain-pied, lavabo et WC "
-                            f"à l'emplacement de la cellule existante (raccordement sur la gaine voisine), kitchenette de 120 cm le long de la "
-                            f"cloison technique, penderie, lit {'140' if couple else '90'} près de la fenêtre et bureau.",
+                            f"studio fonctionnel. Contre le noyau : la gaine technique (fixe), puis une kitchenette réduite à 1,20 m adossée "
+                            f"à la gaine (évier côté gaine), puis la salle d'eau {'PMR (aire de rotation Ø 1,50 m) ' if pmr else ''}(douche, lavabo, WC) "
+                            f"au bout de la gaine, à l'emplacement de la cellule d'origine. Côté opposé : porte d'entrée, penderie, "
+                            f"lit {'140' if couple else '90'} près de la fenêtre ; bureau côté noyau.",
              "nouvelle_fonction": f"Studio {'PMR ' if pmr else ''}{'couple ' if couple else ''}étudiant",
              "travaux": "Dépose de la cellule sanitaire et de la kitchenette ; salle d'eau préfabriquée ou traditionnelle neuve ; kitchenette ; "
                         "mise aux normes électriques ; bouches VMC hygroréglables ; remplacement de la fenêtre ; sols et peintures.",
@@ -179,11 +180,12 @@ def fiche(l):
              "equipements": "[À vérifier sur site]", "accessibilite": "[Plan] Chambres non adaptées PMR.",
              "securite_circulation": "[Plan] Portes palières sur couloir d'évacuation : degré coupe-feu à vérifier.",
              "vigilance": "Repérage amiante avant travaux (colles, joints des cellules).", "observations": vigil_site}
-        F = {"description": "[Projet] Logement d'une pièce et demie : entrée par la porte conservée, séjour avec kitchenette de 180 cm contre le refend "
-                            "(raccordée sur la gaine), coin repas et canapé côté fenêtre ; espace nuit dans l'autre moitié avec lit 140 et penderie ; "
-                            "salle d'eau de 4,8 m² (douche, lavabo, WC) contre le noyau sanitaire existant.",
+        F = {"description": "[Projet] Logement d'une pièce et demie : le refend entre les deux chambres est ouvert jusqu'au trumeau de façade "
+                            "(plus de mur entre l'entrée et la salle d'eau) ; une seule porte, près du refend. D'un côté, salle d'eau d'environ 5 m² "
+                            "(douche, lavabo, WC) adossée à la gaine du noyau, et espace nuit avec lit 140 et penderie ; de l'autre, kitchenette de "
+                            "1,80 m le long du noyau après sa gaine, table et canapé côté fenêtre.",
              "nouvelle_fonction": "Logement T1 bis",
-             "travaux": "Ouverture d'une baie de 2,40 m dans le refend avec linteau ; suppression d'une porte palière (rebouchage coupe-feu) ; "
+             "travaux": "Ouverture du refend entre les deux chambres (trumeau de façade conservé) avec reprise structurelle ; suppression d'une porte palière (rebouchage coupe-feu) ; "
                         "dépose des deux cellules ; cloisons de la salle d'eau ; kitchenette ; électricité ; VMC ; deux fenêtres ; sols, peintures.",
              "modifications": "Baie dans un refend porteur (à valider) ; rebouchage d'une porte palière.",
              "amenagements": "Penderie, rangements hauts, table pour 2, canapé.",
@@ -192,7 +194,7 @@ def fiche(l):
              "vigilance": "Décision structurelle à confirmer par un BET avant toute démolition.",
              "temporalite": "[Estimation] 6 à 8 semaines par logement, après validation structure."}
         B = [L("Gros œuvre", "Étude BET structure, ferroscan et note de calcul", 1, "forfait", 1800, tva_log),
-             L("Gros œuvre", "Baie de 2,40 m dans refend béton : sciage, linteau, renforts (à valider BET)", 1, "forfait", 5200, tva_log),
+             L("Gros œuvre", "Ouverture du refend béton (≈ 4 m) : sciage, poutre de reprise, renforts (à valider BET)", 1, "forfait", 9500, tva_log),
              L("Démolition", "Dépose de deux cellules sanitaires, deux kitchenettes et revêtements", 1, "forfait", 2300, tva_log),
              L("Gros œuvre", "Suppression d'une porte palière : dépose et rebouchage coupe-feu", 1, "forfait", 900, tva_log),
              L("Cloisons", "Cloisons de salle d'eau en plaques hydrofuges", 10.0, "m²", 65, tva_log),
@@ -222,11 +224,11 @@ def fiche(l):
         vertical = ("[Plan] Même gaine aux R+1, R+2, R+3 et R+4, au même emplacement : vérifié par superposition des plans DOE Ex09a "
                     "(R+1), Ex10a (R+2) et Ex11a (R+3) ; le R+4 reprend le R+3. "
                     + (f"Débouché en toiture : {TOIT[gid]}." if gid in TOIT else "[À vérifier sur site] Débouché en toiture non identifié sur le plan de terrasse."))
-        if re.match(r"gaine s\d", l["nom"].lower()):
-            vertical = ("[Constat] Gaine relevée par le groupe sur le plan de l'étage 1 (annotation) : sur l'axe du noyau sanitaire, "
-                        "entre les kitchenettes et salles d'eau adossées des deux chambres voisines. Présente aux 4 niveaux de logement "
+        if re.match(r"gaine [sn]\d", l["nom"].lower()):
+            vertical = ("[Constat] Gaine relevée par le groupe (annotations des plans des étages 1 et 2) : sur l'axe du noyau sanitaire, "
+                        "à la place des deux kitchenettes d'origine dos à dos, du couloir jusqu'à la pointe des cellules sanitaires. Présente aux 4 niveaux de logement "
                         "(R+1 à R+4), au même emplacement. Ne peut pas être déplacée.\n[À vérifier sur site] Débouché en toiture.")
-            E["configuration"] = f"[Constat] Emprise d'environ {sS} (0,40 × 1,55 m), sur l'axe du noyau sanitaire, à 0,55 m du mur du couloir."
+            E["configuration"] = f"[Constat] Emprise d'environ {sS} (≈ 0,75 × 1,65 m), sur l'axe du noyau sanitaire, contre le mur du couloir."
             E["particularites"] = "[Constat] Dessert la kitchenette et la salle d'eau de chaque côté du noyau. [À vérifier sur site] Nature des réseaux."
         A = {"description": f"[Plan] {'Vide-ordures' if f == 'vo' else 'Gaine technique'} au {et}.\n" + (vertical if not dans_toit else ""),
              "problemes_techniques": "[À vérifier sur site] Nature et état des réseaux, calfeutrements coupe-feu, trappes d'accès.",
