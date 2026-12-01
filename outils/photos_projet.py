@@ -123,6 +123,41 @@ def main():
         ajouter(f"futur-realiste--{cle}", locaux, "futur", f"{lisible(cle)} : rendu réaliste (projet)")
     for f, locaux, cat, leg in GENERAL:
         ajouter(f, locaux, cat, leg)
+    # --- 2e envoi de photos (01/12/2026)
+    toit = [l["id"] for l in D["locaux"] if l["niveau"] == "terrasse"]
+    log23 = logements["r2"] + logements["r3"]
+    couloirs = [i for i in ("couloir-r1", "couloir-r2", "couloir-r3", "couloir-r4") if i in IDS]
+    esc_b1 = [i for i in ("escalier-rdc-haut-4", "escalier-rdc-haut-5", "escalier-rdc-haut-6", "escalier-rdc-bas-6", "escalier-rdc-bas-7") if i in IDS]
+    B = [
+        ("actuel2--amphi", ["amphitheatre"], E, "Amphithéâtre actuel (futur cinéma), vue depuis les gradins", DATE_EXISTANT),
+        ("actuel2--amphi-2", ["amphitheatre"], E, "Amphithéâtre actuel : gradins, tableau et écran", DATE_EXISTANT),
+        ("actuel2--entree", ["entree-rdc-haut", "bat-1", "foyer"], E, "Entrée et passage couvert, façade en briques de verre", DATE_EXISTANT),
+        ("actuel2--escalier", esc_b1 + ["hall-accueil"], E, "Escalier sous verrière du bâtiment 1 (localisation exacte à confirmer)", DATE_EXISTANT),
+        ("actuel2--toiture", toit + ["bat-1", "tremie-verriere-rdc-haut"], E,
+         "Toiture-terrasse gravillonnée : gaines de ventilation, édicule, verrière (bâtiment à confirmer)", DATE_EXISTANT),
+        ("futur2--ateliter-d-art", ["atelier-art-rdc-bas"], "futur", "Atelier d'art : vue du projet", None),
+        ("futur2--bar", ["bar-du-restaurant-rdc-haut"], "futur", "Bar du restaurant : vue du projet", None),
+        ("futur2--boxe", ["boxe-rdc-bas"], "futur", "Salle de boxe : vue du projet", None),
+        ("futur2--boxe-1", ["boxe-rdc-bas"], "futur", "Salle de boxe et ring : vue du projet", None),
+        ("futur2--cinema", ["amphitheatre"], "futur", "Cinéma : vue du projet", None),
+        ("futur2--couoir-residence", couloirs, "futur", "Couloir de la résidence : vue du projet", None),
+        ("futur2--efeqfeq", ["muscu-rdc-bas"], "futur", "Espace sportif : vue du projet (salle exacte à confirmer)", None),
+        ("futur2--exterieur-escalade", ["escalade-rdc-bas", "foyer"], "futur", "Mur d'escalade extérieur sur le pignon : vue du projet", None),
+        ("futur2--golf", ["simulateur-de-golf-rdc-haut"], "futur", "Simulateur de golf : vue du projet", None),
+        ("futur2--grand-logement", log23, "futur", "Grand logement : vue du projet", None),
+        ("futur2--parking", ["parking", "parking-nord-allees-sous-sol"], "futur", "Parking : vue du projet", None),
+        ("futur2--pop-up-vetement", ["pop-up-vetement-rdc-haut"], "futur", "Pop-up vêtements : vue du projet", None),
+        ("futur2--resto", ["restaurant-rdc-haut"], "futur", "Restaurant : vue du projet", None),
+        ("futur2--resto-2", ["restaurant-rdc-haut", "terrasse-accessible"], "futur", "Restaurant ouvert sur la terrasse : vue du projet", None),
+        ("futur2--salle-d-escalade", ["escalade-rdc-bas"], "futur", "Salle d'escalade : vue du projet", None),
+        ("futur2--salle-de-danse", ["danse-rdc-bas"], "futur", "Salle de danse : vue du projet", None),
+        ("futur2--terrasse", ["terrasse-accessible"], "futur", "Terrasse du restaurant : vue du projet", None),
+        ("futur2--terrasse-2", ["terrasse-accessible"], "futur", "Terrasse du restaurant : vue du projet", None),
+        ("futur2--terrasse-vu-sur-street-workout", ["terrasse-accessible", "patio-bas"], "futur", "Terrasse avec vue sur le street workout : vue du projet", None),
+    ]
+    for f, locaux, cat, leg, date in B:
+        ajouter(f, locaux, cat, leg, date)
+    # les photos réelles d'un local passent avant le plan générique : on retire le plan de repli là où une vraie image existe
     # --- terrasses et toiture : vues aériennes (elles montrent les toitures et la terrasse du restaurant) et plans
     toit = [l["id"] for l in D["locaux"] if l["niveau"] == "terrasse"]
     for f, leg in [("futur-general--plan-toit", "Plan de toiture (projet)"),
