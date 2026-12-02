@@ -174,6 +174,15 @@ def amenager(O, U, V, W, D, lit=0.90, pmr=False, cuisine=True, gaine=True, decal
         equip.append(rect(u0 + 0.05, 0.05, u0 + 0.85, 1.25))                            # douche 80 x 120 côté entrée
         equip.append([P(u0 + 0.05, 0.05), P(u0 + 0.85, 1.25)])
         equip.append(rect(W - 0.75, ps - 0.65, W - 0.35, ps - 0.05))                    # WC sous la gaine
+        if gaine:                                                                        # niche à étagères sous le biais
+            e2 = EP_REFEND / 2
+            vd = G_DROIT - e2
+            pente = (G_POINTE - G_DROIT) / G_DEMI
+            vb = vd + GP * pente                                                         # biais au nu du refend
+            equip.append([P(W - GP, vd), P(W, vb), P(W, ps - 0.03), P(W - GP, ps - 0.03), P(W - GP, vd)])
+            for f in (0.4, 0.75):
+                vv = vd + f * (ps - 0.03 - vd)
+                equip.append([P(W - GP, vv), P(min(W, W - GP + (vv - vd) / pente), vv)])
         equip.append(rect(W - 1.25, ps - 0.45, W - 0.80, ps - 0.05))                    # vasque
     if cuisine:                                                                          # kitchenette sous la salle d'eau
         k0, k1 = ps + 0.05, ps + 0.65
@@ -205,10 +214,19 @@ def repere_baie(a, b, y_c, y_f):
 
 def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
     """Grand studio (principe du dossier du groupe, plan R+3) : deux anciennes chambres [a, xc] et [xc, c] réunies
-    autour du bloc des descentes (gaine du noyau xc), refend du noyau démoli. Salle d'eau côté a, sur toute la largeur
-    jusqu'à la gaine, fermée par une cloison basse à 1,85 m du couloir (porte ouvrant vers la pièce) ; kitchenette
-    2 plaques adossée à la gaine et à la cloison de la salle d'eau ; entrée créée à droite de la kitchenette (anciennes
-    portes rebouchées). Renvoie (point de l'unité, contour de la salle d'eau)."""
+    autour du bloc des descentes (gaine du noyau xc), refend du noyau démoli. Entrée créée à droite de la kitchenette
+    (anciennes portes rebouchées). Renvoie (point de l'unité, contour de la salle d'eau).
+
+    Angle salle d'eau / gaine / kitchenette (cotes depuis le nu du mur du couloir) :
+    - la gaine a ses côtés droits jusqu'à vd = 1,20 m puis sa pointe à vt = 1,63 m, sur l'axe du noyau ;
+    - un débord maçonné (8 cm de large, 5 cm au-delà de la pointe) prolonge la flèche : c'est lui qui reçoit la cloison
+      basse de la salle d'eau (on ne fixe pas de cloison neuve sur la gaine existante). La cloison (7 cm) part de la
+      cloison a et vient mourir sur le débord ; son nu côté pièce affleure le bout du débord (vp = 1,68 m) ;
+    - côté kitchenette : plus aucune cloison. Le plan de travail (60 cm) longe le côté droit de la gaine, puis son
+      dosseret suit le biais de la pointe : l'angle s'élargit (≈ 1 m de profondeur utile) et reçoit les 2 plaques ;
+      le plan s'arrête sur l'alignement du nu de la cloison de la salle d'eau, un seul front droit vers la pièce ;
+    - côté salle d'eau : WC suspendu contre le côté droit de la gaine (raccordement direct sur la chute), vasque,
+      douche 90 x 140 contre la cloison a, niche à étagères dans le triangle sous le biais de la pointe."""
     sg = 1 if y_f > y_c else -1
     O = (a + 0.08 * PX, y_c + sg * 0.10 * PX)
     P = lambda u, v: (O[0] + u * PX, O[1] + sg * v * PX)
@@ -216,25 +234,41 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
     uc = (xc - a) / PX - 0.08                 # axe du noyau
     W = (c - a) / PX - 0.16
     D = abs(y_f - y_c) / PX - 0.25
-    # Angle de la salle d'eau sur la POINTE de la gaine : un débord maçonné de 5 cm en bout de flèche reçoit la cloison
-    # (on n'accroche pas une cloison neuve sur la gaine existante) ; la cloison basse part de la cloison a et vient
-    # mourir sur ce débord. Plus de retour de cloison côté kitchenette.
-    DEB = 0.05
-    ps, ug = G_POINTE + DEB, uc + G_DEMI      # cloison basse au nu du débord ; nu de la gaine côté kitchenette
-    mur_leger([P(uc, G_POINTE - 0.10), P(uc, ps)], ep=0.10)                          # débord en bout de flèche
-    mur_leger([P(0.0, ps), P(uc + 0.05, ps)])
-    seg = [P(0.0, ps), P(uc, ps)]
-    porte(seg, 1.55, larg=0.75, ep=0.08, cote=cote_vers(seg, (0.0, sg)))                # ouvre vers la pièce
-    equip.extend([rect(0.05, 0.05, 1.05, 1.50), [P(0.05, 0.05), P(1.05, 1.50)],        # douche 100 x 145
-                  rect(1.25, 0.05, 1.85, 0.50),                                         # vasque
-                  rect(uc - G_DEMI - 0.45, 0.05, uc - G_DEMI - 0.05, 0.65)])            # WC contre la gaine
-    # Plan de travail qui épouse la gaine : droit le long du côté droit de la flèche, puis retour en biais le long de
-    # la pointe jusqu'au débord, arrêté sur la ligne de la cloison de la salle d'eau (un seul alignement).
-    k0, k1 = ug, ug + 0.62
-    equip.append([P(k0, 0.05), P(k1, 0.05), P(k1, ps), P(uc + 0.05, ps), P(k0, G_DROIT), P(k0, 0.05)])
-    equip.append(rect(k0 + 0.10, 0.15, k1 - 0.10, 0.55))                               # évier
-    for dv in (1.10, 1.45):
-        equip.append(cercle(P((k0 + k1) / 2, dv), 0.10))
+    e2 = EP_REFEND / 2
+    vd, vt = G_DROIT - e2, G_POINTE - e2      # fin des côtés droits, pointe (depuis le nu du couloir)
+    ug, ul = uc + G_DEMI, uc - G_DEMI         # nus de la gaine côté kitchenette / côté salle d'eau
+    pente = (vt - vd) / G_DEMI                # biais de la pointe (m par m)
+    biais = lambda u: vt - abs(u - uc) * pente
+    DEB, EPC = 0.05, 0.07
+    vp = vt + DEB                             # nu de la cloison côté pièce = bout du débord
+    # débord en bout de flèche (pris dans le biais) et cloison basse de la salle d'eau
+    mur_leger([P(uc, vt - 0.01), P(uc, vp)], ep=0.08)
+    mur_leger([P(0.0, vp - EPC / 2), P(uc, vp - EPC / 2)], ep=EPC)
+    seg = [P(0.0, vp - EPC / 2), P(uc, vp - EPC / 2)]
+    porte(seg, 1.05, larg=0.73, ep=EPC, cote=cote_vers(seg, (0.0, sg)))                 # ouvre vers la pièce
+    vi = vp - EPC                                                                         # nu intérieur de la cloison
+    # salle d'eau
+    equip.extend([rect(0.03, 0.03, 0.93, min(1.40, vi - 0.03)), [P(0.03, 0.03), P(0.93, min(1.40, vi - 0.03))],   # douche 90 x 140
+                  rect(1.10, 0.03, 1.65, 0.45), cercle(P(1.375, 0.22), 0.12),                                    # vasque
+                  rect(ul - 0.42, 0.03, ul - 0.02, 0.58), rect(ul - 0.40, 0.03, ul - 0.04, 0.13)])               # WC suspendu contre la gaine
+    # niche à étagères dans le triangle sous le biais (côté salle d'eau)
+    niche = [P(ul, vd), P(uc - 0.04, biais(uc - 0.04)), P(uc - 0.04, vi), P(ul, vi), P(ul, vd)]
+    equip.append(niche)
+    for f in (0.35, 0.65):
+        vv = vd + f * (vi - vd)
+        equip.append([P(ul, vv), P(min(uc - 0.04, ul + (vv - vd) / pente), vv)])
+    # plan de travail qui épouse la gaine, arrêté sur l'alignement du nu de la cloison
+    k1 = ug + 0.60
+    plan = [P(ug, 0.03), P(k1, 0.03), P(k1, vp), P(uc + 0.04, vp), P(uc + 0.04, biais(uc + 0.04)), P(ug, vd), P(ug, 0.03)]
+    equip.append(plan)
+    equip.append(rect(ug + 0.03, 0.06, k1 - 0.03, 0.62))                               # réfrigérateur sous plan
+    equip.append([P(ug + 0.03, 0.06), P(k1 - 0.03, 0.62)])
+    equip.append(rect(ug + 0.10, 0.70, k1 - 0.10, 1.08))                               # évier
+    equip.append(cercle(P(ug + 0.30, 0.89), 0.04))
+    vh = vp - 0.25                                                                     # domino 2 plaques dans l'angle élargi
+    equip.append(rect(ug - 0.03, vh - 0.16, ug + 0.55, vh + 0.16))
+    for cu in (ug + 0.12, ug + 0.40):
+        equip.append(cercle(P(cu, vh), 0.10))
     d0 = (a - seg_couloir[0][0]) / PX + 0.08 + k1 + 0.10                               # entrée à droite de la kitchenette
     porte(seg_couloir, d0, larg=0.85, ep=EP_REFEND, cote=cote_porte)
     equip.extend([rect(0.05, 2.95, 2.05, 4.40), rect(0.10, 3.00, 0.50, 4.35),          # lit 140 contre la cloison a
@@ -243,7 +277,7 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
                   rect(W - 0.60, D - 1.30, W, D - 0.05),                               # bureau
                   rect(W - 0.85, 2.30, W - 0.05, 3.95),                                # canapé
                   rect(W - 0.60, 0.05, W, 1.20), [P(W - 0.60, 0.05), P(W, 1.20)]])     # penderie
-    return ((a + c) / 2, y_c + sg * 3.4 * PX), [P(0.0, 0.0), P(uc, 0.0), P(uc, ps), P(0.0, ps), P(0.0, 0.0)]
+    return ((a + c) / 2, y_c + sg * 3.4 * PX), [P(0.0, 0.0), P(uc, 0.0), P(uc, vi), P(0.0, vi), P(0.0, 0.0)]
 
 
 def mur(pts, ep, porteur=False):

@@ -147,8 +147,9 @@ def fiche(l):
         F = {"description": ("[Projet] Principe du dossier du groupe (plan R+4, petits studios) : une chambre = un studio, structure conservée. "
                              + ("Salle d'eau PMR existante d'environ 4 m² (aire de rotation Ø 1,50 m), kitchenette, lit 90." if pmr else
                                 f"Salle d'eau 1,50 × 2,30 m, kitchenette dessous, lit {'140' if couple else '90'} côté façade (pas de gaine de noyau dans cette chambre)." if not su.get("gaine") else
-                                "Salle d'eau 1,75 × 2,10 m contre la gaine (douche 80 × 120 côté entrée, WC sous la gaine, vasque), kitchenette 2 plaques "
-                                "sous la salle d'eau, lit 90 côté façade, bureau et rangement côté gaine. Porte palière existante réutilisée.")),
+                                "Salle d'eau 1,75 × 2,10 m contre la gaine (douche 80 × 120 côté entrée, WC sous la pointe de la gaine, niche à étagères dans le "
+                                "triangle sous le biais de la pointe, vasque), kitchenette 2 plaques sous la salle d'eau, lit 90 côté façade, bureau et "
+                                "rangement côté gaine. Porte palière existante réutilisée.")),
              "nouvelle_fonction": nature + " étudiant" + ("" if not couple else " (2 personnes)"),
              "travaux": "Dépose de la cellule sanitaire et de la kitchenette ; cloisons de salle d'eau en plaques hydrofuges (7 cm) ; salle d'eau neuve ; "
                         "kitchenette ; mise aux normes électriques ; bouches VMC hygroréglables ; remplacement de la fenêtre ; sols et peintures.",
@@ -176,10 +177,10 @@ def fiche(l):
         su = SURF_UNITES.get(niv, {}).get(l["nom"], {})
         det = (f"pièce {su['piece']:.1f} m² + salle d'eau {su['sde']:.1f} m²".replace(".", ",") if su.get("sde") else "")
         E.update(fonction_actuelle="[Plan] Deux chambres d'étudiant contiguës (cellules sanitaires et kitchenettes d'origine).",
-                 fonction_future="[Projet] Grand studio : pièce de vie d'environ 26 m², salle d'eau d'environ 5 m² avec WC, kitchenette 2 plaques.",
+                 fonction_future="[Projet] Grand studio : pièce de vie d'environ 27 m², salle d'eau d'environ 4 m² avec WC, kitchenette 2 plaques.",
                  configuration=f"[Projet] Deux anciennes chambres réunies autour du bloc des descentes ({sS}" + (f" : {det}" if det else "") + ") ; "
-                               "refend du noyau démoli, gaine conservée ; salle d'eau jusqu'à l'axe de la gaine, cloison basse accrochée sur la pointe de la flèche ; "
-                               "kitchenette adossée à la gaine ; entrée créée à droite de la kitchenette.",
+                               "refend du noyau démoli, gaine conservée ; salle d'eau jusqu'à l'axe de la gaine, cloison basse reçue par un débord en bout de flèche ; "
+                               "plan de travail qui épouse la gaine ; entrée créée à droite de la kitchenette.",
                  capacite="[Projet] 1 à 2 personnes", pmr="Non accessible (cheminements à vérifier)",
                  surface=f"[Plan] Deux chambres d'environ {S / 2:.1f} m² chacune".replace(".", ","),
                  surface_future=f"[Projet] {sS}" + (f" dont {det}" if det else ""),
@@ -194,19 +195,22 @@ def fiche(l):
              "securite_circulation": "[Plan] Portes palières sur couloir d'évacuation : degré coupe-feu à vérifier.",
              "vigilance": "Repérage amiante avant travaux (colles, joints des cellules).", "observations": vigil_site}
         F = {"description": "[Projet] Principe du dossier du groupe (plan R+3, grands studios) : les deux chambres sont réunies autour du bloc des "
-                            "descentes conservé. Salle d'eau d'environ 5 m² côté ouest, sur toute la largeur jusqu'à la gaine (douche 100 × 145, vasque, "
-                            "WC contre la gaine), fermée par une cloison basse qui vient s'accrocher sur la pointe de la gaine (à ≈ 1,78 m du couloir) par "
-                            "un petit débord maçonné de 5 cm en bout de flèche : la pointe marque l'angle de la salle d'eau, sans fixer de cloison "
-                            "neuve sur la gaine existante ; porte ouvrant vers la pièce. Kitchenette 2 plaques dont le plan de travail épouse la "
-                            "gaine (droit le long de la flèche, puis retour en biais le long de la pointe), arrêté sur l'alignement de la cloison "
-                            "de la salle d'eau : plus de retour de cloison côté kitchenette, plan de travail agrandi dans l'angle. Entrée créée à droite de la "
-                            "kitchenette, anciennes portes rebouchées. Pièce de vie : lit 140, table, canapé, bureau, penderie.",
+                            "descentes conservé, entrée créée à droite de la kitchenette, anciennes portes rebouchées.\n"
+                            "Angle salle d'eau / gaine / kitchenette : la pointe de la gaine marque l'angle de la salle d'eau. Un débord maçonné "
+                            "(8 cm de large, 5 cm au-delà de la pointe) prolonge la flèche et reçoit la cloison basse (7 cm), qui part de la cloison "
+                            "mitoyenne et vient mourir dessus : aucune cloison neuve n'est fixée sur la gaine existante. Côté kitchenette, plus aucune "
+                            "cloison : le plan de travail (60 cm) longe la gaine puis son dosseret suit le biais de la pointe, ce qui élargit l'angle "
+                            "(≈ 1 m utile) où se loge le domino 2 plaques ; il s'arrête sur l'alignement du nu de la cloison de la salle d'eau, un seul "
+                            "front droit vers la pièce. Sous le plan : réfrigérateur côté entrée, évier au milieu.\n"
+                            "Salle d'eau (≈ 4 m², 1,61 m de profondeur) : douche 90 × 140 contre la cloison mitoyenne, vasque, WC suspendu contre la gaine "
+                            "(raccordement direct sur la chute), niche à étagères dans le triangle sous le biais de la pointe ; porte de 73 ouvrant vers la pièce.\n"
+                            "Pièce de vie (≈ 27 m²) : lit 140, table, canapé, bureau, penderie.",
              "nouvelle_fonction": "Grand studio",
              "travaux": "Démolition du refend du noyau (bloc des descentes conservé) avec reprise structurelle ; création d'une porte palière, rebouchage "
                         "coupe-feu des deux anciennes ; dépose des deux cellules ; cloisons de la salle d'eau ; kitchenette ; électricité ; VMC ; deux fenêtres ; sols, peintures.",
              "modifications": "Refend porteur démoli (à valider BET) ; une baie palière créée, deux rebouchées.",
              "amenagements": "Penderie, rangements hauts, table pour 2, canapé, bureau.",
-             "equipements": "Kitchenette 2 plaques (évier, réfrigérateur, hotte), douche 100 × 145, vasque, WC suspendu, VMC hygro B.",
+             "equipements": "Kitchenette : plan de travail épousant la gaine, domino 2 plaques induction, évier, réfrigérateur sous plan, hotte à recyclage ; douche 90 × 140, vasque, WC suspendu sur bâti-support, niche à étagères ; VMC hygro B.",
              "accessibilite": "Non prévu PMR.", "contraintes": "Gaine des descentes conservée (forme en flèche) ; plancher chauffant ; validation structure obligatoire.",
              "vigilance": "Décision structurelle à confirmer par un BET avant toute démolition.",
              "temporalite": "[Estimation] 6 à 8 semaines par grand studio, après validation structure."}
