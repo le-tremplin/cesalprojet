@@ -76,9 +76,9 @@ salles = []     # (nom, point en pixels, id d'étude)
 boites = []     # gaines et ascenseurs : (calque, nom, x0, y0, x1, y1, fiabilité) en pixels
 equip = []      # mobilier / équipements dessinés (polylignes en pixels)
 # gaines techniques relevées sur le DOE Ex10a (carrés hachurés et blocs « GAINES »)
-GAINES = [(1022, 1815, 1060, 1865), (2005, 1812, 2042, 1867), (1505, 1617, 1547, 1677),
-          (2401, 1495, 2484, 1680), (5707, 1950, 5795, 2190)]
-for i, (x0, y0, x1, y1) in enumerate(GAINES, 1):
+# G1 (1022, 1815) et G2 (2005, 1812) : supprimées à la demande du groupe (plus nécessaires avec les gaines des descentes).
+GAINES = {3: (1505, 1617, 1547, 1677), 4: (2401, 1495, 2484, 1680), 5: (5707, 1950, 5795, 2190)}
+for i, (x0, y0, x1, y1) in GAINES.items():
     boites.append(("A-GAINES", f"Gaine G{i}", x0, y0, x1, y1, "C"))
 # Gaines techniques des noyaux sanitaires, relevées par le groupe (annotations bleues étage 1, jaunes étage 2) :
 # l'espace entre les deux kitchenettes d'origine, dos à dos sur l'axe du noyau, du mur du couloir jusqu'à la pointe
@@ -248,7 +248,10 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
     # débord : la kitchenette s'adosse à un mur droit sur toute sa longueur ; le vide triangulaire derrière sert de
     # gaine de cuisine (évacuation de l'évier, conduit de la hotte vers la VMC).
     mur_leger([P(ug - 0.025, vd + 0.03), P(ug - 0.025, vp - EPC / 2)], ep=0.05)
+    # le petit volume entre le débord, la joue et la pointe s'ouvre sur le séjour : placard à balais (porte de 30)
+    seg_pl = [P(uc + 0.04, vp - EPC / 2), P(ug - 0.05, vp - EPC / 2)]
     mur_leger([P(uc, vp - EPC / 2), P(ug, vp - EPC / 2)], ep=EPC)
+    porte(seg_pl, 0.0, larg=(ug - 0.05) - (uc + 0.04), ep=EPC, cote=cote_vers(seg_pl, (0.0, sg)))
     seg = [P(0.0, vp - EPC / 2), P(uc, vp - EPC / 2)]
     porte(seg, 1.05, larg=0.73, ep=EPC, cote=cote_vers(seg, (0.0, sg)))                 # ouvre vers la pièce
     vi = vp - EPC                                                                         # nu intérieur de la cloison

@@ -15,9 +15,9 @@
  },
  "Studio 403": {
   "type": "Studio",
-  "total": 15.0,
+  "total": 15.3,
   "sde": 3.3,
-  "piece": 11.7,
+  "piece": 12.0,
   "gaine": true
  },
  "Studio 404": {
@@ -43,9 +43,9 @@
  },
  "Studio 407": {
   "type": "Studio",
-  "total": 15.1,
+  "total": 15.4,
   "sde": 3.3,
-  "piece": 11.8,
+  "piece": 12.2,
   "gaine": true
  },
  "Studio 408": {
@@ -164,7 +164,7 @@
   "type": "Studio",
   "total": 15.2,
   "sde": 3.3,
-  "piece": 11.9,
+  "piece": 12.0,
   "gaine": true
  },
  "Studio 425": {

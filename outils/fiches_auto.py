@@ -199,8 +199,9 @@ def fiche(l):
                             "Angle salle d'eau / gaine / kitchenette : la pointe de la gaine marque l'angle de la salle d'eau. Un débord en pointe "
                             "(8 cm de large, 20 cm dans l'axe de la flèche) prolonge la gaine et reçoit la cloison basse (7 cm), qui part de la cloison "
                             "mitoyenne : aucune cloison neuve n'est fixée sur la gaine existante. Côté kitchenette, une joue en plaque de plâtre (5 cm) "
-                            "prolonge le côté droit de la gaine jusqu'au débord : la kitchenette s'adosse à un mur droit sur toute sa longueur, et le vide "
-                            "triangulaire derrière la joue sert de gaine de cuisine (évacuation de l'évier, conduit de la hotte vers la VMC). Kitchenette "
+                            "prolonge le côté droit de la gaine jusqu'au débord : la kitchenette s'adosse à un mur droit sur toute sa longueur. Le petit volume "
+                            "entre la joue, le débord et la pointe s'ouvre sur le séjour par une porte de 30 cm : placard à balais (l'évacuation de "
+                            "l'évier et le conduit de hotte passent dans la joue). Kitchenette "
                             "linéaire de 1,80 m (profondeur 60 cm) arrêtée sur l'alignement de la cloison de la salle d'eau, un seul front droit vers la "
                             "pièce : réfrigérateur sous plan côté entrée, évier au centre, domino 2 plaques côté pièce.\n"
                             "Salle d'eau (≈ 4,5 m², 1,76 m de profondeur) : douche 90 × 140 contre la cloison mitoyenne, vasque, WC suspendu contre la gaine "
@@ -210,7 +211,7 @@ def fiche(l):
              "travaux": "Démolition du refend du noyau (bloc des descentes conservé) avec reprise structurelle ; création d'une porte palière, rebouchage "
                         "coupe-feu des deux anciennes ; dépose des deux cellules ; cloisons de la salle d'eau ; kitchenette ; électricité ; VMC ; deux fenêtres ; sols, peintures.",
              "modifications": "Refend porteur démoli (à valider BET) ; une baie palière créée, deux rebouchées.",
-             "amenagements": "Penderie, rangements hauts, table pour 2, canapé, bureau.",
+             "amenagements": "Placard à balais ouvert sur le séjour (entre la kitchenette et la pointe de la gaine), penderie, rangements hauts, table pour 2, canapé, bureau.",
              "equipements": "Kitchenette linéaire 1,80 m adossée à la gaine et à sa joue, domino 2 plaques induction, évier, réfrigérateur sous plan, hotte à recyclage ; douche 90 × 140, vasque, WC suspendu sur bâti-support, niche à étagères ; VMC hygro B.",
              "accessibilite": "Non prévu PMR.", "contraintes": "Gaine des descentes conservée (forme en flèche) ; plancher chauffant ; validation structure obligatoire.",
              "vigilance": "Décision structurelle à confirmer par un BET avant toute démolition.",
@@ -221,7 +222,8 @@ def fiche(l):
              L("Gros œuvre", "Création d'une baie palière et rebouchage coupe-feu des deux anciennes", 1, "forfait", 2200, tva_log),
              L("Cloisons", "Cloisons de salle d'eau en plaques hydrofuges (7 cm)", 8.0, "m²", 65, tva_log),
              L("Gros œuvre", "Débord en pointe en bout de gaine (20 cm) pour recevoir la cloison", 1, "u", 260, tva_log),
-             L("Cloisons", "Joue en plaque de plâtre côté kitchenette (gaine de cuisine derrière)", 1.5, "m²", 70, tva_log),
+             L("Cloisons", "Joue en plaque de plâtre côté kitchenette", 1.5, "m²", 70, tva_log),
+             L("Menuiseries", "Porte du placard à balais (30 cm) et étagère haute", 1, "u", 320, tva_log),
              L("Plomberie", "Salle d'eau neuve (douche, vasque, WC) raccordée sur gaine", 1, "u", 7800, tva_log),
              L("Équipements", "Kitchenette 2 plaques équipée", 1, "u", 2800, tva_log),
              L("Électricité", "Installation neuve du logement", S, "m²", 75, tva_log),
