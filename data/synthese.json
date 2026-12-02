@@ -1,17 +1,17 @@
 {
  "genere_le": "2026-11-26",
- "travaux_ht": 7098951,
- "travaux_ttc": 8054459,
- "aleas_ht": 709895,
- "honoraires_ht": 993853,
- "total_ht": 8802699,
- "total_ttc": 10052528,
- "ratio_ht_m2": 1645,
+ "travaux_ht": 7100251,
+ "travaux_ttc": 8055889,
+ "aleas_ht": 710025,
+ "honoraires_ht": 994035,
+ "total_ht": 8804311,
+ "total_ttc": 10054320,
+ "ratio_ht_m2": 1646,
  "par_batiment": [
   {
    "nom": "Foyer · logements",
-   "ttc": 3954580,
-   "ht": 3572377
+   "ttc": 3956010,
+   "ht": 3573677
   },
   {
    "nom": "Bâtiment 1 · ERP sport, culture, restauration",
@@ -32,7 +32,7 @@
  "postes": [
   {
    "nom": "Gros œuvre",
-   "ttc": 1921554
+   "ttc": 1926702
   },
   {
    "nom": "Plomberie",

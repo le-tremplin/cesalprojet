@@ -216,15 +216,22 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
     uc = (xc - a) / PX - 0.08                 # axe du noyau
     W = (c - a) / PX - 0.16
     D = abs(y_f - y_c) / PX - 0.25
-    ps, ug = 1.85, uc + G_DEMI                # cloison basse ; nu de la gaine côté kitchenette
-    mur_leger([P(0.0, ps), P(ug, ps), P(ug, G_DROIT)])
-    seg = [P(0.0, ps), P(ug, ps)]
+    # Angle de la salle d'eau sur la POINTE de la gaine : un débord maçonné de 5 cm en bout de flèche reçoit la cloison
+    # (on n'accroche pas une cloison neuve sur la gaine existante) ; la cloison basse part de la cloison a et vient
+    # mourir sur ce débord. Plus de retour de cloison côté kitchenette.
+    DEB = 0.05
+    ps, ug = G_POINTE + DEB, uc + G_DEMI      # cloison basse au nu du débord ; nu de la gaine côté kitchenette
+    mur_leger([P(uc, G_POINTE - 0.10), P(uc, ps)], ep=0.10)                          # débord en bout de flèche
+    mur_leger([P(0.0, ps), P(uc + 0.05, ps)])
+    seg = [P(0.0, ps), P(uc, ps)]
     porte(seg, 1.55, larg=0.75, ep=0.08, cote=cote_vers(seg, (0.0, sg)))                # ouvre vers la pièce
     equip.extend([rect(0.05, 0.05, 1.05, 1.50), [P(0.05, 0.05), P(1.05, 1.50)],        # douche 100 x 145
                   rect(1.25, 0.05, 1.85, 0.50),                                         # vasque
                   rect(uc - G_DEMI - 0.45, 0.05, uc - G_DEMI - 0.05, 0.65)])            # WC contre la gaine
-    k0, k1 = ug, ug + 0.62                                                             # kitchenette contre la gaine
-    equip.append(rect(k0, 0.05, k1, ps))
+    # Plan de travail qui épouse la gaine : droit le long du côté droit de la flèche, puis retour en biais le long de
+    # la pointe jusqu'au débord, arrêté sur la ligne de la cloison de la salle d'eau (un seul alignement).
+    k0, k1 = ug, ug + 0.62
+    equip.append([P(k0, 0.05), P(k1, 0.05), P(k1, ps), P(uc + 0.05, ps), P(k0, G_DROIT), P(k0, 0.05)])
     equip.append(rect(k0 + 0.10, 0.15, k1 - 0.10, 0.55))                               # évier
     for dv in (1.10, 1.45):
         equip.append(cercle(P((k0 + k1) / 2, dv), 0.10))
@@ -236,7 +243,7 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
                   rect(W - 0.60, D - 1.30, W, D - 0.05),                               # bureau
                   rect(W - 0.85, 2.30, W - 0.05, 3.95),                                # canapé
                   rect(W - 0.60, 0.05, W, 1.20), [P(W - 0.60, 0.05), P(W, 1.20)]])     # penderie
-    return ((a + c) / 2, y_c + sg * 3.4 * PX), rect(0.0, 0.0, ug, ps)
+    return ((a + c) / 2, y_c + sg * 3.4 * PX), [P(0.0, 0.0), P(uc, 0.0), P(uc, ps), P(0.0, ps), P(0.0, 0.0)]
 
 
 def mur(pts, ep, porteur=False):

@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "majour": "2026-11-24",
  "site": {
   "nom": "Le Tremplin",
@@ -85,7 +85,7 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r4.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, petits studios, structure conservée. Identique au R+2 (relevé sur le plan du R+2)."
+   "note": "Plan vectoriel redessiné d'après le DOE (r4.dxf). Identique au R+2 (relevé sur le plan du R+2)."
   },
   {
    "id": "r3",
@@ -102,7 +102,7 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r3.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, grands studios autour du bloc des descentes. Identique au R+2 (relevé sur le plan du R+2)."
+   "note": "Plan vectoriel redessiné d'après le DOE (r3.dxf). Identique au R+2 (relevé sur le plan du R+2)."
   },
   {
    "id": "r2",
@@ -119,7 +119,7 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r2.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, grands studios autour du bloc des descentes."
+   "note": "Plan vectoriel redessiné d'après le DOE (r2.dxf)."
   },
   {
    "id": "r1",
@@ -136,7 +136,7 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r1.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, petits studios, structure conservée."
+   "note": "Plan vectoriel redessiné d'après le DOE (r1.dxf)."
   },
   {
    "id": "rdc-haut",

@@ -16,64 +16,64 @@
  "Grand studio 203": {
   "type": "Grand studio",
   "total": 31.2,
-  "sde": 4.8,
-  "piece": 26.4,
+  "sde": 4.4,
+  "piece": 26.8,
   "gaine": true
  },
  "Grand studio 204": {
   "type": "Grand studio",
   "total": 31.7,
-  "sde": 5.2,
-  "piece": 26.5,
+  "sde": 4.8,
+  "piece": 26.9,
   "gaine": true
  },
  "Grand studio 205": {
+  "type": "Grand studio",
+  "total": 31.8,
+  "sde": 4.4,
+  "piece": 27.3,
+  "gaine": true
+ },
+ "Grand studio 206": {
+  "type": "Grand studio",
+  "total": 32.1,
+  "sde": 5.0,
+  "piece": 27.1,
+  "gaine": true
+ },
+ "Grand studio 207": {
   "type": "Grand studio",
   "total": 31.8,
   "sde": 4.8,
   "piece": 27.0,
   "gaine": true
  },
- "Grand studio 206": {
-  "type": "Grand studio",
-  "total": 32.1,
-  "sde": 5.3,
-  "piece": 26.7,
-  "gaine": true
- },
- "Grand studio 207": {
-  "type": "Grand studio",
-  "total": 31.8,
-  "sde": 5.2,
-  "piece": 26.6,
-  "gaine": true
- },
  "Grand studio 208": {
   "type": "Grand studio",
   "total": 31.7,
-  "sde": 5.2,
-  "piece": 26.5,
+  "sde": 4.8,
+  "piece": 26.9,
   "gaine": true
  },
  "Grand studio 209": {
   "type": "Grand studio",
   "total": 31.7,
-  "sde": 5.2,
-  "piece": 26.5,
+  "sde": 4.8,
+  "piece": 26.9,
   "gaine": true
  },
  "Grand studio 210": {
   "type": "Grand studio",
   "total": 32.2,
-  "sde": 5.2,
-  "piece": 27.0,
+  "sde": 4.8,
+  "piece": 27.4,
   "gaine": true
  },
  "Grand studio 211": {
   "type": "Grand studio",
   "total": 32.0,
-  "sde": 5.3,
-  "piece": 26.7,
+  "sde": 4.9,
+  "piece": 27.1,
   "gaine": true
  },
  "Studio 212": {
@@ -86,15 +86,15 @@
  "Grand studio 213": {
   "type": "Grand studio",
   "total": 32.1,
-  "sde": 5.2,
-  "piece": 26.9,
+  "sde": 4.9,
+  "piece": 27.3,
   "gaine": true
  },
  "Grand studio 214": {
   "type": "Grand studio",
   "total": 31.6,
-  "sde": 4.8,
-  "piece": 26.8,
+  "sde": 4.4,
+  "piece": 27.2,
   "gaine": true
  },
  "Studio PMR 215": {
