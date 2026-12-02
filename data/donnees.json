@@ -1,5 +1,5 @@
 {
- "version": 32,
+ "version": 33,
  "majour": "2026-11-24",
  "site": {
   "nom": "Le Tremplin",
@@ -16875,10 +16875,10 @@
   },
   {
    "id": "local-a-identifier-1-rdc-haut",
-   "nom": "Local à identifier 1",
+   "nom": "Circulation 1",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -16918,17 +16918,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 1"
   },
   {
    "id": "local-a-identifier-2-rdc-haut",
-   "nom": "Local à identifier 2",
+   "nom": "Circulation 2",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -16972,17 +16972,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 2"
   },
   {
    "id": "local-a-identifier-3-rdc-haut",
-   "nom": "Local à identifier 3",
+   "nom": "Circulation 3",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -17022,14 +17022,14 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 3"
   },
   {
    "id": "local-a-identifier-4-rdc-haut",
-   "nom": "Dégagement à identifier 4",
+   "nom": "Circulation 4",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
    "categorie": "circulation",
@@ -17112,17 +17112,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 4"
   },
   {
    "id": "local-a-identifier-5-rdc-haut",
-   "nom": "Local à identifier 5",
+   "nom": "Circulation 5",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -17166,14 +17166,14 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 5"
   },
   {
    "id": "local-a-identifier-6-rdc-haut",
-   "nom": "Dégagement à identifier 6",
+   "nom": "Circulation 6",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
    "categorie": "circulation",
@@ -17292,14 +17292,14 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 6"
   },
   {
    "id": "local-a-identifier-7-rdc-haut",
-   "nom": "Dégagement à identifier 7",
+   "nom": "Circulation 7",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
    "categorie": "circulation",
@@ -17346,14 +17346,14 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 7"
   },
   {
    "id": "local-a-identifier-8-rdc-haut",
-   "nom": "Dégagement à identifier 8",
+   "nom": "Circulation 8",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
    "categorie": "circulation",
@@ -17400,17 +17400,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 8"
   },
   {
    "id": "local-a-identifier-9-rdc-haut",
-   "nom": "Local à identifier 9",
+   "nom": "Circulation 9",
    "niveau": "rdc-haut",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -17454,7 +17454,7 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 9"
@@ -17671,10 +17671,10 @@
   },
   {
    "id": "local-a-identifier-1-rdc-bas",
-   "nom": "Local à identifier 1",
+   "nom": "Circulation 1",
    "niveau": "rdc-bas",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -17706,17 +17706,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-bas.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 1"
   },
   {
    "id": "local-a-identifier-2-rdc-bas",
-   "nom": "Local à identifier 2",
+   "nom": "Circulation 2",
    "niveau": "rdc-bas",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -17752,17 +17752,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-bas.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 2"
   },
   {
    "id": "local-a-identifier-3-rdc-bas",
-   "nom": "Local à identifier 3",
+   "nom": "Circulation 3",
    "niveau": "rdc-bas",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -17818,7 +17818,7 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-bas.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 3"
@@ -18035,7 +18035,7 @@
   },
   {
    "id": "local-a-identifier-1-sous-sol",
-   "nom": "Dégagement à identifier 1",
+   "nom": "Circulation 1",
    "niveau": "sous-sol",
    "batiment": "Bât. 1",
    "categorie": "circulation",
@@ -18094,17 +18094,17 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel sous-sol.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 1"
   },
   {
    "id": "local-a-identifier-2-sous-sol",
-   "nom": "Local à identifier 2",
+   "nom": "Circulation 2",
    "niveau": "sous-sol",
    "batiment": "Bât. 1",
-   "categorie": "technique",
+   "categorie": "circulation",
    "fiabilite": "C",
    "qr": false,
    "forme": {
@@ -18136,7 +18136,7 @@
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel sous-sol.dxf",
-   "remarques": "",
+   "remarques": "Espace non nommé sur le plan, classé en circulation à la demande du groupe.",
    "photo": null,
    "lien": null,
    "salleCad": "Local à identifier 2"
