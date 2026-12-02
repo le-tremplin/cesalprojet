@@ -63,8 +63,8 @@ def finitions(S, tva, sol=("PVC / linoléum U3P3", 48), luminaire=None):
 # --------------------------------------------------------------------------- classification par fonction
 REGLES = [
     ("gaine", r"^gaine|trappe gaine|sortie ventilation|débouché"), ("vo", r"vide-ordures"),
-    ("vbvh", r"^v[bh] "), ("ascenseur", r"ascenseur"), ("logement", r"^logement"),
-    ("chambre", r"^ch\.|^chambre"), ("sde", r"salle d.eau"), ("place", r"^place "),
+    ("vbvh", r"^v[bh] "), ("ascenseur", r"ascenseur"), ("logement", r"^grand studio"),
+    ("chambre", r"^ch\.|^chambre|^studio( pmr)? \d|^logement couple"), ("sde", r"salle d.eau"), ("place", r"^place "),
     ("rampe", r"rampe"), ("escalier", r"escalier|édicule"), ("toiture", r"^toiture"),
     ("chaufferie", r"chaufferie"), ("tgbt", r"tableau électr|tgbt"), ("ecs", r"ecs"),
     ("vmc", r"vmc|soufflage"), ("machinerie", r"machinerie"), ("tech", r"local tech|^local$|local à identifier|transfo"),
@@ -89,6 +89,13 @@ def fonction(l):
 
 
 # --------------------------------------------------------------------------- modèles de fiches
+SURF_UNITES = {}
+for _k in (1, 2, 3, 4):
+    _f = RACINE / "plans" / "cad" / f"r{_k}-surfaces.json"
+    if _f.exists():
+        SURF_UNITES[f"r{_k}"] = json.loads(_f.read_text())
+
+
 def fiche(l):
     f = fonction(l)
     S = surf(l)
@@ -111,17 +118,19 @@ def fiche(l):
     if f == "chambre":
         pmr = "PMR" in l["nom"]
         couple = "couple" in l["nom"].lower()
-        conserve = niv in ("r1", "r4") or not foyer
+        su = SURF_UNITES.get(niv, {}).get(l["nom"], {})
+        det = (f"pièce {su['piece']:.1f} m² + salle d'eau {su['sde']:.1f} m²".replace(".", ",") if su.get("sde") else "")
+        nature = "Logement couple" if couple else "Studio PMR" if pmr else "Petit studio"
         E.update(fonction_actuelle="[Plan] Chambre d'étudiant du foyer (cellule sanitaire préfabriquée et bloc kitchenette d'origine).",
-                 fonction_future=f"[Projet] {'Studio PMR' if pmr else 'Studio couple' if couple else 'Studio'} autonome : kitchenette, salle d'eau avec WC, espace nuit, rangements.",
-                 configuration=f"[Plan] Pièce unique d'environ {sS}, une fenêtre en façade, porte palière sur le couloir central ; "
-                               f"cellule sanitaire contre le refend porteur, placard technique (gaine) côté couloir.",
+                 fonction_future=f"[Projet] {nature} autonome : salle d'eau avec WC, kitchenette 2 plaques, {'lit 140' if couple else 'lit 90'}, bureau, rangements.",
+                 configuration=f"[Projet] {sS}" + (f" ({det})" if det else "") + " ; une fenêtre en façade, porte palière existante réutilisée"
+                               + ("" if couple or not foyer else " ; gaine des descentes EU/EV/EP (flèche rose) à l'angle du noyau, côté couloir, qui empiète sur la salle d'eau."),
+                 surface_future=f"[Projet] {sS}" + (f" dont {det}" if det else ""),
                  capacite=f"[Projet] {2 if couple else 1} personne{'s' if couple else ''}",
-                 pmr="Accessible (chambre adaptée du DOE)" if pmr else "Non accessible",
+                 pmr="Accessible (logement PMR existant conservé)" if pmr else "Non accessible",
                  particularites="[Plan] Plancher chauffant à eau noyé dans la dalle (1990) : aucun carottage ni trémie sans repérage des tubes.",
-                 contraintes="[Plan] Refends porteurs sur la trame de 3,10 m ; ventilation par la VMC collective. "
-                             "[À vérifier sur site] Le DOE ne dessine pas de gaine dans les noyaux sanitaires : passage des chutes et colonnes "
-                             "entre les cellules dos à dos à confirmer.")
+                 contraintes="[Plan] Refends porteurs sur la trame de 3,10 m conservés (structure existante). "
+                             "[Constat] La gaine des descentes ne se déplace pas : la salle d'eau s'organise autour.")
         A = {"description": f"[Plan] Chambre de {sS} au {et}, desservie par le couloir central, éclairée par une fenêtre "
                              f"(double vitrage d'origine, lame d'air 8 mm, Uw ≈ 3 d'après le DPE 2020). Équipée d'origine d'une cellule "
                              f"sanitaire préfabriquée (1990) et d'un bloc kitchenette.",
@@ -135,43 +144,47 @@ def fiche(l):
              "securite_circulation": "[Plan] Porte palière sur couloir d'évacuation : degré coupe-feu à vérifier.",
              "vigilance": "Amiante : DTA 2017 négatif pour les parties communes, chambres non visitées → repérage avant travaux obligatoire.",
              "observations": vigil_site}
-        F = {"description": f"[Projet] {'Maintien de la structure existante' if conserve else 'Chambre conservée'} et transformation en "
-                            f"studio fonctionnel. Contre le noyau : la gaine technique (fixe), puis une kitchenette réduite à 1,20 m adossée "
-                            f"à la gaine (évier côté gaine), puis la salle d'eau {'PMR (aire de rotation Ø 1,50 m) ' if pmr else ''}(douche, lavabo, WC) "
-                            f"au bout de la gaine, à l'emplacement de la cellule d'origine. Côté opposé : porte d'entrée, penderie, "
-                            f"lit {'140' if couple else '90'} près de la fenêtre ; bureau côté noyau.",
-             "nouvelle_fonction": f"Studio {'PMR ' if pmr else ''}{'couple ' if couple else ''}étudiant",
-             "travaux": "Dépose de la cellule sanitaire et de la kitchenette ; salle d'eau préfabriquée ou traditionnelle neuve ; kitchenette ; "
-                        "mise aux normes électriques ; bouches VMC hygroréglables ; remplacement de la fenêtre ; sols et peintures.",
-             "modifications": "Aucune modification de la structure : les refends et la gaine restent en place.",
-             "amenagements": "Penderie 1 m, bureau, lit, rangements hauts au-dessus de la kitchenette.",
-             "equipements": "Évier, 2 plaques induction, réfrigérateur table-top, hotte à recyclage ; douche, lavabo, WC ; VMC hygro B.",
+        F = {"description": ("[Projet] Principe du dossier du groupe (plan R+4, petits studios) : une chambre = un studio, structure conservée. "
+                             + ("Salle d'eau PMR existante d'environ 4 m² (aire de rotation Ø 1,50 m), kitchenette, lit 90." if pmr else
+                                f"Salle d'eau 1,50 × 2,30 m, kitchenette dessous, lit {'140' if couple else '90'} côté façade (pas de gaine de noyau dans cette chambre)." if not su.get("gaine") else
+                                "Salle d'eau 1,75 × 2,10 m contre la gaine (douche 80 × 120 côté entrée, WC sous la gaine, vasque), kitchenette 2 plaques "
+                                "sous la salle d'eau, lit 90 côté façade, bureau et rangement côté gaine. Porte palière existante réutilisée.")),
+             "nouvelle_fonction": nature + " étudiant" + ("" if not couple else " (2 personnes)"),
+             "travaux": "Dépose de la cellule sanitaire et de la kitchenette ; cloisons de salle d'eau en plaques hydrofuges (7 cm) ; salle d'eau neuve ; "
+                        "kitchenette ; mise aux normes électriques ; bouches VMC hygroréglables ; remplacement de la fenêtre ; sols et peintures.",
+             "modifications": "Aucune modification de la structure : refends et gaine restent en place ; porte palière existante conservée.",
+             "amenagements": "Penderie 1 m, bureau, rangement côté gaine, lit, rangements hauts au-dessus de la kitchenette.",
+             "equipements": "Évier, 2 plaques induction, réfrigérateur table-top, hotte à recyclage ; douche, vasque, WC ; VMC hygro B.",
              "accessibilite": "Studio PMR maintenu (au moins une unité adaptée par niveau)." if pmr else "Pas d'adaptation PMR possible dans cette surface.",
-             "contraintes": "Réseaux d'évacuation imposés par la gaine existante ; aucun percement du plancher chauffant sans repérage ; "
-                            "acoustique entre logements (bruit d'équipement ≤ 30 dB(A), planche R2.2).",
-             "vigilance": "Proposition architecturale non validée techniquement : relevé des réseaux et visite à faire.",
+             "contraintes": "Réseaux d'évacuation imposés par la gaine existante (forme en flèche, qui empiète sur la salle d'eau) ; aucun percement du "
+                            "plancher chauffant sans repérage ; acoustique entre logements (bruit d'équipement ≤ 30 dB(A), planche R2.2).",
+             "vigilance": "Proposition architecturale non validée techniquement : relevé des réseaux et visite à faire ; pointe de la gaine à mesurer sur site.",
              "temporalite": "[Estimation] 3 à 4 semaines par studio, en rénovation par lots de chambres (site occupé possible)."}
         B = [L("Dépose", "Dépose cellule sanitaire, kitchenette et revêtements, évacuation", 1, "forfait", 1400, tva_log),
-             L("Plomberie", f"Salle d'eau {'PMR ' if pmr else ''}neuve (douche, lavabo, WC) raccordée sur gaine", 1, "u", 9800 if pmr else 7200, tva_log),
-             L("Équipements", "Kitchenette 120 cm (évier, 2 feux induction, réfrigérateur, hotte)", 1, "u", 2400, tva_log),
+             L("Cloisons", "Cloisons de salle d'eau en plaques hydrofuges (7 cm)", 8.0, "m²", 65, tva_log),
+             L("Plomberie", f"Salle d'eau {'PMR ' if pmr else ''}neuve (douche, vasque, WC) raccordée sur gaine", 1, "u", 9800 if pmr else 7200, tva_log),
+             L("Équipements", "Kitchenette 2 plaques (évier, induction, réfrigérateur, hotte)", 1, "u", 2400, tva_log),
              L("Électricité", "Mise aux normes et appareillage", S, "m²", 70, tva_log),
              L("Chauffage et ventilation", "Bouches VMC hygroréglables (salle d'eau, cuisine)", 2, "u", 180, tva_log),
              L("Menuiseries", "Fenêtre PVC Uw ≤ 1,3", 1, "u", 1150, tva_log),
-             L("Menuiseries", "Bloc-porte palière EI30", 1, "u", 1250, tva_log)]
+             L("Menuiseries", "Bloc-porte palière EI30 (baie existante)", 1, "u", 1250, tva_log)]
         B += finitions(S, tva_log)
         B.append(L("Mobilier", f"Lit {'140' if couple else '90'}, penderie, bureau, rangements", 1, "forfait", 1700 if couple else 1300, 20))
-        hyp.append(f"Surface du plan : {sS} ; hauteur sous plafond supposée 2,50 m.")
+        hyp.append(f"Surface du plan : {sS}" + (f" ({det})" if det else "") + " ; hauteur sous plafond supposée 2,50 m.")
 
     elif f == "logement":
+        su = SURF_UNITES.get(niv, {}).get(l["nom"], {})
+        det = (f"pièce {su['piece']:.1f} m² + salle d'eau {su['sde']:.1f} m²".replace(".", ",") if su.get("sde") else "")
         E.update(fonction_actuelle="[Plan] Deux chambres d'étudiant contiguës (cellules sanitaires et kitchenettes d'origine).",
-                 fonction_future="[Projet] Logement T1 bis : séjour-cuisine, espace nuit, salle d'eau avec WC, rangements.",
-                 configuration=f"[Projet] Deux anciennes chambres réunies ({sS}) par une baie de 2,40 m dans le refend ; une seule porte palière conservée ; "
-                               f"kitchenette contre le refend (gaine), salle d'eau contre le noyau sanitaire.",
+                 fonction_future="[Projet] Grand studio : pièce de vie d'environ 26 m², salle d'eau d'environ 5 m² avec WC, kitchenette 2 plaques.",
+                 configuration=f"[Projet] Deux anciennes chambres réunies autour du bloc des descentes ({sS}" + (f" : {det}" if det else "") + ") ; "
+                               "refend du noyau démoli, gaine conservée ; salle d'eau sur toute la largeur jusqu'à la gaine, fermée par une cloison basse ; "
+                               "kitchenette adossée à la gaine ; entrée créée à droite de la kitchenette.",
                  capacite="[Projet] 1 à 2 personnes", pmr="Non accessible (cheminements à vérifier)",
                  surface=f"[Plan] Deux chambres d'environ {S / 2:.1f} m² chacune".replace(".", ","),
-                 surface_future=f"[Projet] {sS} (logement réuni, refend ouvert)",
-                 particularites="[Plan] Gaine technique conservée en place à l'angle du refend, côté couloir.",
-                 contraintes="[Estimation] Le refend entre les chambres est sur la trame porteuse : baie à dimensionner par un BET structure (ferroscan, note de calcul).")
+                 surface_future=f"[Projet] {sS}" + (f" dont {det}" if det else ""),
+                 particularites="[Constat] Gaine des descentes EU/EV/EP en forme de flèche (0,80 m de large), accès par une porte depuis le couloir ; elle empiète sur la salle d'eau.",
+                 contraintes="[Estimation] Le refend démoli est sur la trame porteuse de 3,10 m : si c'est un voile, ouverture avec linteau ou poutre (BET structure, ferroscan, note de calcul).")
         A = {"description": f"[Plan] Deux chambres d'environ 16 m² chacune au {et}, chacune avec sa cellule sanitaire préfabriquée et son bloc kitchenette, "
                              "séparées par un refend, desservies par deux portes palières.",
              "defauts": "[Plan] Défauts documentés à l'échelle du foyer : enveloppe non isolée, menuiseries d'origine, VMC autoréglable, DPE E.",
@@ -180,33 +193,34 @@ def fiche(l):
              "equipements": "[À vérifier sur site]", "accessibilite": "[Plan] Chambres non adaptées PMR.",
              "securite_circulation": "[Plan] Portes palières sur couloir d'évacuation : degré coupe-feu à vérifier.",
              "vigilance": "Repérage amiante avant travaux (colles, joints des cellules).", "observations": vigil_site}
-        F = {"description": "[Projet] Logement d'une pièce et demie : le refend entre les deux chambres est ouvert jusqu'au trumeau de façade "
-                            "(plus de mur entre l'entrée et la salle d'eau) ; une seule porte, près du refend. D'un côté, salle d'eau d'environ 5 m² "
-                            "(douche, lavabo, WC) adossée à la gaine du noyau, et espace nuit avec lit 140 et penderie ; de l'autre, kitchenette de "
-                            "1,80 m le long du noyau après sa gaine, table et canapé côté fenêtre.",
-             "nouvelle_fonction": "Logement T1 bis",
-             "travaux": "Ouverture du refend entre les deux chambres (trumeau de façade conservé) avec reprise structurelle ; suppression d'une porte palière (rebouchage coupe-feu) ; "
-                        "dépose des deux cellules ; cloisons de la salle d'eau ; kitchenette ; électricité ; VMC ; deux fenêtres ; sols, peintures.",
-             "modifications": "Baie dans un refend porteur (à valider) ; rebouchage d'une porte palière.",
-             "amenagements": "Penderie, rangements hauts, table pour 2, canapé.",
-             "equipements": "Kitchenette 180 cm (évier, 2 feux, four combiné, réfrigérateur), douche 90 × 90, lavabo, WC suspendu, VMC hygro B.",
-             "accessibilite": "Non prévu PMR.", "contraintes": "Gaine et noyau sanitaire conservés ; plancher chauffant ; validation structure obligatoire.",
+        F = {"description": "[Projet] Principe du dossier du groupe (plan R+3, grands studios) : les deux chambres sont réunies autour du bloc des "
+                            "descentes conservé. Salle d'eau d'environ 5 m² côté ouest, sur toute la largeur jusqu'à la gaine (douche 100 × 145, vasque, "
+                            "WC contre la gaine), fermée par une cloison basse à 1,85 m du couloir, porte ouvrant vers la pièce. Kitchenette 2 plaques "
+                            "adossée à la gaine et à la cloison de la salle d'eau, arrêtée au nu de la cloison basse. Entrée créée à droite de la "
+                            "kitchenette, anciennes portes rebouchées. Pièce de vie : lit 140, table, canapé, bureau, penderie.",
+             "nouvelle_fonction": "Grand studio",
+             "travaux": "Démolition du refend du noyau (bloc des descentes conservé) avec reprise structurelle ; création d'une porte palière, rebouchage "
+                        "coupe-feu des deux anciennes ; dépose des deux cellules ; cloisons de la salle d'eau ; kitchenette ; électricité ; VMC ; deux fenêtres ; sols, peintures.",
+             "modifications": "Refend porteur démoli (à valider BET) ; une baie palière créée, deux rebouchées.",
+             "amenagements": "Penderie, rangements hauts, table pour 2, canapé, bureau.",
+             "equipements": "Kitchenette 2 plaques (évier, réfrigérateur, hotte), douche 100 × 145, vasque, WC suspendu, VMC hygro B.",
+             "accessibilite": "Non prévu PMR.", "contraintes": "Gaine des descentes conservée (forme en flèche) ; plancher chauffant ; validation structure obligatoire.",
              "vigilance": "Décision structurelle à confirmer par un BET avant toute démolition.",
-             "temporalite": "[Estimation] 6 à 8 semaines par logement, après validation structure."}
+             "temporalite": "[Estimation] 6 à 8 semaines par grand studio, après validation structure."}
         B = [L("Gros œuvre", "Étude BET structure, ferroscan et note de calcul", 1, "forfait", 1800, tva_log),
-             L("Gros œuvre", "Ouverture du refend béton (≈ 4 m) : sciage, poutre de reprise, renforts (à valider BET)", 1, "forfait", 9500, tva_log),
+             L("Gros œuvre", "Démolition du refend du noyau (≈ 3,5 m) : sciage, linteau ou poutre de reprise (à valider BET)", 1, "forfait", 9500, tva_log),
              L("Démolition", "Dépose de deux cellules sanitaires, deux kitchenettes et revêtements", 1, "forfait", 2300, tva_log),
-             L("Gros œuvre", "Suppression d'une porte palière : dépose et rebouchage coupe-feu", 1, "forfait", 900, tva_log),
-             L("Cloisons", "Cloisons de salle d'eau en plaques hydrofuges", 10.0, "m²", 65, tva_log),
-             L("Plomberie", "Salle d'eau neuve (douche, lavabo, WC) raccordée sur gaine", 1, "u", 7800, tva_log),
-             L("Équipements", "Kitchenette 180 cm équipée", 1, "u", 3600, tva_log),
+             L("Gros œuvre", "Création d'une baie palière et rebouchage coupe-feu des deux anciennes", 1, "forfait", 2200, tva_log),
+             L("Cloisons", "Cloisons de salle d'eau en plaques hydrofuges (7 cm)", 10.0, "m²", 65, tva_log),
+             L("Plomberie", "Salle d'eau neuve (douche, vasque, WC) raccordée sur gaine", 1, "u", 7800, tva_log),
+             L("Équipements", "Kitchenette 2 plaques équipée", 1, "u", 2800, tva_log),
              L("Électricité", "Installation neuve du logement", S, "m²", 75, tva_log),
              L("Chauffage et ventilation", "Bouches VMC hygroréglables", 3, "u", 180, tva_log),
              L("Menuiseries", "Fenêtres PVC Uw ≤ 1,3", 2, "u", 1150, tva_log),
              L("Menuiseries", "Bloc-porte palière EI30", 1, "u", 1250, tva_log)]
         B += finitions(S, tva_log)
-        B.append(L("Mobilier", "Lit 140, canapé, table, penderie, rangements", 1, "forfait", 2900, 20))
-        hyp.append("Prix de la baie hors renforcement exceptionnel : à reprendre après note de calcul.")
+        B.append(L("Mobilier", "Lit 140, canapé, table, bureau, penderie, rangements", 1, "forfait", 2900, 20))
+        hyp.append("Prix de la démolition hors renforcement exceptionnel : à reprendre après note de calcul.")
 
     elif f in ("gaine", "vo"):
         dans_toit = niv == "terrasse"
@@ -225,11 +239,13 @@ def fiche(l):
                     "(R+1), Ex10a (R+2) et Ex11a (R+3) ; le R+4 reprend le R+3. "
                     + (f"Débouché en toiture : {TOIT[gid]}." if gid in TOIT else "[À vérifier sur site] Débouché en toiture non identifié sur le plan de terrasse."))
         if re.match(r"gaine [sn]\d", l["nom"].lower()):
-            vertical = ("[Constat] Gaine relevée par le groupe (annotations des plans des étages 1 et 2) : sur l'axe du noyau sanitaire, "
-                        "à la place des deux kitchenettes d'origine dos à dos, du couloir jusqu'à la pointe des cellules sanitaires. Présente aux 4 niveaux de logement "
-                        "(R+1 à R+4), au même emplacement. Ne peut pas être déplacée.\n[À vérifier sur site] Débouché en toiture.")
-            E["configuration"] = f"[Constat] Emprise d'environ {sS} (≈ 0,75 × 1,65 m), sur l'axe du noyau sanitaire, contre le mur du couloir."
-            E["particularites"] = "[Constat] Dessert la kitchenette et la salle d'eau de chaque côté du noyau. [À vérifier sur site] Nature des réseaux."
+            vertical = ("[Constat] Gaine des descentes EU/EV/EP relevée par le groupe (plans annotés des étages 1 et 2, dossier R+3/R+4) : sur l'axe "
+                        "du noyau sanitaire, contre le mur du couloir, avec sa porte d'accès depuis le couloir. Sa forme réelle est une FLÈCHE et non un "
+                        "rectangle : 0,80 m de large, côtés droits jusqu'à environ 1,30 m du couloir, puis pointe vers la façade à environ 1,73 m ; elle "
+                        "empiète sur les salles d'eau des logements voisins. Présente aux 4 niveaux de logement (R+1 à R+4), au même emplacement. "
+                        "Ne peut pas être déplacée.\n[À vérifier sur site] Longueur exacte de la pointe (le dossier du groupe indique 0,80 × 1,40 m hors tout) ; débouché en toiture.")
+            E["configuration"] = "[Constat] Flèche de 0,80 m de large, côtés droits sur ≈ 1,30 m puis pointe à ≈ 1,73 m du couloir (≈ 1,2 m² hors tout), sur l'axe du noyau sanitaire."
+            E["particularites"] = "[Constat] Dessert les salles d'eau et kitchenettes de part et d'autre du noyau ; accès par une porte depuis le couloir. [À vérifier sur site] Nature des réseaux."
         A = {"description": f"[Plan] {'Vide-ordures' if f == 'vo' else 'Gaine technique'} au {et}.\n" + (vertical if not dans_toit else ""),
              "problemes_techniques": "[À vérifier sur site] Nature et état des réseaux, calfeutrements coupe-feu, trappes d'accès.",
              "vigilance": "Ne pas déplacer ni supprimer : la gaine dessert les salles d'eau et kitchenettes voisines.", "observations": vigil_site}
@@ -640,14 +656,14 @@ def synthese(out):
         "postes": [{"nom": k, "ttc": round(v)} for k, v in sorted(postes.items(), key=lambda kv: -kv[1])[:5]],
         "chiffres": [
             {"valeur": "≈ 5 350 m²", "libelle": "de plancher hors parking, 3 bâtiments"},
-            {"valeur": str(nb(lambda l: l["nom"].startswith("Ch.") and l["niveau"] in ("r1", "r4")) + nb(lambda l: l["nom"].startswith("Ch.") and l["niveau"] in ("r2", "r3"))),
-             "libelle": "studios aménagés (R+1 à R+4)"},
-            {"valeur": str(nb(lambda l: l["nom"].startswith("Logement"))), "libelle": "logements regroupés (R+2, R+3)"},
+            {"valeur": str(nb(lambda l: re.match(r"(Studio|Logement couple) ", l["nom"]) and l["niveau"] in ("r1", "r2", "r3", "r4"))),
+             "libelle": "studios et logements couple (R+1 à R+4)"},
+            {"valeur": str(nb(lambda l: l["nom"].startswith("Grand studio"))), "libelle": "grands studios (R+2, R+3)"},
             {"valeur": "115", "libelle": "places de parking"},
             {"valeur": "E → B/C", "libelle": "objectif DPE du foyer (243 kWhep/m².an)"},
         ],
         "enjeux": [
-            {"titre": "Structure", "texte": "Terrasse du RDC haut à vérifier (5 kN/m²) ; baies dans les refends des logements à valider par un BET."},
+            {"titre": "Structure", "texte": "Terrasse du RDC haut à vérifier (5 kN/m²) ; refends démolis des grands studios à valider par un BET."},
             {"titre": "Sécurité ERP", "texte": "3e catégorie probable : isolements REI 60 à 120 avec le foyer et le parking, SSI neuf, désenfumage."},
             {"titre": "Énergie", "texte": "Isolation par l'extérieur, menuiseries, VMC double flux et pompe à chaleur pour sortir de l'étiquette E."},
             {"titre": "Accessibilité", "texte": "Un seul ascenseur entre RDC bas et RDC haut : second appareil ou rampe à prévoir."},

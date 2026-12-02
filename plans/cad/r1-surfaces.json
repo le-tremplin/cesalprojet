@@ -1,0 +1,219 @@
+{
+ "Logement couple 101": {
+  "type": "Logement couple",
+  "total": 26.1,
+  "sde": 3.4,
+  "piece": 22.7,
+  "gaine": false
+ },
+ "Studio 102": {
+  "type": "Studio",
+  "total": 15.8,
+  "sde": 3.4,
+  "piece": 12.4,
+  "gaine": false
+ },
+ "Studio 103": {
+  "type": "Studio",
+  "total": 15.0,
+  "sde": 3.3,
+  "piece": 11.7,
+  "gaine": true
+ },
+ "Studio 104": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 105": {
+  "type": "Studio",
+  "total": 15.5,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 106": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 107": {
+  "type": "Studio",
+  "total": 15.1,
+  "sde": 3.3,
+  "piece": 11.8,
+  "gaine": true
+ },
+ "Studio 108": {
+  "type": "Studio",
+  "total": 15.9,
+  "sde": 3.3,
+  "piece": 12.7,
+  "gaine": true
+ },
+ "Studio 109": {
+  "type": "Studio",
+  "total": 15.9,
+  "sde": 3.3,
+  "piece": 12.7,
+  "gaine": true
+ },
+ "Studio 110": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.1,
+  "gaine": true
+ },
+ "Studio 111": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 112": {
+  "type": "Studio",
+  "total": 15.6,
+  "sde": 3.3,
+  "piece": 12.3,
+  "gaine": true
+ },
+ "Studio 113": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.1,
+  "gaine": true
+ },
+ "Studio 114": {
+  "type": "Studio",
+  "total": 15.5,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 115": {
+  "type": "Studio",
+  "total": 15.5,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 116": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.2,
+  "gaine": true
+ },
+ "Studio 117": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.1,
+  "gaine": true
+ },
+ "Studio 118": {
+  "type": "Studio",
+  "total": 16.1,
+  "sde": 3.3,
+  "piece": 12.8,
+  "gaine": true
+ },
+ "Studio 119": {
+  "type": "Studio",
+  "total": 15.9,
+  "sde": 3.3,
+  "piece": 12.6,
+  "gaine": true
+ },
+ "Studio 120": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.3,
+  "piece": 12.1,
+  "gaine": true
+ },
+ "Studio 121": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.4,
+  "piece": 11.9,
+  "gaine": false
+ },
+ "Studio 122": {
+  "type": "Studio",
+  "total": 15.7,
+  "sde": 3.3,
+  "piece": 12.5,
+  "gaine": true
+ },
+ "Studio 123": {
+  "type": "Studio",
+  "total": 15.6,
+  "sde": 3.3,
+  "piece": 12.3,
+  "gaine": true
+ },
+ "Studio 124": {
+  "type": "Studio",
+  "total": 15.2,
+  "sde": 3.3,
+  "piece": 11.9,
+  "gaine": true
+ },
+ "Studio 125": {
+  "type": "Studio",
+  "total": 15.6,
+  "sde": 3.3,
+  "piece": 12.3,
+  "gaine": true
+ },
+ "Studio PMR 126": {
+  "type": "Studio PMR",
+  "total": 16.0,
+  "sde": 4.1,
+  "piece": 11.9,
+  "gaine": false
+ },
+ "Logement couple 127": {
+  "type": "Logement couple",
+  "total": 21.3,
+  "sde": 3.2,
+  "piece": 18.1,
+  "gaine": false
+ },
+ "Studio 128": {
+  "type": "Studio",
+  "total": 16.8,
+  "sde": 3.4,
+  "piece": 13.4,
+  "gaine": false
+ },
+ "Studio 129": {
+  "type": "Studio",
+  "total": 18.1,
+  "sde": 3.4,
+  "piece": 14.7,
+  "gaine": false
+ },
+ "Studio 130": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.4,
+  "piece": 12.0,
+  "gaine": false
+ },
+ "Studio 131": {
+  "type": "Studio",
+  "total": 16.1,
+  "sde": 3.5,
+  "piece": 12.6,
+  "gaine": false
+ }
+}

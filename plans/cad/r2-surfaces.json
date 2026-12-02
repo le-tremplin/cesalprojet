@@ -1,0 +1,128 @@
+{
+ "Logement couple 201": {
+  "type": "Logement couple",
+  "total": 26.1,
+  "sde": 3.4,
+  "piece": 22.7,
+  "gaine": false
+ },
+ "Studio 202": {
+  "type": "Studio",
+  "total": 15.8,
+  "sde": 3.4,
+  "piece": 12.4,
+  "gaine": false
+ },
+ "Grand studio 203": {
+  "type": "Grand studio",
+  "total": 31.2,
+  "sde": 4.8,
+  "piece": 26.4,
+  "gaine": true
+ },
+ "Grand studio 204": {
+  "type": "Grand studio",
+  "total": 31.7,
+  "sde": 5.2,
+  "piece": 26.5,
+  "gaine": true
+ },
+ "Grand studio 205": {
+  "type": "Grand studio",
+  "total": 31.8,
+  "sde": 4.8,
+  "piece": 27.0,
+  "gaine": true
+ },
+ "Grand studio 206": {
+  "type": "Grand studio",
+  "total": 32.1,
+  "sde": 5.3,
+  "piece": 26.7,
+  "gaine": true
+ },
+ "Grand studio 207": {
+  "type": "Grand studio",
+  "total": 31.8,
+  "sde": 5.2,
+  "piece": 26.6,
+  "gaine": true
+ },
+ "Grand studio 208": {
+  "type": "Grand studio",
+  "total": 31.7,
+  "sde": 5.2,
+  "piece": 26.5,
+  "gaine": true
+ },
+ "Grand studio 209": {
+  "type": "Grand studio",
+  "total": 31.7,
+  "sde": 5.2,
+  "piece": 26.5,
+  "gaine": true
+ },
+ "Grand studio 210": {
+  "type": "Grand studio",
+  "total": 32.2,
+  "sde": 5.2,
+  "piece": 27.0,
+  "gaine": true
+ },
+ "Grand studio 211": {
+  "type": "Grand studio",
+  "total": 32.0,
+  "sde": 5.3,
+  "piece": 26.7,
+  "gaine": true
+ },
+ "Studio 212": {
+  "type": "Studio",
+  "total": 15.4,
+  "sde": 3.4,
+  "piece": 11.9,
+  "gaine": false
+ },
+ "Grand studio 213": {
+  "type": "Grand studio",
+  "total": 32.1,
+  "sde": 5.2,
+  "piece": 26.9,
+  "gaine": true
+ },
+ "Grand studio 214": {
+  "type": "Grand studio",
+  "total": 31.6,
+  "sde": 4.8,
+  "piece": 26.8,
+  "gaine": true
+ },
+ "Studio PMR 215": {
+  "type": "Studio PMR",
+  "total": 16.0,
+  "sde": 4.1,
+  "piece": 11.9,
+  "gaine": false
+ },
+ "Logement couple 216": {
+  "type": "Logement couple",
+  "total": 21.3,
+  "sde": 3.2,
+  "piece": 18.1,
+  "gaine": false
+ },
+ "Grand studio 217": {
+  "type": "Grand studio",
+  "total": 35.7,
+  "sde": 3.4,
+  "piece": 32.2,
+  "gaine": false
+ },
+ "Grand studio 218": {
+  "type": "Grand studio",
+  "total": 32.7,
+  "sde": 3.4,
+  "piece": 29.3,
+  "gaine": false
+ }
+}

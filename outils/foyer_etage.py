@@ -37,8 +37,13 @@ A_VERIFIER = [
     "Aménagements intérieurs : proposition architecturale, non validée techniquement (réseaux à relever).",
     "Chambres de l'aile est (murs biais) : aménagement dessiné dans un repère approché, à ajuster sur relevé.",
     "Partie est de la barre (axes 10 à 23) : le DOE ne dessine aucune gaine hachurée ; aucune n'a été ajoutée.",
-    "R+2 / R+3 : le refend entre deux chambres réunies est ouvert jusqu'au trumeau de façade : à valider par un BET.",
-    "Numérotation des chambres : numérotation d'étude, absente du DOE.",
+    "R+2 / R+3 (grands studios) : le refend du noyau entre deux anciennes chambres est démoli, seul le bloc des descentes "
+    "est conservé (principe du dossier du groupe, plans R+3/R+4) : rôle porteur à vérifier par un BET (linteau ou poutre).",
+    "Gaines des descentes EU/EV/EP : en flèche, 0,80 m de large, côtés droits jusqu'à 1,30 m du mur du couloir puis pointe "
+    "à 1,73 m (relevé du DOE) ; le dossier du groupe donne 0,80 x 1,40 m hors tout : pointe à confirmer sur site.",
+    "Portes palières des studios : baies existantes réutilisées, près de la cloison opposée au noyau (dossier du groupe) ; "
+    "aile est et bloc ouest : position à vérifier.",
+    "Numérotation : celle du dossier du groupe (ouest, rangée sud, rangée nord, aile est).",
 ]
 
 
@@ -78,117 +83,160 @@ for i, (x0, y0, x1, y1) in enumerate(GAINES, 1):
 # Gaines techniques des noyaux sanitaires, relevées par le groupe (annotations bleues étage 1, jaunes étage 2) :
 # l'espace entre les deux kitchenettes d'origine, dos à dos sur l'axe du noyau, du mur du couloir jusqu'à la pointe
 # des cellules sanitaires. Identiques aux 4 niveaux de logement ; elles ne peuvent pas être déplacées.
-GW, GD = 0.37, 1.75          # demi-largeur (m) depuis l'axe du noyau, profondeur (m) depuis l'axe du mur du couloir
-GP = GW - EP_REFEND / 2      # débord de la gaine dans chaque chambre (m)
+# Forme réelle (DOE, annotations roses du groupe) : une FLÈCHE, pas un rectangle. 0,80 m de large, côtés droits jusqu'à
+# 1,30 m de l'axe du mur du couloir, puis pointe sur l'axe du noyau à 1,73 m : elle déborde dans les salles d'eau.
+G_DEMI, G_DROIT, G_POINTE = 0.40, 1.30, 1.73
+GW, GD = G_DEMI, G_POINTE
+GP = G_DEMI - EP_REFEND / 2  # débord de la gaine dans chaque logement (m) depuis la face du refend
+GAINE_POLY = {}              # nom → contour en pixels
+
+
+def fleche(xn, y_c, sg):
+    return [(xn + u * PX, y_c + sg * v * PX) for u, v in
+            [(-G_DEMI, 0.0), (G_DEMI, 0.0), (G_DEMI, G_DROIT), (0.0, G_POINTE), (-G_DEMI, G_DROIT)]]
+
+
 for i, xn in enumerate([1253, 1744, 2234, 2738, 3227, 3718, 4210, 4699, 5204], 1):
+    GAINE_POLY[f"Gaine S{i}"] = fleche(xn, Y_CS, 1)
     boites.append(("A-GAINES", f"Gaine S{i}", xn - GW * PX, Y_CS, xn + GW * PX, Y_CS + GD * PX, "C"))
 for i, xn in enumerate([1253, 1744], 1):
+    GAINE_POLY[f"Gaine N{i}"] = fleche(xn, Y_CN, -1)
     boites.append(("A-GAINES", f"Gaine N{i}", xn - GW * PX, Y_CN - GD * PX, xn + GW * PX, Y_CN, "C"))
+
+
+def forme_boite(b):
+    """Contour (mètres) d'une gaine ou d'un ascenseur : flèche pour les gaines des noyaux, rectangle sinon."""
+    if b[1] in GAINE_POLY:
+        return Polygon([m(*p) for p in GAINE_POLY[b[1]]])
+    return box(*m(b[2], b[5]), *m(b[4], b[3]))
 # le refend s'arrête au droit de la gaine (la gaine est un vide continu sur toute sa largeur, comme sur le DOE)
 GAINES_NOYAUX = [b for b in boites if b[1].startswith(("Gaine S", "Gaine N"))]
 boites.append(("A-ASCENSEURS", "Ascenseur nord", 2305, 1241, 2476, 1354, "C"))
 boites.append(("A-ASCENSEURS", "Ascenseur est", 5620, 2530, 5788, 2620, "C"))
 boites.append(("A-GAINES", "Vide-ordures", 5620, 2280, 5788, 2505, "C"))
 # Paires réunies (R+2, R+3) : cloison du milieu = cloison « gaine » (non porteuse de cellules), entre deux noyaux
-PAIRES_SUD = [1498, 1989, 2486, 2982, 3474, 3964, 4455, 4953, 5448]
-PAIRES_NORD = [1498]
+SDE = {}        # index de l'unité → contour de sa salle d'eau (pixels), pour le calcul pièce / SdE
 legers = []     # cloisons d'aménagement (dessinées, mais exclues du contour des unités)
 unites = []     # (nom affiché, numéro, point pixels) : chaque chambre / logement = une zone cliquable
-PORTE_DEPUIS_CLOISON = 0.70   # m : la porte laisse la place au placard technique (gaine) contre la cloison, comme sur le DOE
+PORTE_DEPUIS_CLOISON = 0.15   # m : porte palière existante, contre la cloison opposée au noyau (dossier du groupe, R+4)
+
+
+def unite(nom, pt, sde=None):
+    if sde:
+        SDE[len(unites)] = sde
+    unites.append((nom, "", pt))
 
 
 def mur_leger(pts, ep=0.08):
     legers.append((LineString([m(*p) for p in pts]), ep))
 
 
-def amenager(O, U, V, W, D, lit=0.90, pmr=False, cuisine=True, gaine=True):
-    """Aménagement d'une chambre dans un repère local (mètres) :
-    O = coin (côté cloison « gaine », côté couloir) en pixels ; U = vecteur unité (pixels / m) vers le noyau sanitaire ;
-    V = vecteur unité vers la façade ; W = largeur utile, D = profondeur utile.
-    Kitchenette contre la gaine, salle d'eau contre le noyau (réseaux existants), penderie, lit, bureau."""
-    P = lambda u, v: (O[0] + u * U[0] + v * V[0], O[1] + u * U[1] + v * V[1])
+def cote_vers(seg, vec):
+    """Sens d'ouverture (+1 / -1) pour qu'une porte posée sur seg (pixels) ouvre dans la direction vec (pixels)."""
+    (x0, y0), (x1, y1) = seg[0], seg[-1]
+    ux, uy = x1 - x0, -(y1 - y0)                 # en mètres, y vers le haut
+    nx, ny = -uy, ux
+    return 1 if nx * vec[0] + ny * (-vec[1]) > 0 else -1
+
+
+def cercle(c, r):
+    return [(c[0] + r * PX * math.cos(t * math.pi / 6), c[1] + r * PX * math.sin(t * math.pi / 6)) for t in range(13)]
+
+
+def amenager(O, U, V, W, D, lit=0.90, pmr=False, cuisine=True, gaine=True, decal=0.0):
+    """Petit studio (principe du dossier du groupe, plan R+4) dans un repère local en mètres :
+    O = coin côté entrée (cloison opposée au noyau) et côté couloir, en pixels ; U = vecteur unité (pixels / m) vers le
+    noyau ; V = vecteur unité vers la façade ; W = largeur utile, D = profondeur utile.
+    Salle d'eau 1,75 x 2,10 contre la gaine (douche 80 x 120 côté entrée, WC sous la gaine, vasque), kitchenette sous la
+    salle d'eau, lit 90 côté façade, bureau et rangement côté gaine. Renvoie le contour de la salle d'eau (pixels)."""
+    P0 = lambda u, v: (O[0] + u * U[0] + v * V[0], O[1] + u * U[1] + v * V[1])
+    P = lambda u, v: P0(u, v + decal)          # bloc salle d'eau + kitchenette, décalé si la porte palière l'impose
     rect = lambda u0, v0, u1, v1: [P(u0, v0), P(u1, v0), P(u1, v1), P(u0, v1), P(u0, v0)]
-    # Contre le noyau (u = W) : la gaine occupe u ∈ [W-gp, W], v ∈ [0, 1,65]. Kitchenette réduite à 1,20 m adossée
-    # à la gaine (évier côté gaine), puis salle d'eau après la gaine ; côté opposé : porte, penderie, lit.
-    gp = GP if gaine else 0.0
-    ls = 2.05 if pmr else 1.30           # largeur de la salle d'eau
-    v0 = GD - 0.10 + 0.05                # la salle d'eau commence au bout de la gaine
-    v1 = v0 + (2.40 if pmr else 2.15)
-    u0 = W - ls
-    mur_leger([P(W, v0), P(u0, v0), P(u0, v1), P(W, v1)])
-    porte([P(u0, v0), P(u0, v1)], 0.20, larg=0.90 if pmr else 0.73, ep=0.08, cote=-1)
-    equip.append(rect(W - 0.90, v1 - 0.95, W - 0.05, v1 - 0.05))                      # douche
-    equip.append([P(W - 0.90, v1 - 0.95), P(W - 0.05, v1 - 0.05)])
-    equip.append(rect(W - 0.50, v0 + 0.05, W - 0.05, v0 + 0.55))                      # lavabo
-    equip.append(rect(u0 + 0.05, v0 + 0.15, u0 + 0.45, v0 + 0.75))                    # WC
-    if cuisine:                                                                         # kitchenette 1,20 m contre la gaine
-        k0, k1 = W - gp - 0.60, W - gp
-        equip.append(rect(k0, 0.15, k1, 1.35))
-        equip.append(rect(k0 + 0.10, 0.20, k1 - 0.10, 0.60))                         # évier (près de la gaine)
-        for dv in (0.90, 1.15):
-            c = P((k0 + k1) / 2, dv)
-            equip.append([(c[0] + 0.10 * PX * math.cos(t * math.pi / 6), c[1] + 0.10 * PX * math.sin(t * math.pi / 6)) for t in range(13)])
+    rect0 = lambda u0, v0, u1, v1: [P0(u0, v0), P0(u1, v0), P0(u1, v1), P0(u0, v1), P0(u0, v0)]
     if pmr:
-        a = [P(u0 / 2 + 0.10 + 0.75 * math.cos(t * math.pi / 12), 2.40 + 0.75 * math.sin(t * math.pi / 12)) for t in range(25)]
-        equip.append(a)                                                                 # aire de rotation Ø 1,50
-    v_pend = 1.05                                                                       # après le débattement de la porte
-    equip.append(rect(0.0, v_pend, 0.60, v_pend + 1.00))                                # penderie
-    equip.append([P(0.0, v_pend), P(0.60, v_pend + 1.00)])
-    equip.append(rect(0.0, D - 1.95, lit, D - 0.05))                                    # lit
-    equip.append(rect(0.05, D - 0.50, lit - 0.05, D - 0.10))                           # oreiller
-    if D - v1 > 1.35:
-        equip.append(rect(W - 0.60, D - 1.25, W, D - 0.10))                             # bureau
-
-
-def baie_x(x0, x1, y_c, y_f, sg):
-    """Repère d'une baie de la barre : renvoie (O, U, V, W, D) depuis la cloison « gaine »."""
-    return x0, x1
+        ls, ps = 1.70, 2.40          # salle d'eau PMR existante (~4,1 m²)
+    elif gaine:
+        ls, ps = 1.75, 2.10
+    else:
+        ls, ps = 1.50, 2.30          # unités sans gaine de noyau (bloc ouest, aile est)
+    u0 = W - ls
+    mur_leger(([P(W, 0.0)] if decal else []) + [P(u0, 0.0), P(u0, ps), P(W, ps)])
+    lp = 0.90 if pmr else 0.70
+    seg = [P(u0, ps), P(u0, 0.0)]
+    porte(seg, 0.12, larg=lp, ep=0.08, cote=cote_vers(seg, (-U[0], -U[1])))          # ouvre vers la pièce                   # porte de la salle d'eau
+    if pmr:
+        equip.append(rect(W - 0.95, 0.05, W - 0.05, 0.95))                              # douche de plain-pied
+        equip.append([P(W - 0.95, 0.05), P(W - 0.05, 0.95)])
+        equip.append(rect(u0 + 0.05, 0.10, u0 + 0.45, 0.75))                            # WC
+        equip.append(rect(W - 0.55, ps - 0.50, W - 0.05, ps - 0.05))                    # lavabo
+        equip.append([P(u0 + ls / 2 + 0.75 * math.cos(t * math.pi / 12), 1.30 + 0.75 * math.sin(t * math.pi / 12)) for t in range(25)])
+    else:
+        equip.append(rect(u0 + 0.05, 0.05, u0 + 0.85, 1.25))                            # douche 80 x 120 côté entrée
+        equip.append([P(u0 + 0.05, 0.05), P(u0 + 0.85, 1.25)])
+        equip.append(rect(W - 0.75, ps - 0.65, W - 0.35, ps - 0.05))                    # WC sous la gaine
+        equip.append(rect(W - 1.25, ps - 0.45, W - 0.80, ps - 0.05))                    # vasque
+    if cuisine:                                                                          # kitchenette sous la salle d'eau
+        k0, k1 = ps + 0.05, ps + 0.65
+        equip.append(rect(u0, k0, W, k1))
+        equip.append(rect(W - 0.55, k0 + 0.10, W - 0.15, k1 - 0.10))                    # évier
+        for du in (0.30, 0.62):
+            equip.append(cercle(P(u0 + du, (k0 + k1) / 2), 0.10))                       # 2 plaques
+    equip.append(rect0(0.0, 1.05, 0.60, 2.05))                                            # penderie
+    equip.append([P0(0.0, 1.05), P0(0.60, 2.05)])
+    equip.append(rect0(0.0, D - 1.95, lit, D - 0.05))                                    # lit côté façade
+    equip.append(rect0(0.05, D - 0.50, lit - 0.05, D - 0.10))                            # oreiller
+    if D - ps - decal > 2.40:
+        equip.append(rect0(W - 1.20, D - 0.60, W, D - 0.05))                             # bureau côté gaine
+        equip.append(rect0(W - 0.45, ps + 0.85, W, ps + 1.75))                           # rangement côté gaine
+    return rect(u0, 0.0, W, ps)
 
 
 def repere_baie(a, b, y_c, y_f):
-    """a, b : cloisons (pixels) ; le côté « gaine » est la cloison qui n'est pas un noyau sanitaire."""
+    """a, b : cloisons (pixels) ; origine contre la cloison qui n'est pas un noyau sanitaire (côté entrée)."""
     sg = 1 if y_f > y_c else -1
     xn, xk = (a, b) if b in NOYAUX else (b, a)
     d = 1 if xk > xn else -1
-    O = (xn + d * 0.10 * PX, y_c + sg * 0.10 * PX)
+    O = (xn + d * 0.08 * PX, y_c + sg * 0.10 * PX)
     U, V = (d * PX, 0.0), (0.0, sg * PX)
-    W = abs(xk - xn) / PX - 0.20
+    W = abs(xk - xn) / PX - 0.18
     D = abs(y_f - y_c) / PX - 0.25
     return O, U, V, W, D, xn, sg
 
 
-def logement(a, mid, c, y_c, y_f):
-    """Réunit les baies [a, mid] et [mid, c] (mid = refend entre deux noyaux) : refend ouvert jusqu'au trumeau de
-    façade (0,55 m conservé, à valider BET), une seule porte (près de mid, côté c). Côté a : salle d'eau adossée à la
-    gaine du noyau a, lit 140 ; côté c : kitchenette 1,80 m le long du noyau c après sa gaine, table, canapé.
-    y_c = mur du couloir, y_f = façade (pixels)."""
+def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
+    """Grand studio (principe du dossier du groupe, plan R+3) : deux anciennes chambres [a, xc] et [xc, c] réunies
+    autour du bloc des descentes (gaine du noyau xc), refend du noyau démoli. Salle d'eau côté a, sur toute la largeur
+    jusqu'à la gaine, fermée par une cloison basse à 1,85 m du couloir (porte ouvrant vers la pièce) ; kitchenette
+    2 plaques adossée à la gaine et à la cloison de la salle d'eau ; entrée créée à droite de la kitchenette (anciennes
+    portes rebouchées). Renvoie (point de l'unité, contour de la salle d'eau)."""
     sg = 1 if y_f > y_c else -1
-    mur([(mid, y_f - sg * 0.55 * PX), (mid, y_f)], EP_REFEND, True)     # trumeau de façade conservé
-    d = 1 if a < mid else -1
+    O = (a + 0.08 * PX, y_c + sg * 0.10 * PX)
+    P = lambda u, v: (O[0] + u * PX, O[1] + sg * v * PX)
+    rect = lambda u0, v0, u1, v1: [P(u0, v0), P(u1, v0), P(u1, v1), P(u0, v1), P(u0, v0)]
+    uc = (xc - a) / PX - 0.08                 # axe du noyau
+    W = (c - a) / PX - 0.16
     D = abs(y_f - y_c) / PX - 0.25
-    # côté a : salle d'eau contre la gaine a
-    Oa = (a + d * 0.10 * PX, y_c + sg * 0.10 * PX)
-    Pa = lambda u, v: (Oa[0] + d * u * PX, Oa[1] + sg * v * PX)
-    ra = lambda u0, v0, u1, v1: [Pa(u0, v0), Pa(u1, v0), Pa(u1, v1), Pa(u0, v1), Pa(u0, v0)]
-    mur_leger([Pa(2.25, 0.0), Pa(2.25, 2.40), Pa(0.0, 2.40)])
-    porte([Pa(2.25, 2.40), Pa(2.25, 0.0)], 0.70, larg=0.80, ep=0.08, cote=1)
-    equip.extend([ra(GP + 0.05, 0.15, GP + 0.45, 0.75),                              # WC contre la gaine
-                  ra(GP + 0.05, 1.10, GP + 0.55, 1.55),                              # lavabo
-                  ra(1.30, 1.45, 2.20, 2.35), [Pa(1.30, 1.45), Pa(2.20, 2.35)]])     # douche
-    equip.extend([ra(0.05, D - 2.00, 1.45, D - 0.10), ra(0.10, D - 0.50, 1.40, D - 0.15), ra(2.30, 2.60, 2.90, 3.60)])
-    # côté c : kitchenette le long du noyau c, après la gaine c ; table ; canapé contre le trumeau
-    Ok = (c - d * 0.10 * PX, y_c + sg * 0.10 * PX)
-    Pk = lambda u, v: (Ok[0] - d * u * PX, Ok[1] + sg * v * PX)
-    rk = lambda u0, v0, u1, v1: [Pk(u0, v0), Pk(u1, v0), Pk(u1, v1), Pk(u0, v1), Pk(u0, v0)]
-    equip.extend([rk(0.0, GD - 0.05, 0.62, GD + 1.75), rk(0.10, GD + 0.05, 0.52, GD + 0.50)])
-    for dv in (GD + 0.95, GD + 1.30):
-        cc = Pk(0.31, dv)
-        equip.append([(cc[0] + 0.11 * PX * math.cos(t * math.pi / 6), cc[1] + 0.11 * PX * math.sin(t * math.pi / 6)) for t in range(13)])
-    Oc = (mid - d * 0.10 * PX, y_c + sg * 0.10 * PX)
-    Pc = lambda u, v: (Oc[0] - d * u * PX, Oc[1] + sg * v * PX)
-    rc = lambda u0, v0, u1, v1: [Pc(u0, v0), Pc(u1, v0), Pc(u1, v1), Pc(u0, v1), Pc(u0, v0)]
-    equip.extend([rk(1.10, GD + 1.00, 1.90, GD + 1.80), rc(0.10, D - 2.40, 0.95, D - 0.40)])   # table, canapé
-    return ((a + c) / 2, y_c + sg * 3.4 * PX)
+    ps, ug = 1.85, uc + G_DEMI                # cloison basse ; nu de la gaine côté kitchenette
+    mur_leger([P(0.0, ps), P(ug, ps), P(ug, G_DROIT)])
+    seg = [P(0.0, ps), P(ug, ps)]
+    porte(seg, 1.55, larg=0.75, ep=0.08, cote=cote_vers(seg, (0.0, sg)))                # ouvre vers la pièce
+    equip.extend([rect(0.05, 0.05, 1.05, 1.50), [P(0.05, 0.05), P(1.05, 1.50)],        # douche 100 x 145
+                  rect(1.25, 0.05, 1.85, 0.50),                                         # vasque
+                  rect(uc - G_DEMI - 0.45, 0.05, uc - G_DEMI - 0.05, 0.65)])            # WC contre la gaine
+    k0, k1 = ug, ug + 0.62                                                             # kitchenette contre la gaine
+    equip.append(rect(k0, 0.05, k1, ps))
+    equip.append(rect(k0 + 0.10, 0.15, k1 - 0.10, 0.55))                               # évier
+    for dv in (1.10, 1.45):
+        equip.append(cercle(P((k0 + k1) / 2, dv), 0.10))
+    d0 = (a - seg_couloir[0][0]) / PX + 0.08 + k1 + 0.10                               # entrée à droite de la kitchenette
+    porte(seg_couloir, d0, larg=0.85, ep=EP_REFEND, cote=cote_porte)
+    equip.extend([rect(0.05, 2.95, 2.05, 4.40), rect(0.10, 3.00, 0.50, 4.35),          # lit 140 contre la cloison a
+                  rect(uc - 0.50, D - 1.15, uc + 0.30, D - 0.45),                      # table et 2 chaises
+                  cercle(P(uc - 0.70, D - 0.80), 0.18), cercle(P(uc + 0.50, D - 0.80), 0.18),
+                  rect(W - 0.60, D - 1.30, W, D - 0.05),                               # bureau
+                  rect(W - 0.85, 2.30, W - 0.05, 3.95),                                # canapé
+                  rect(W - 0.60, 0.05, W, 1.20), [P(W - 0.60, 0.05), P(W, 1.20)]])     # penderie
+    return ((a + c) / 2, y_c + sg * 3.4 * PX), rect(0.0, 0.0, ug, ps)
 
 
 def mur(pts, ep, porteur=False):
@@ -260,63 +308,79 @@ mur([(X_1, Y_B), (X_DEG, Y_B)], EP_REFEND, True)
 mur([(X_DEG, 1436), (X_DEG, Y_CS)], EP_CLOISON)
 mur([(X_DEG, 1436), (1004, 1436)], EP_CLOISON)
 mur([(1004, Y_A), (1004, Y_CN)], EP_REFEND, True)
-porte([(X_DEG, 1436), (X_DEG, Y_CS)], 0.25, cote=-1)                  # chambre couple
-porte([(X_DEG, 1436), (X_DEG, Y_CS)], 3.30, cote=-1)                  # chambre ouest sud
-amenager((X_DEG - 6, Y_B - 8), (0.0, -PX), (-PX, 0.0), (Y_B - Y_A) / PX - 0.25, (X_DEG - X_1) / PX - 0.25, lit=1.40, gaine=False)
-amenager((X_DEG - 6, Y_CS - 8), (0.0, -PX), (-PX, 0.0), (Y_CS - Y_B) / PX - 0.25, (X_DEG - X_1) / PX - 0.25, gaine=False)
-unites += [("Chambre couple", "201", (640, 1400)), ("Chambre", "202", (640, 1690))]
-# rangée nord (axes 2 à 8)
-for a, b in zip(CLOISONS_NORD, CLOISONS_NORD[1:]):
-    if a != 1004 and not (LOGEMENTS and a in PAIRES_NORD):
-        mur([(a, Y_A), (a, Y_CN)], EP_REFEND if a in NOYAUX else EP_CLOISON, a in NOYAUX)
-noms_nord = ["Chambre", "Chambre", "Chambre", "Chambre", "Chambre PMR", "Office"]
-num = 203
-for (a, b), nom in zip(zip(CLOISONS_NORD, CLOISONS_NORD[1:]), noms_nord):
-    larg = 0.90 if "PMR" in nom else 0.83
-    xn = a if b in NOYAUX else b
-    d0 = (xn - 1004) / PX + (PORTE_DEPUIS_CLOISON if xn == a else -PORTE_DEPUIS_CLOISON - larg)
-    if nom == "Office":
-        d0 = (2234 - 1004) / PX + 0.15
-    if not (LOGEMENTS and b in PAIRES_NORD):          # une seule porte par logement
-        porte([(1004, Y_CN), (2486, Y_CN)], d0, larg=larg, ep=EP_REFEND, cote=1)
-    if nom != "Office":
-        fenetre([(X_1, Y_A), (2486, Y_A)], ((a + b) / 2 - X_1) / PX - 0.6)
-    if LOGEMENTS and b in PAIRES_NORD:
-        continue
-    if LOGEMENTS and a in PAIRES_NORD:
-        a0 = CLOISONS_NORD[CLOISONS_NORD.index(a) - 1]
-        unites.append(("Logement", str(num), logement(a0, a, b, Y_CN, Y_A)))
-        num += 1
-        continue
-    if nom.startswith("Ch"):
-        O, U, V, W, D, _, _ = repere_baie(a, b, Y_CN, Y_A)
-        amenager(O, U, V, W, D, pmr="PMR" in nom, gaine=(b if b in NOYAUX else a) in (1253, 1744))
-        unites.append((nom, str(num), ((a + b) / 2, (Y_A + Y_CN) / 2)))
-        num += 1
+porte([(X_DEG, 1436), (X_DEG, Y_CS)], 0.25, cote=-1)                  # logement couple
+porte([(X_DEG, 1436), (X_DEG, Y_CS)], 3.40, cote=-1)                  # studio ouest
+s1 = amenager((X_DEG - 6, Y_B - 8), (0.0, -PX), (-PX, 0.0), (Y_B - Y_A) / PX - 0.25, (X_DEG - X_1) / PX - 0.25, lit=1.40, gaine=False)
+s2 = amenager((X_DEG - 6, Y_CS - 8), (0.0, -PX), (-PX, 0.0), (Y_CS - Y_B) / PX - 0.25, (X_DEG - X_1) / PX - 0.25, gaine=False)
+unite("Logement couple", (640, 1400), s1)
+unite("Studio", (640, 1690), s2)
+COULOIR_S, COULOIR_N = [(1004, Y_CS), (5690, Y_CS)], [(1004, Y_CN), (2486, Y_CN)]
+# portes d'accès aux gaines, depuis le couloir
+def porte_gaine(seg, d0, sg):
+    """Porte de visite de la gaine (0,60 m) : baie dans le mur du couloir ; vantail et arc dessinés sur le calque des
+    équipements pour ne pas recouper le couloir en plusieurs pièces."""
+    s0, e0, u, n = baie_sur(seg[0], seg[-1], d0, 0.60, EP_REFEND)
+    ip = lambda q: (q[0] * PX + X0, Y0 - q[1] * PX)
+    h, r = s0, 0.60
+    pts = [(h[0] + r * (u[0] * math.cos(t * math.pi / 12) + n[0] * sg * math.sin(t * math.pi / 12)),
+            h[1] + r * (u[1] * math.cos(t * math.pi / 12) + n[1] * sg * math.sin(t * math.pi / 12))) for t in range(7)]
+    equip.append([ip(h)] + [ip(q) for q in pts])
+
+
+for nom, pts in GAINE_POLY.items():
+    xn = (pts[0][0] + pts[1][0]) / 2
+    if nom.startswith("Gaine S"):
+        porte_gaine(COULOIR_S, (xn - 1004) / PX - 0.30, 1)
     else:
-        salles.append((nom, ((a + b) / 2, (Y_A + Y_CN) / 2 + 60), None))
-# rangée sud (19 chambres)
+        porte_gaine(COULOIR_N, (xn - 1004) / PX - 0.30, -1)
+
+# rangée sud (19 travées)
 for c in CLOISONS_SUD[1:-1]:
-    if LOGEMENTS and c in PAIRES_SUD:
+    if LOGEMENTS and c in NOYAUX:                     # grands studios : refend du noyau démoli (bloc des descentes conservé)
         continue
     mur([(c, Y_CS), (c, Y_S)], EP_REFEND if c in NOYAUX else EP_CLOISON, c in NOYAUX)
 mur([(5690, Y_CS), (5690, Y_S)], EP_FACADE, True)
 for a, b in zip(CLOISONS_SUD, CLOISONS_SUD[1:]):
+    fenetre([(1004, Y_S), (5690, Y_S)], ((a + b) / 2 - 1004) / PX - 0.6)
+    if LOGEMENTS and b in NOYAUX:
+        continue
+    if LOGEMENTS and a in NOYAUX:
+        a0 = CLOISONS_SUD[CLOISONS_SUD.index(a) - 1]
+        pt, sde = grand_studio(a0, a, b, Y_CS, Y_S, COULOIR_S, -1)
+        unite("Grand studio", pt, sde)
+        continue
     xn = a if b in NOYAUX else b
     d0 = (xn - 1004) / PX + (PORTE_DEPUIS_CLOISON if xn == a else -PORTE_DEPUIS_CLOISON - 0.83)
-    fenetre([(1004, Y_S), (5690, Y_S)], ((a + b) / 2 - 1004) / PX - 0.6)
-    if LOGEMENTS and b in PAIRES_SUD:            # une seule porte par logement
-        continue
-    porte([(1004, Y_CS), (5690, Y_CS)], d0, ep=EP_REFEND, cote=-1)
-    if LOGEMENTS and a in PAIRES_SUD:
-        a0 = CLOISONS_SUD[CLOISONS_SUD.index(a) - 1]
-        unites.append(("Logement", str(num), logement(a0, a, b, Y_CS, Y_S)))
-        num += 1
-        continue
+    porte(COULOIR_S, d0, ep=EP_REFEND, cote=-1)
     O, U, V, W, D, _, _ = repere_baie(a, b, Y_CS, Y_S)
-    amenager(O, U, V, W, D, gaine=(b in NOYAUX or a in NOYAUX))
-    unites.append(("Chambre", str(num), ((a + b) / 2, (Y_CS + Y_S) / 2 + 40)))
-    num += 1
+    unite("Studio", ((a + b) / 2, (Y_CS + Y_S) / 2 + 40), amenager(O, U, V, W, D, gaine=(b in NOYAUX or a in NOYAUX)))
+
+# rangée nord (axes 2 à 8)
+for a, b in zip(CLOISONS_NORD, CLOISONS_NORD[1:]):
+    if a != 1004 and not (LOGEMENTS and a in (1253, 1744)):
+        mur([(a, Y_A), (a, Y_CN)], EP_REFEND if a in NOYAUX else EP_CLOISON, a in NOYAUX)
+noms_nord = ["Studio", "Studio", "Studio", "Studio", "Studio PMR", "Office"]
+for (a, b), nom in zip(zip(CLOISONS_NORD, CLOISONS_NORD[1:]), noms_nord):
+    if nom != "Office":
+        fenetre([(X_1, Y_A), (2486, Y_A)], ((a + b) / 2 - X_1) / PX - 0.6)
+    if nom == "Office":
+        porte(COULOIR_N, (2234 - 1004) / PX + 0.15, ep=EP_REFEND, cote=1)
+        salles.append((nom, ((a + b) / 2, (Y_A + Y_CN) / 2 + 60), None))
+        continue
+    if LOGEMENTS and b in (1253, 1744):
+        continue
+    if LOGEMENTS and a in (1253, 1744):
+        a0 = CLOISONS_NORD[CLOISONS_NORD.index(a) - 1]
+        pt, sde = grand_studio(a0, a, b, Y_CN, Y_A, COULOIR_N, 1)
+        unite("Grand studio", pt, sde)
+        continue
+    larg = 0.90 if "PMR" in nom else 0.83
+    xn = a if b in NOYAUX else b
+    d0 = (xn - 1004) / PX + (PORTE_DEPUIS_CLOISON if xn == a else -PORTE_DEPUIS_CLOISON - larg)
+    porte(COULOIR_N, d0, larg=larg, ep=EP_REFEND, cote=1)
+    O, U, V, W, D, _, _ = repere_baie(a, b, Y_CN, Y_A)
+    unite(nom, ((a + b) / 2, (Y_A + Y_CN) / 2),
+          amenager(O, U, V, W, D, pmr="PMR" in nom, gaine=(b if b in NOYAUX else a) in (1253, 1744)))
 # fenêtres du couloir (façade nord, partie est)
 for a, b in zip(CLOISONS_SUD[7:], CLOISONS_SUD[8:]):
     fenetre([(2640, Y_CN), (5695, Y_CN)], ((a + b) / 2 - 2640) / PX - 0.6, larg=0.80)
@@ -364,11 +428,13 @@ mur([(5942, 1766), (5947, 2234)], EP_REFEND, True)
 mur(S, EP_FACADE, True)
 P1, P2 = [(6232, 1729), (6300, 2162)], [(6500, 1692), (6553, 2132)]
 mur(P1, EP_REFEND, True)
-mur(P2, EP_CLOISON)
+if not LOGEMENTS:
+    mur(P2, EP_CLOISON)                      # R+2 / R+3 : cloison déposée, grand studio
 mur([(6790, 1650), (6800, 2134)], EP_REFEND, True)
 porte([R1, R2], 0.25, ep=EP_REFEND, cote=-1)
-porte([R1, R2], 4.60, ep=EP_REFEND, cote=-1)
-porte([R1, R2], 8.10, ep=EP_REFEND, cote=-1)
+porte([R1, R2], 3.95, ep=EP_REFEND, cote=-1)
+if not LOGEMENTS:
+    porte([R1, R2], 7.45, ep=EP_REFEND, cote=-1)
 fenetre(S[:2], 1.5)
 fenetre(S[1:3], 1.0)
 fenetre(S[2:4], 1.0)
@@ -390,30 +456,45 @@ for (g, xd, yg, prof, lit, nom) in [([(5942, 1766), (5947, 2234)], 6250, 1770, 5
                                      ([(6232, 1729), (6300, 2162)], 6510, 1735, 5.0, 0.90, "Chambre"),
                                      ([(6500, 1692), (6553, 2132)], 6785, 1700, 5.0, 0.90, "Chambre")]:
     O, U, V, W, D = repere_biais(g, xd, yg, prof)
-    amenager(O, U, V, W, D, lit=lit, gaine=False)
-unites += [("Chambre couple", "229", (6090, 2000)), ("Chambre", "230", (6400, 1950)), ("Chambre", "231", (6660, 1920))]
+    if LOGEMENTS and nom == "Chambre" and g[0][0] == 6500:
+        continue
+    sde = amenager(O, U, V, W, D, lit=lit, gaine=False)
+    if nom == "Chambre couple":
+        unite("Logement couple", (6090, 2000), sde)
+    elif LOGEMENTS:
+        unite("Grand studio", (6500, 1950), sde)
+    else:
+        unite("Studio", (6400, 1950) if g[0][0] == 6232 else (6660, 1920), sde)
 # bloc est : 2 chambres de part et d'autre d'un refend
 E = [(6805, 1505), (7250, 1462), (7333, 1929), (6790, 1960)]
 mur([E[1], E[2], E[3]], EP_FACADE, True)
 mur([(6790, 1650), E[0]], EP_REFEND, True)
 mur([(6790, 1960), (6895, 1955), (6895, 2134)], EP_CLOISON)
-mur([(6798, 1750), (7300, 1696)], EP_REFEND, True)
+if not LOGEMENTS:
+    mur([(6798, 1750), (7300, 1696)], EP_REFEND, True)
 porte([(6790, 1650), E[0]], 0.30, ep=EP_REFEND, cote=-1)
-porte([(6798, 1750), (6790, 1960)], 0.60, ep=EP_REFEND, cote=1)
+if not LOGEMENTS:
+    porte([(6798, 1750), (6790, 1960)], 0.60, ep=EP_REFEND, cote=1)
 fenetre([E[1], E[2]], 1.0)
 fenetre([E[1], E[2]], 3.5)
-amenager((6812, 1742), (0.0, -PX), (PX, -0.09 * PX), (1742 - 1515) / PX - 0.15, (7240 - 6812) / PX - 0.3, gaine=False)
-amenager((6806, 1762), (0.0, PX), (PX, -0.06 * PX), (1955 - 1762) / PX - 0.12, (7300 - 6806) / PX - 0.4, gaine=False)
-unites += [("Chambre", "232", (7050, 1600)), ("Chambre", "233", (7050, 1840))]
+s1 = amenager((6812, 1742), (0.0, -PX), (PX, -0.09 * PX), (1742 - 1515) / PX - 0.15, (7240 - 6812) / PX - 0.3, gaine=False, decal=1.30)
+if LOGEMENTS:
+    unite("Grand studio", (7050, 1730), s1)
+else:
+    s2 = amenager((6806, 1762), (0.0, PX), (PX, -0.06 * PX), (1955 - 1762) / PX - 0.12, (7300 - 6806) / PX - 0.4, gaine=False, decal=1.30)
+    unite("Studio", (7050, 1600), s1)
+    unite("Studio", (7050, 1840), s2)
 salles.append(("Local", (6845, 2050), None))
 
 # ------------------------------------------------------------------ assemblage
 def murs_polygones():
-    for _, nom, x0, y0, x1, y1, _f in GAINES_NOYAUX:
+    for b in GAINES_NOYAUX:                       # la gaine (vide) traverse le refend ; le mur du couloir reste
+        nom = b[1]
         cote_couloir = Y_CS if nom.startswith("Gaine S") else Y_CN
         sgn = 1 if nom.startswith("Gaine S") else -1
-        ya, yb = cote_couloir + sgn * (EP_REFEND / 2 + 0.01) * PX, (y1 if sgn > 0 else y0)
-        baies.append(box(*m(x0 + 2, max(ya, yb)), *m(x1 - 2, min(ya, yb))))
+        ya = cote_couloir + sgn * (EP_REFEND / 2 + 0.01) * PX
+        yb = cote_couloir + sgn * 3 * PX
+        baies.append(forme_boite(b).buffer(-0.02).intersection(box(*m(b[2] - 50, max(ya, yb)), *m(b[4] + 50, min(ya, yb)))))
     geo = []
     for l, ep, _ in murs:
         geo.append(l.buffer(ep / 2, cap_style=2, join_style=2, mitre_limit=3))
@@ -464,9 +545,10 @@ def ecrire(etage=2):
     for pts in equip:
         msp.add_lwpolyline([m(*p) for p in pts], dxfattribs={"layer": "A-EQUIPEMENTS"})
     # gaines et ascenseurs : un contour fermé chacun, cliquable sur le site
-    for calque, nom, x0, y0, x1, y1, fia in boites:
+    for bt in boites:
+        calque, nom, x0, y0, x1, y1, fia = bt
         a, b = m(x0, y1), m(x1, y0)
-        rect = [a, (b[0], a[1]), b, (a[0], b[1])]
+        rect = list(forme_boite(bt).exterior.coords)[:-1] if nom in GAINE_POLY else [a, (b[0], a[1]), b, (a[0], b[1])]
         msp.add_lwpolyline(rect, close=True, dxfattribs={"layer": calque})
         if calque == "A-GAINES":
             h = msp.add_hatch(color=1, dxfattribs={"layer": calque})
@@ -477,17 +559,19 @@ def ecrire(etage=2):
             msp.add_line(rect[1], rect[3], dxfattribs={"layer": calque})
         t = msp.add_text(nom.replace("Gaine ", "").replace("Ascenseur", "Asc.").replace("Vide-ordures", "V.O."),
                          height=0.16, dxfattribs={"layer": calque})
-        t.set_placement(((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), align=TextEntityAlignment.MIDDLE_CENTER)
+        c0 = forme_boite(bt).centroid
+        t.set_placement((c0.x, c0.y), align=TextEntityAlignment.MIDDLE_CENTER)
     # salles : surface calculée dans le vide entre les murs (baies refermées)
     plein = unary_union([l.buffer(ep / 2, cap_style=2, join_style=2) for l, ep, _ in murs]
-                        + [box(*m(x0, y1), *m(x1, y0)) for _, _, x0, y0, x1, y1, _ in boites])
+                        + [forme_boite(bt) for bt in boites])
     xs, ys = zip(*[c for l, _, _ in murs for c in l.coords])
     cadre = box(min(xs) - 2, min(ys) - 2, max(xs) + 2, max(ys) + 2)
     vide = cadre.difference(plein.buffer(0.45, join_style=2))
     cel = list(vide.geoms) if isinstance(vide, MultiPolygon) else [vide]
     total = 0
     # chambres et logements : UNE zone par unité (contour intérieur complet, salle d'eau comprise, gaines exclues)
-    for nom, numero, (px, py) in unites:
+    surfaces = {}
+    for iu, (nom, numero, (px, py)) in enumerate(unites):
         pt = Point(m(px, py))
         c = next((c for c in cel if c.contains(pt)), None)
         if c is None:
@@ -498,9 +582,14 @@ def ecrire(etage=2):
             env = max(env.geoms, key=lambda q: q.area)
         env = env.simplify(0.02)
         msp.add_lwpolyline(list(env.exterior.coords)[:-1], close=True, dxfattribs={"layer": "A-LOGEMENTS"})
-        texte = {"Logement": "Logement ", "Chambre couple": "Ch. couple ", "Chambre PMR": "Ch. PMR "}.get(nom, "Ch. ") + numero
+        texte = f"{nom} {numero}"
+        sde = Polygon([m(*p) for p in SDE[iu]]).buffer(0).intersection(env).area if iu in SDE else 0.0
+        contre_gaine = iu in SDE and any(Polygon([m(*p) for p in SDE[iu]]).distance(forme_boite(bt)) < 0.2
+                                          for bt in GAINES_NOYAUX)
+        surfaces[texte] = {"type": nom, "total": round(env.area, 1), "sde": round(sde, 1), "piece": round(env.area - sde, 1),
+                           "gaine": contre_gaine}
         q = env.representative_point() if not env.contains(pt) else pt
-        t = msp.add_text(texte, height=0.30, dxfattribs={"layer": "A-LOGEMENTS"})
+        t = msp.add_text(texte, height=0.26 if len(texte) > 12 else 0.30, dxfattribs={"layer": "A-LOGEMENTS"})
         t.set_placement((q.x, q.y + 0.12), align=TextEntityAlignment.MIDDLE_CENTER)
         sfc = msp.add_text(f"{env.area:.1f} m²".replace(".", ","), height=0.2, dxfattribs={"layer": "A-SALLES-SURFACES"})
         sfc.set_placement((q.x, q.y - 0.25), align=TextEntityAlignment.MIDDLE_CENTER)
@@ -514,12 +603,14 @@ def ecrire(etage=2):
         if aire and aire < 600:
             s = msp.add_text(f"{aire:.1f} m²".replace(".", ","), height=0.2, dxfattribs={"layer": "A-SALLES-SURFACES"})
             s.set_placement((pt.x, pt.y - 0.25), align=TextEntityAlignment.MIDDLE_CENTER)
-    for i, t in enumerate(["ENSEMBLE D'ACCUEIL POUR ÉTUDIANTS — FOYER", (f"R+{etage} — PROJET : chambres réunies en logements (baie dans le refend, à valider BET)" if LOGEMENTS
-                            else f"R+{etage} — structure existante conservée, chambres aménagées"),
+    for i, t in enumerate(["ENSEMBLE D'ACCUEIL POUR ÉTUDIANTS — FOYER", (f"R+{etage} — PROJET : grands studios, deux chambres réunies autour du bloc des descentes (refend démoli, à valider BET)" if LOGEMENTS
+                            else f"R+{etage} — PROJET : petits studios, structure existante conservée"),
                            "Échelle 1/100 — unités : mètres",
                            "Redessiné d'après plan DOE Ex10a (1990) — 26/11/2026",
-                           f"{total} chambres et logements"]):
+                           f"{total} logements"]):
         msp.add_text(t, height=0.4, dxfattribs={"layer": "A-CARTOUCHE"}).set_placement((0, -2 - i * 0.6))
+    import json
+    (RACINE / "plans" / "cad" / f"r{etage}-surfaces.json").write_text(json.dumps(surfaces, ensure_ascii=False, indent=1))
     out = RACINE / "plans" / "cad" / f"r{etage}.dxf"
     doc.saveas(out)
     print(f"{out.relative_to(RACINE)} : {len(polys)} murs, {len(portes)} portes, {len(fenetres)} fenêtres, "

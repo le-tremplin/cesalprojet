@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "majour": "2026-11-24",
  "site": {
   "nom": "Le Tremplin",
@@ -72,7 +72,7 @@
   },
   {
    "id": "r4",
-   "nom": "R+4 · chambres aménagées",
+   "nom": "R+4 · petits studios",
    "court": "R+4",
    "alt": "",
    "plan": {
@@ -85,11 +85,11 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r4.dxf). Identique au R+2 (relevé sur le plan du R+2)."
+   "note": "Plan vectoriel redessiné d'après le DOE (r4.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, petits studios, structure conservée. Identique au R+2 (relevé sur le plan du R+2)."
   },
   {
    "id": "r3",
-   "nom": "R+3 · logements (projet)",
+   "nom": "R+3 · grands studios",
    "court": "R+3",
    "alt": "",
    "plan": {
@@ -102,11 +102,11 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r3.dxf). Identique au R+2 (relevé sur le plan du R+2)."
+   "note": "Plan vectoriel redessiné d'après le DOE (r3.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, grands studios autour du bloc des descentes. Identique au R+2 (relevé sur le plan du R+2)."
   },
   {
    "id": "r2",
-   "nom": "R+2 · logements (projet)",
+   "nom": "R+2 · grands studios",
    "court": "R+2",
    "alt": "",
    "plan": {
@@ -119,11 +119,11 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r2.dxf)."
+   "note": "Plan vectoriel redessiné d'après le DOE (r2.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, grands studios autour du bloc des descentes."
   },
   {
    "id": "r1",
-   "nom": "R+1 · chambres aménagées",
+   "nom": "R+1 · petits studios",
    "court": "R+1",
    "alt": "",
    "plan": {
@@ -136,7 +136,7 @@
      20.628
     ]
    },
-   "note": "Plan vectoriel redessiné d'après le DOE (r1.dxf)."
+   "note": "Plan vectoriel redessiné d'après le DOE (r1.dxf) Projet selon le dossier du groupe (plans R+3 / R+4) : gaines des descentes en flèche, petits studios, structure conservée."
   },
   {
    "id": "rdc-haut",
@@ -1048,7 +1048,7 @@
    "photo": null,
    "lien": "r1",
    "affectation_actuelle": "Foyer d'hébergement étudiant : environ 115 chambres du R+1 au R+4, chaufferie en toiture",
-   "affectation_future": "Logements étudiants : R+1 et R+4 chambres aménagées en studios ; R+2 et R+3 chambres réunies en logements"
+   "affectation_future": "Logements étudiants : R+1 et R+4 : 31 petits studios par niveau (structure conservée) ; R+2 et R+3 : 18 logements par niveau dont 13 grands studios (deux chambres réunies autour du bloc des descentes)"
   },
   {
    "id": "salle-restaurant",
@@ -7172,206 +7172,6 @@
    "salleCad": "Sanitaires"
   },
   {
-   "id": "ch-couple-201-r2",
-   "nom": "Ch. couple 201",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      371.5,
-      298.5
-     ],
-     [
-      91.0,
-      298.5
-     ],
-     [
-      91.0,
-      98.9
-     ],
-     [
-      450.5,
-      98.9
-     ],
-     [
-      450.5,
-      217.0
-     ],
-     [
-      375.3,
-      217.0
-     ],
-     [
-      375.3,
-      220.8
-     ],
-     [
-      371.5,
-      220.8
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "26,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 201"
-  },
-  {
-   "id": "ch-202-r2",
-   "nom": "Ch. 202",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      91.0,
-      449.4
-     ],
-     [
-      91.0,
-      308.5
-     ],
-     [
-      371.5,
-      308.5
-     ],
-     [
-      371.5,
-      449.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 202"
-  },
-  {
-   "id": "ch-203-r2",
-   "nom": "Ch. 203",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      594.2,
-      373.0
-     ],
-     [
-      460.5,
-      373.0
-     ],
-     [
-      460.5,
-      98.9
-     ],
-     [
-      607.7,
-      98.9
-     ],
-     [
-      607.7,
-      290.5
-     ],
-     [
-      594.2,
-      290.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 203"
-  },
-  {
-   "id": "ch-205-r2",
-   "nom": "Ch. 205",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1073.6,
-      98.9
-     ],
-     [
-      1073.6,
-      373.0
-     ],
-     [
-      941.1,
-      373.0
-     ],
-     [
-      941.1,
-      290.5
-     ],
-     [
-      927.6,
-      290.5
-     ],
-     [
-      927.6,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 205"
-  },
-  {
    "id": "ascenseur-gaines-office-r2",
    "nom": "Office",
    "niveau": "r2",
@@ -7424,178 +7224,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Office"
-  },
-  {
-   "id": "ch-218-r2",
-   "nom": "Ch. 218",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3802.7,
-      671.1
-     ],
-     [
-      3761.5,
-      408.6
-     ],
-     [
-      3921.9,
-      386.6
-     ],
-     [
-      3954.0,
-      653.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 218"
-  },
-  {
-   "id": "ch-219-r2",
-   "nom": "Ch. 219",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4109.4,
-      653.2
-     ],
-     [
-      3961.5,
-      652.7
-     ],
-     [
-      3929.3,
-      385.6
-     ],
-     [
-      4103.4,
-      361.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 219"
-  },
-  {
-   "id": "ch-220-r2",
-   "nom": "Ch. 220",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4114.5,
-      413.9
-     ],
-     [
-      4113.3,
-      356.1
-     ],
-     [
-      4120.6,
-      284.6
-     ],
-     [
-      4392.5,
-      245.7
-     ],
-     [
-      4416.7,
-      381.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 220"
-  },
-  {
-   "id": "ch-221-r2",
-   "nom": "Ch. 221",
-   "niveau": "r2",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4442.2,
-      525.0
-     ],
-     [
-      4117.1,
-      543.6
-     ],
-     [
-      4114.7,
-      423.9
-     ],
-     [
-      4418.4,
-      391.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 221"
   },
   {
    "id": "couloir-r2",
@@ -7819,28 +7447,20 @@
     "type": "poly",
     "points": [
      [
-      4122.6,
-      563.5
-     ],
-     [
-      4122.1,
-      558.3
-     ],
-     [
       4170.8,
-      555.7
-     ],
-     [
-      4170.7,
-      653.9
+      653.7
      ],
      [
       4119.4,
       653.5
      ],
      [
-      4117.8,
-      564.4
+      4117.6,
+      558.6
+     ],
+     [
+      4170.8,
+      555.7
      ]
     ]
    },
@@ -7856,206 +7476,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Local"
-  },
-  {
-   "id": "ch-couple-301-r3",
-   "nom": "Ch. couple 301",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      371.5,
-      298.5
-     ],
-     [
-      91.0,
-      298.5
-     ],
-     [
-      91.0,
-      98.9
-     ],
-     [
-      450.5,
-      98.9
-     ],
-     [
-      450.5,
-      217.0
-     ],
-     [
-      375.3,
-      217.0
-     ],
-     [
-      375.3,
-      220.8
-     ],
-     [
-      371.5,
-      220.8
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "26,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 301"
-  },
-  {
-   "id": "ch-302-r3",
-   "nom": "Ch. 302",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      91.0,
-      449.4
-     ],
-     [
-      91.0,
-      308.5
-     ],
-     [
-      371.5,
-      308.5
-     ],
-     [
-      371.5,
-      449.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 302"
-  },
-  {
-   "id": "ch-303-r3",
-   "nom": "Ch. 303",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      594.2,
-      373.0
-     ],
-     [
-      460.5,
-      373.0
-     ],
-     [
-      460.5,
-      98.9
-     ],
-     [
-      607.7,
-      98.9
-     ],
-     [
-      607.7,
-      290.5
-     ],
-     [
-      594.2,
-      290.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 303"
-  },
-  {
-   "id": "ch-305-r3",
-   "nom": "Ch. 305",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1073.6,
-      98.9
-     ],
-     [
-      1073.6,
-      373.0
-     ],
-     [
-      941.1,
-      373.0
-     ],
-     [
-      941.1,
-      290.5
-     ],
-     [
-      927.6,
-      290.5
-     ],
-     [
-      927.6,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 305"
   },
   {
    "id": "ascenseur-gaines-office-r3",
@@ -8110,178 +7530,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Office"
-  },
-  {
-   "id": "ch-318-r3",
-   "nom": "Ch. 318",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3802.7,
-      671.1
-     ],
-     [
-      3761.5,
-      408.6
-     ],
-     [
-      3921.9,
-      386.6
-     ],
-     [
-      3954.0,
-      653.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 318"
-  },
-  {
-   "id": "ch-319-r3",
-   "nom": "Ch. 319",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4109.4,
-      653.2
-     ],
-     [
-      3961.5,
-      652.7
-     ],
-     [
-      3929.3,
-      385.6
-     ],
-     [
-      4103.4,
-      361.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 319"
-  },
-  {
-   "id": "ch-320-r3",
-   "nom": "Ch. 320",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4114.5,
-      413.9
-     ],
-     [
-      4113.3,
-      356.1
-     ],
-     [
-      4120.6,
-      284.6
-     ],
-     [
-      4392.5,
-      245.7
-     ],
-     [
-      4416.7,
-      381.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 320"
-  },
-  {
-   "id": "ch-321-r3",
-   "nom": "Ch. 321",
-   "niveau": "r3",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4442.2,
-      525.0
-     ],
-     [
-      4117.1,
-      543.6
-     ],
-     [
-      4114.7,
-      423.9
-     ],
-     [
-      4418.4,
-      391.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 321"
   },
   {
    "id": "couloir-r3",
@@ -8505,28 +7753,20 @@
     "type": "poly",
     "points": [
      [
-      4122.6,
-      563.5
-     ],
-     [
-      4122.1,
-      558.3
-     ],
-     [
       4170.8,
-      555.7
-     ],
-     [
-      4170.7,
-      653.9
+      653.7
      ],
      [
       4119.4,
       653.5
      ],
      [
-      4117.8,
-      564.4
+      4117.6,
+      558.6
+     ],
+     [
+      4170.8,
+      555.7
      ]
     ]
    },
@@ -8542,356 +7782,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Local"
-  },
-  {
-   "id": "ch-couple-401-r4",
-   "nom": "Ch. couple 401",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      91.0,
-      98.9
-     ],
-     [
-      450.5,
-      98.9
-     ],
-     [
-      450.5,
-      217.0
-     ],
-     [
-      375.3,
-      217.0
-     ],
-     [
-      375.3,
-      220.8
-     ],
-     [
-      371.5,
-      220.8
-     ],
-     [
-      371.5,
-      298.5
-     ],
-     [
-      91.0,
-      298.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "26,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 401"
-  },
-  {
-   "id": "ch-402-r4",
-   "nom": "Ch. 402",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      371.5,
-      308.5
-     ],
-     [
-      371.5,
-      449.4
-     ],
-     [
-      91.0,
-      449.4
-     ],
-     [
-      91.0,
-      308.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 402"
-  },
-  {
-   "id": "ch-403-r4",
-   "nom": "Ch. 403",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      594.2,
-      373.0
-     ],
-     [
-      460.5,
-      373.0
-     ],
-     [
-      460.5,
-      98.9
-     ],
-     [
-      607.7,
-      98.9
-     ],
-     [
-      607.7,
-      290.5
-     ],
-     [
-      594.2,
-      290.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 403"
-  },
-  {
-   "id": "ch-404-r4",
-   "nom": "Ch. 404",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      763.6,
-      98.9
-     ],
-     [
-      763.6,
-      373.0
-     ],
-     [
-      631.2,
-      373.0
-     ],
-     [
-      631.2,
-      290.5
-     ],
-     [
-      617.7,
-      290.5
-     ],
-     [
-      617.7,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 404"
-  },
-  {
-   "id": "ch-405-r4",
-   "nom": "Ch. 405",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      771.8,
-      335.1
-     ],
-     [
-      771.1,
-      98.9
-     ],
-     [
-      917.6,
-      98.9
-     ],
-     [
-      917.6,
-      290.5
-     ],
-     [
-      904.1,
-      290.5
-     ],
-     [
-      904.1,
-      373.0
-     ],
-     [
-      798.3,
-      373.0
-     ],
-     [
-      798.3,
-      335.1
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 405"
-  },
-  {
-   "id": "ch-406-r4",
-   "nom": "Ch. 406",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1073.6,
-      98.9
-     ],
-     [
-      1073.6,
-      373.0
-     ],
-     [
-      941.1,
-      373.0
-     ],
-     [
-      941.1,
-      290.5
-     ],
-     [
-      927.6,
-      290.5
-     ],
-     [
-      927.6,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 406"
-  },
-  {
-   "id": "ch-pmr-407-r4",
-   "nom": "Ch. PMR 407",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1081.1,
-      373.0
-     ],
-     [
-      1081.1,
-      98.9
-     ],
-     [
-      1227.0,
-      98.9
-     ],
-     [
-      1227.0,
-      373.0
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. PMR 407"
   },
   {
    "id": "ascenseur-gaines-office-r4",
@@ -8946,964 +7836,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Office"
-  },
-  {
-   "id": "ch-408-r4",
-   "nom": "Ch. 408",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      490.8,
-      461.9
-     ],
-     [
-      594.2,
-      461.9
-     ],
-     [
-      594.2,
-      544.4
-     ],
-     [
-      607.7,
-      544.4
-     ],
-     [
-      607.7,
-      733.5
-     ],
-     [
-      463.0,
-      733.5
-     ],
-     [
-      463.0,
-      491.6
-     ],
-     [
-      490.8,
-      491.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,7 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 408"
-  },
-  {
-   "id": "ch-409-r4",
-   "nom": "Ch. 409",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      631.2,
-      461.9
-     ],
-     [
-      763.6,
-      461.9
-     ],
-     [
-      763.6,
-      733.5
-     ],
-     [
-      617.7,
-      733.5
-     ],
-     [
-      617.7,
-      544.4
-     ],
-     [
-      631.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 409"
-  },
-  {
-   "id": "ch-410-r4",
-   "nom": "Ch. 410",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      904.1,
-      461.9
-     ],
-     [
-      904.1,
-      544.4
-     ],
-     [
-      917.6,
-      544.4
-     ],
-     [
-      917.6,
-      733.5
-     ],
-     [
-      771.1,
-      733.5
-     ],
-     [
-      771.1,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 410"
-  },
-  {
-   "id": "ch-411-r4",
-   "nom": "Ch. 411",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      941.1,
-      461.9
-     ],
-     [
-      1073.6,
-      461.9
-     ],
-     [
-      1073.6,
-      733.5
-     ],
-     [
-      927.6,
-      733.5
-     ],
-     [
-      927.6,
-      544.4
-     ],
-     [
-      941.1,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 411"
-  },
-  {
-   "id": "ch-412-r4",
-   "nom": "Ch. 412",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1110.8,
-      461.9
-     ],
-     [
-      1213.5,
-      461.9
-     ],
-     [
-      1213.5,
-      544.4
-     ],
-     [
-      1227.0,
-      544.4
-     ],
-     [
-      1227.0,
-      733.5
-     ],
-     [
-      1081.1,
-      733.5
-     ],
-     [
-      1081.1,
-      492.9
-     ],
-     [
-      1110.8,
-      492.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 412"
-  },
-  {
-   "id": "ch-413-r4",
-   "nom": "Ch. 413",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1250.5,
-      544.4
-     ],
-     [
-      1250.5,
-      461.9
-     ],
-     [
-      1387.3,
-      461.9
-     ],
-     [
-      1387.3,
-      733.5
-     ],
-     [
-      1237.0,
-      733.5
-     ],
-     [
-      1237.0,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 413"
-  },
-  {
-   "id": "ch-414-r4",
-   "nom": "Ch. 414",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1531.7,
-      461.9
-     ],
-     [
-      1531.7,
-      544.4
-     ],
-     [
-      1545.2,
-      544.4
-     ],
-     [
-      1545.2,
-      733.5
-     ],
-     [
-      1394.8,
-      733.5
-     ],
-     [
-      1394.8,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 414"
-  },
-  {
-   "id": "ch-415-r4",
-   "nom": "Ch. 415",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1568.7,
-      544.4
-     ],
-     [
-      1568.7,
-      461.9
-     ],
-     [
-      1700.5,
-      461.9
-     ],
-     [
-      1700.5,
-      733.5
-     ],
-     [
-      1555.2,
-      733.5
-     ],
-     [
-      1555.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 415"
-  },
-  {
-   "id": "ch-416-r4",
-   "nom": "Ch. 416",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1840.4,
-      461.9
-     ],
-     [
-      1840.4,
-      544.4
-     ],
-     [
-      1853.9,
-      544.4
-     ],
-     [
-      1853.9,
-      733.5
-     ],
-     [
-      1708.0,
-      733.5
-     ],
-     [
-      1708.0,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 416"
-  },
-  {
-   "id": "ch-417-r4",
-   "nom": "Ch. 417",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1877.4,
-      544.4
-     ],
-     [
-      1877.4,
-      461.9
-     ],
-     [
-      2011.1,
-      461.9
-     ],
-     [
-      2011.1,
-      733.5
-     ],
-     [
-      1863.9,
-      733.5
-     ],
-     [
-      1863.9,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 417"
-  },
-  {
-   "id": "ch-418-r4",
-   "nom": "Ch. 418",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2150.4,
-      461.9
-     ],
-     [
-      2150.4,
-      544.4
-     ],
-     [
-      2163.9,
-      544.4
-     ],
-     [
-      2163.9,
-      733.5
-     ],
-     [
-      2018.6,
-      733.5
-     ],
-     [
-      2018.6,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 418"
-  },
-  {
-   "id": "ch-419-r4",
-   "nom": "Ch. 419",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2187.4,
-      544.4
-     ],
-     [
-      2187.4,
-      461.9
-     ],
-     [
-      2320.4,
-      461.9
-     ],
-     [
-      2320.4,
-      733.5
-     ],
-     [
-      2173.9,
-      733.5
-     ],
-     [
-      2173.9,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 419"
-  },
-  {
-   "id": "ch-420-r4",
-   "nom": "Ch. 420",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2461.0,
-      461.9
-     ],
-     [
-      2461.0,
-      544.4
-     ],
-     [
-      2474.5,
-      544.4
-     ],
-     [
-      2474.5,
-      733.5
-     ],
-     [
-      2327.9,
-      733.5
-     ],
-     [
-      2327.9,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 420"
-  },
-  {
-   "id": "ch-421-r4",
-   "nom": "Ch. 421",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2498.0,
-      544.4
-     ],
-     [
-      2498.0,
-      461.9
-     ],
-     [
-      2630.4,
-      461.9
-     ],
-     [
-      2630.4,
-      733.5
-     ],
-     [
-      2484.5,
-      733.5
-     ],
-     [
-      2484.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 421"
-  },
-  {
-   "id": "ch-422-r4",
-   "nom": "Ch. 422",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2769.7,
-      461.9
-     ],
-     [
-      2769.7,
-      544.4
-     ],
-     [
-      2783.2,
-      544.4
-     ],
-     [
-      2783.2,
-      733.5
-     ],
-     [
-      2637.9,
-      733.5
-     ],
-     [
-      2637.9,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 422"
-  },
-  {
-   "id": "ch-423-r4",
-   "nom": "Ch. 423",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2806.7,
-      461.9
-     ],
-     [
-      2944.8,
-      461.9
-     ],
-     [
-      2944.8,
-      733.5
-     ],
-     [
-      2793.2,
-      733.5
-     ],
-     [
-      2793.2,
-      544.4
-     ],
-     [
-      2806.7,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,5 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 423"
-  },
-  {
-   "id": "ch-424-r4",
-   "nom": "Ch. 424",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3088.5,
-      461.9
-     ],
-     [
-      3088.5,
-      544.4
-     ],
-     [
-      3102.0,
-      544.4
-     ],
-     [
-      3102.0,
-      733.5
-     ],
-     [
-      2952.3,
-      733.5
-     ],
-     [
-      2952.3,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 424"
-  },
-  {
-   "id": "ch-425-r4",
-   "nom": "Ch. 425",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3125.5,
-      461.9
-     ],
-     [
-      3257.3,
-      461.9
-     ],
-     [
-      3257.3,
-      733.5
-     ],
-     [
-      3112.0,
-      733.5
-     ],
-     [
-      3112.0,
-      544.4
-     ],
-     [
-      3125.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 425"
-  },
-  {
-   "id": "ch-426-r4",
-   "nom": "Ch. 426",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3264.8,
-      461.9
-     ],
-     [
-      3406.3,
-      461.9
-     ],
-     [
-      3406.3,
-      733.5
-     ],
-     [
-      3264.8,
-      733.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 426"
   },
   {
    "id": "couloir-r4",
@@ -10116,220 +8048,6 @@
    "salleCad": "Vide-ordures"
   },
   {
-   "id": "ch-couple-427-r4",
-   "nom": "Ch. couple 427",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3792.8,
-      672.7
-     ],
-     [
-      3581.0,
-      715.9
-     ],
-     [
-      3578.0,
-      433.9
-     ],
-     [
-      3751.6,
-      410.0
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "21,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 427"
-  },
-  {
-   "id": "ch-428-r4",
-   "nom": "Ch. 428",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3802.7,
-      671.1
-     ],
-     [
-      3761.5,
-      408.6
-     ],
-     [
-      3921.9,
-      386.6
-     ],
-     [
-      3954.0,
-      653.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 428"
-  },
-  {
-   "id": "ch-429-r4",
-   "nom": "Ch. 429",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4109.4,
-      653.2
-     ],
-     [
-      3961.5,
-      652.7
-     ],
-     [
-      3929.3,
-      385.6
-     ],
-     [
-      4103.4,
-      361.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "18,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 429"
-  },
-  {
-   "id": "ch-430-r4",
-   "nom": "Ch. 430",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4114.5,
-      413.9
-     ],
-     [
-      4113.3,
-      356.1
-     ],
-     [
-      4120.6,
-      284.6
-     ],
-     [
-      4392.5,
-      245.7
-     ],
-     [
-      4416.7,
-      381.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 430"
-  },
-  {
-   "id": "ch-431-r4",
-   "nom": "Ch. 431",
-   "niveau": "r4",
-   "batiment": "Foyer",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4442.2,
-      525.0
-     ],
-     [
-      4117.1,
-      543.6
-     ],
-     [
-      4114.7,
-      423.9
-     ],
-     [
-      4418.4,
-      391.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r4.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 431"
-  },
-  {
    "id": "local-r4",
    "nom": "Local",
    "niveau": "r4",
@@ -10341,28 +8059,20 @@
     "type": "poly",
     "points": [
      [
-      4122.6,
-      563.5
-     ],
-     [
-      4122.1,
-      558.3
-     ],
-     [
       4170.8,
-      555.7
-     ],
-     [
-      4170.7,
-      653.9
+      653.7
      ],
      [
       4119.4,
       653.5
      ],
      [
-      4117.8,
-      564.4
+      4117.6,
+      558.6
+     ],
+     [
+      4170.8,
+      555.7
      ]
     ]
    },
@@ -10378,214 +8088,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Local"
-  },
-  {
-   "id": "ch-couple-101-r1",
-   "nom": "Ch. couple 101",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      91.0,
-      98.9
-     ],
-     [
-      450.5,
-      98.9
-     ],
-     [
-      450.5,
-      217.0
-     ],
-     [
-      375.3,
-      217.0
-     ],
-     [
-      375.3,
-      220.8
-     ],
-     [
-      371.5,
-      220.8
-     ],
-     [
-      371.5,
-      298.5
-     ],
-     [
-      91.0,
-      298.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "26,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 101"
-  },
-  {
-   "id": "ch-102-r1",
-   "nom": "Ch. 102",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      371.5,
-      308.5
-     ],
-     [
-      371.5,
-      449.4
-     ],
-     [
-      91.0,
-      449.4
-     ],
-     [
-      91.0,
-      308.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 102"
-  },
-  {
-   "id": "ch-103-r1",
-   "nom": "Ch. 103",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      594.2,
-      373.0
-     ],
-     [
-      460.5,
-      373.0
-     ],
-     [
-      460.5,
-      98.9
-     ],
-     [
-      607.7,
-      98.9
-     ],
-     [
-      607.7,
-      290.5
-     ],
-     [
-      594.2,
-      290.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 103"
-  },
-  {
-   "id": "ch-105-r1",
-   "nom": "Ch. 105",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      771.8,
-      335.1
-     ],
-     [
-      771.1,
-      98.9
-     ],
-     [
-      917.6,
-      98.9
-     ],
-     [
-      917.6,
-      290.5
-     ],
-     [
-      904.1,
-      290.5
-     ],
-     [
-      904.1,
-      373.0
-     ],
-     [
-      798.3,
-      373.0
-     ],
-     [
-      798.3,
-      335.1
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 105"
   },
   {
    "id": "office-r1",
@@ -10768,206 +8270,6 @@
    "salleCad": "Couloir"
   },
   {
-   "id": "ch-118-r1",
-   "nom": "Ch. 118",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2150.4,
-      461.9
-     ],
-     [
-      2150.4,
-      544.4
-     ],
-     [
-      2163.9,
-      544.4
-     ],
-     [
-      2163.9,
-      733.5
-     ],
-     [
-      2018.6,
-      733.5
-     ],
-     [
-      2018.6,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 118"
-  },
-  {
-   "id": "ch-119-r1",
-   "nom": "Ch. 119",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2187.4,
-      544.4
-     ],
-     [
-      2187.4,
-      461.9
-     ],
-     [
-      2320.4,
-      461.9
-     ],
-     [
-      2320.4,
-      733.5
-     ],
-     [
-      2173.9,
-      733.5
-     ],
-     [
-      2173.9,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "18,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 119"
-  },
-  {
-   "id": "ch-120-r1",
-   "nom": "Ch. 120",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2461.0,
-      461.9
-     ],
-     [
-      2461.0,
-      544.4
-     ],
-     [
-      2474.5,
-      544.4
-     ],
-     [
-      2474.5,
-      733.5
-     ],
-     [
-      2327.9,
-      733.5
-     ],
-     [
-      2327.9,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 120"
-  },
-  {
-   "id": "ch-121-r1",
-   "nom": "Ch. 121",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2498.0,
-      544.4
-     ],
-     [
-      2498.0,
-      461.9
-     ],
-     [
-      2630.4,
-      461.9
-     ],
-     [
-      2630.4,
-      733.5
-     ],
-     [
-      2484.5,
-      733.5
-     ],
-     [
-      2484.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 121"
-  },
-  {
    "id": "local-r1",
    "nom": "Local",
    "niveau": "r1",
@@ -10979,28 +8281,20 @@
     "type": "poly",
     "points": [
      [
-      4122.6,
-      563.5
-     ],
-     [
-      4122.1,
-      558.3
-     ],
-     [
       4170.8,
-      555.7
-     ],
-     [
-      4170.7,
-      653.9
+      653.7
      ],
      [
       4119.4,
       653.5
      ],
      [
-      4117.8,
-      564.4
+      4117.6,
+      558.6
+     ],
+     [
+      4170.8,
+      555.7
      ]
     ]
    },
@@ -19392,1120 +16686,6 @@
    "salleCad": "Dégagement escalier sud-ouest"
   },
   {
-   "id": "ch-104-r1",
-   "nom": "Ch. 104",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      763.6,
-      98.9
-     ],
-     [
-      763.6,
-      373.0
-     ],
-     [
-      631.2,
-      373.0
-     ],
-     [
-      631.2,
-      290.5
-     ],
-     [
-      617.7,
-      290.5
-     ],
-     [
-      617.7,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 104"
-  },
-  {
-   "id": "ch-106-r1",
-   "nom": "Ch. 106",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1073.6,
-      98.9
-     ],
-     [
-      1073.6,
-      373.0
-     ],
-     [
-      941.1,
-      373.0
-     ],
-     [
-      941.1,
-      290.5
-     ],
-     [
-      927.6,
-      290.5
-     ],
-     [
-      927.6,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 106"
-  },
-  {
-   "id": "ch-pmr-107-r1",
-   "nom": "Ch. PMR 107",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1081.1,
-      373.0
-     ],
-     [
-      1081.1,
-      98.9
-     ],
-     [
-      1227.0,
-      98.9
-     ],
-     [
-      1227.0,
-      373.0
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. PMR 107"
-  },
-  {
-   "id": "ch-108-r1",
-   "nom": "Ch. 108",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      490.8,
-      461.9
-     ],
-     [
-      594.2,
-      461.9
-     ],
-     [
-      594.2,
-      544.4
-     ],
-     [
-      607.7,
-      544.4
-     ],
-     [
-      607.7,
-      733.5
-     ],
-     [
-      463.0,
-      733.5
-     ],
-     [
-      463.0,
-      491.6
-     ],
-     [
-      490.8,
-      491.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 108"
-  },
-  {
-   "id": "ch-109-r1",
-   "nom": "Ch. 109",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      631.2,
-      461.9
-     ],
-     [
-      763.6,
-      461.9
-     ],
-     [
-      763.6,
-      733.5
-     ],
-     [
-      617.7,
-      733.5
-     ],
-     [
-      617.7,
-      544.4
-     ],
-     [
-      631.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 109"
-  },
-  {
-   "id": "ch-110-r1",
-   "nom": "Ch. 110",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      904.1,
-      461.9
-     ],
-     [
-      904.1,
-      544.4
-     ],
-     [
-      917.6,
-      544.4
-     ],
-     [
-      917.6,
-      733.5
-     ],
-     [
-      771.1,
-      733.5
-     ],
-     [
-      771.1,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 110"
-  },
-  {
-   "id": "ch-111-r1",
-   "nom": "Ch. 111",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      941.1,
-      461.9
-     ],
-     [
-      1073.6,
-      461.9
-     ],
-     [
-      1073.6,
-      733.5
-     ],
-     [
-      927.6,
-      733.5
-     ],
-     [
-      927.6,
-      544.4
-     ],
-     [
-      941.1,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 111"
-  },
-  {
-   "id": "ch-112-r1",
-   "nom": "Ch. 112",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1110.8,
-      461.9
-     ],
-     [
-      1213.5,
-      461.9
-     ],
-     [
-      1213.5,
-      544.4
-     ],
-     [
-      1227.0,
-      544.4
-     ],
-     [
-      1227.0,
-      733.5
-     ],
-     [
-      1081.1,
-      733.5
-     ],
-     [
-      1081.1,
-      492.9
-     ],
-     [
-      1110.8,
-      492.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,5 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 112"
-  },
-  {
-   "id": "ch-113-r1",
-   "nom": "Ch. 113",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1250.5,
-      544.4
-     ],
-     [
-      1250.5,
-      461.9
-     ],
-     [
-      1387.3,
-      461.9
-     ],
-     [
-      1387.3,
-      733.5
-     ],
-     [
-      1237.0,
-      733.5
-     ],
-     [
-      1237.0,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 113"
-  },
-  {
-   "id": "ch-114-r1",
-   "nom": "Ch. 114",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1531.7,
-      461.9
-     ],
-     [
-      1531.7,
-      544.4
-     ],
-     [
-      1545.2,
-      544.4
-     ],
-     [
-      1545.2,
-      733.5
-     ],
-     [
-      1394.8,
-      733.5
-     ],
-     [
-      1394.8,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 114"
-  },
-  {
-   "id": "ch-115-r1",
-   "nom": "Ch. 115",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1568.7,
-      544.4
-     ],
-     [
-      1568.7,
-      461.9
-     ],
-     [
-      1700.5,
-      461.9
-     ],
-     [
-      1700.5,
-      733.5
-     ],
-     [
-      1555.2,
-      733.5
-     ],
-     [
-      1555.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 115"
-  },
-  {
-   "id": "ch-116-r1",
-   "nom": "Ch. 116",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1840.4,
-      461.9
-     ],
-     [
-      1840.4,
-      544.4
-     ],
-     [
-      1853.9,
-      544.4
-     ],
-     [
-      1853.9,
-      733.5
-     ],
-     [
-      1708.0,
-      733.5
-     ],
-     [
-      1708.0,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 116"
-  },
-  {
-   "id": "ch-117-r1",
-   "nom": "Ch. 117",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1877.4,
-      544.4
-     ],
-     [
-      1877.4,
-      461.9
-     ],
-     [
-      2011.1,
-      461.9
-     ],
-     [
-      2011.1,
-      733.5
-     ],
-     [
-      1863.9,
-      733.5
-     ],
-     [
-      1863.9,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 117"
-  },
-  {
-   "id": "ch-122-r1",
-   "nom": "Ch. 122",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2769.7,
-      461.9
-     ],
-     [
-      2769.7,
-      544.4
-     ],
-     [
-      2783.2,
-      544.4
-     ],
-     [
-      2783.2,
-      733.5
-     ],
-     [
-      2637.9,
-      733.5
-     ],
-     [
-      2637.9,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 122"
-  },
-  {
-   "id": "ch-123-r1",
-   "nom": "Ch. 123",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2806.7,
-      461.9
-     ],
-     [
-      2944.8,
-      461.9
-     ],
-     [
-      2944.8,
-      733.5
-     ],
-     [
-      2793.2,
-      733.5
-     ],
-     [
-      2793.2,
-      544.4
-     ],
-     [
-      2806.7,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,5 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 123"
-  },
-  {
-   "id": "ch-124-r1",
-   "nom": "Ch. 124",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3088.5,
-      461.9
-     ],
-     [
-      3088.5,
-      544.4
-     ],
-     [
-      3102.0,
-      544.4
-     ],
-     [
-      3102.0,
-      733.5
-     ],
-     [
-      2952.3,
-      733.5
-     ],
-     [
-      2952.3,
-      461.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 124"
-  },
-  {
-   "id": "ch-125-r1",
-   "nom": "Ch. 125",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3125.5,
-      461.9
-     ],
-     [
-      3257.3,
-      461.9
-     ],
-     [
-      3257.3,
-      733.5
-     ],
-     [
-      3112.0,
-      733.5
-     ],
-     [
-      3112.0,
-      544.4
-     ],
-     [
-      3125.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 125"
-  },
-  {
-   "id": "ch-126-r1",
-   "nom": "Ch. 126",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3264.8,
-      461.9
-     ],
-     [
-      3406.3,
-      461.9
-     ],
-     [
-      3406.3,
-      733.5
-     ],
-     [
-      3264.8,
-      733.5
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 126"
-  },
-  {
-   "id": "ch-couple-127-r1",
-   "nom": "Ch. couple 127",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3792.8,
-      672.7
-     ],
-     [
-      3581.0,
-      715.9
-     ],
-     [
-      3578.0,
-      433.9
-     ],
-     [
-      3751.6,
-      410.0
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "21,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 127"
-  },
-  {
-   "id": "ch-128-r1",
-   "nom": "Ch. 128",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3802.7,
-      671.1
-     ],
-     [
-      3761.5,
-      408.6
-     ],
-     [
-      3921.9,
-      386.6
-     ],
-     [
-      3954.0,
-      653.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,8 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 128"
-  },
-  {
-   "id": "ch-129-r1",
-   "nom": "Ch. 129",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4109.4,
-      653.2
-     ],
-     [
-      3961.5,
-      652.7
-     ],
-     [
-      3929.3,
-      385.6
-     ],
-     [
-      4103.4,
-      361.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "18,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 129"
-  },
-  {
-   "id": "ch-130-r1",
-   "nom": "Ch. 130",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4114.5,
-      413.9
-     ],
-     [
-      4113.3,
-      356.1
-     ],
-     [
-      4120.6,
-      284.6
-     ],
-     [
-      4392.5,
-      245.7
-     ],
-     [
-      4416.7,
-      381.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 130"
-  },
-  {
-   "id": "ch-131-r1",
-   "nom": "Ch. 131",
-   "niveau": "r1",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      4442.2,
-      525.0
-     ],
-     [
-      4117.1,
-      543.6
-     ],
-     [
-      4114.7,
-      423.9
-     ],
-     [
-      4418.4,
-      391.2
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r1.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 131"
-  },
-  {
    "id": "degagement-escalier-sud-ouest-r2",
    "nom": "Dégagement escalier sud-ouest",
    "niveau": "r2",
@@ -20534,7 +16714,7 @@
      ],
      [
       448.0,
-      652.2
+      653.1
      ],
      [
       401.7,
@@ -20554,912 +16734,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Dégagement escalier sud-ouest"
-  },
-  {
-   "id": "logement-204-r2",
-   "nom": "Logement 204",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      762.3,
-      98.9
-     ],
-     [
-      762.3,
-      118.9
-     ],
-     [
-      772.3,
-      118.9
-     ],
-     [
-      772.3,
-      98.9
-     ],
-     [
-      917.6,
-      98.9
-     ],
-     [
-      917.6,
-      290.5
-     ],
-     [
-      904.1,
-      290.5
-     ],
-     [
-      904.1,
-      373.0
-     ],
-     [
-      798.3,
-      373.0
-     ],
-     [
-      798.3,
-      335.1
-     ],
-     [
-      771.8,
-      335.1
-     ],
-     [
-      771.8,
-      373.0
-     ],
-     [
-      631.2,
-      373.0
-     ],
-     [
-      631.2,
-      290.5
-     ],
-     [
-      617.7,
-      290.5
-     ],
-     [
-      617.7,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 204"
-  },
-  {
-   "id": "ch-pmr-206-r2",
-   "nom": "Ch. PMR 206",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1227.0,
-      373.0
-     ],
-     [
-      1081.1,
-      373.0
-     ],
-     [
-      1081.1,
-      98.9
-     ],
-     [
-      1227.0,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. PMR 206"
-  },
-  {
-   "id": "ch-207-r2",
-   "nom": "Ch. 207",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      490.8,
-      461.9
-     ],
-     [
-      594.2,
-      461.9
-     ],
-     [
-      594.2,
-      544.4
-     ],
-     [
-      607.7,
-      544.4
-     ],
-     [
-      607.7,
-      733.5
-     ],
-     [
-      463.0,
-      733.5
-     ],
-     [
-      463.0,
-      491.6
-     ],
-     [
-      490.8,
-      491.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 207"
-  },
-  {
-   "id": "logement-208-r2",
-   "nom": "Logement 208",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      631.2,
-      461.9
-     ],
-     [
-      904.1,
-      461.9
-     ],
-     [
-      904.1,
-      544.4
-     ],
-     [
-      917.6,
-      544.4
-     ],
-     [
-      917.6,
-      733.5
-     ],
-     [
-      772.3,
-      733.5
-     ],
-     [
-      772.3,
-      713.5
-     ],
-     [
-      762.3,
-      713.5
-     ],
-     [
-      762.3,
-      733.5
-     ],
-     [
-      617.7,
-      733.5
-     ],
-     [
-      617.7,
-      544.4
-     ],
-     [
-      631.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 208"
-  },
-  {
-   "id": "logement-209-r2",
-   "nom": "Logement 209",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      941.1,
-      461.9
-     ],
-     [
-      1087.4,
-      461.9
-     ],
-     [
-      1087.4,
-      492.9
-     ],
-     [
-      1110.8,
-      492.9
-     ],
-     [
-      1110.8,
-      461.9
-     ],
-     [
-      1213.5,
-      461.9
-     ],
-     [
-      1213.5,
-      544.4
-     ],
-     [
-      1227.0,
-      544.4
-     ],
-     [
-      1227.0,
-      733.5
-     ],
-     [
-      1082.3,
-      733.5
-     ],
-     [
-      1082.3,
-      713.5
-     ],
-     [
-      1072.3,
-      713.5
-     ],
-     [
-      1072.3,
-      733.5
-     ],
-     [
-      927.6,
-      733.5
-     ],
-     [
-      927.6,
-      544.4
-     ],
-     [
-      941.1,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,6 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 209"
-  },
-  {
-   "id": "logement-210-r2",
-   "nom": "Logement 210",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1250.5,
-      461.9
-     ],
-     [
-      1531.7,
-      461.9
-     ],
-     [
-      1531.7,
-      544.4
-     ],
-     [
-      1545.2,
-      544.4
-     ],
-     [
-      1545.2,
-      733.5
-     ],
-     [
-      1396.1,
-      733.5
-     ],
-     [
-      1396.1,
-      713.5
-     ],
-     [
-      1386.1,
-      713.5
-     ],
-     [
-      1386.1,
-      733.5
-     ],
-     [
-      1237.0,
-      733.5
-     ],
-     [
-      1237.0,
-      544.4
-     ],
-     [
-      1250.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 210"
-  },
-  {
-   "id": "logement-211-r2",
-   "nom": "Logement 211",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1568.7,
-      544.4
-     ],
-     [
-      1568.7,
-      461.9
-     ],
-     [
-      1840.4,
-      461.9
-     ],
-     [
-      1840.4,
-      544.4
-     ],
-     [
-      1853.9,
-      544.4
-     ],
-     [
-      1853.9,
-      733.5
-     ],
-     [
-      1709.2,
-      733.5
-     ],
-     [
-      1709.2,
-      713.5
-     ],
-     [
-      1699.2,
-      713.5
-     ],
-     [
-      1699.2,
-      733.5
-     ],
-     [
-      1555.2,
-      733.5
-     ],
-     [
-      1555.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 211"
-  },
-  {
-   "id": "logement-212-r2",
-   "nom": "Logement 212",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1877.4,
-      461.9
-     ],
-     [
-      2150.4,
-      461.9
-     ],
-     [
-      2150.4,
-      544.4
-     ],
-     [
-      2163.9,
-      544.4
-     ],
-     [
-      2163.9,
-      733.5
-     ],
-     [
-      2019.8,
-      733.5
-     ],
-     [
-      2019.8,
-      713.5
-     ],
-     [
-      2009.8,
-      713.5
-     ],
-     [
-      2009.8,
-      733.5
-     ],
-     [
-      1863.9,
-      733.5
-     ],
-     [
-      1863.9,
-      544.4
-     ],
-     [
-      1877.4,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 212"
-  },
-  {
-   "id": "logement-213-r2",
-   "nom": "Logement 213",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2187.4,
-      544.4
-     ],
-     [
-      2187.4,
-      461.9
-     ],
-     [
-      2461.0,
-      461.9
-     ],
-     [
-      2461.0,
-      544.4
-     ],
-     [
-      2474.5,
-      544.4
-     ],
-     [
-      2474.5,
-      733.5
-     ],
-     [
-      2329.2,
-      733.5
-     ],
-     [
-      2329.2,
-      713.5
-     ],
-     [
-      2319.2,
-      713.5
-     ],
-     [
-      2319.2,
-      733.5
-     ],
-     [
-      2173.9,
-      733.5
-     ],
-     [
-      2173.9,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 213"
-  },
-  {
-   "id": "logement-214-r2",
-   "nom": "Logement 214",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2498.0,
-      544.4
-     ],
-     [
-      2498.0,
-      461.9
-     ],
-     [
-      2769.7,
-      461.9
-     ],
-     [
-      2769.7,
-      544.4
-     ],
-     [
-      2783.2,
-      544.4
-     ],
-     [
-      2783.2,
-      733.5
-     ],
-     [
-      2639.1,
-      733.5
-     ],
-     [
-      2639.1,
-      713.5
-     ],
-     [
-      2629.1,
-      713.5
-     ],
-     [
-      2629.1,
-      733.5
-     ],
-     [
-      2484.5,
-      733.5
-     ],
-     [
-      2484.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 214"
-  },
-  {
-   "id": "logement-215-r2",
-   "nom": "Logement 215",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2806.7,
-      544.4
-     ],
-     [
-      2806.7,
-      461.9
-     ],
-     [
-      3088.5,
-      461.9
-     ],
-     [
-      3088.5,
-      544.4
-     ],
-     [
-      3102.0,
-      544.4
-     ],
-     [
-      3102.0,
-      733.5
-     ],
-     [
-      2953.5,
-      733.5
-     ],
-     [
-      2953.5,
-      713.5
-     ],
-     [
-      2943.5,
-      713.5
-     ],
-     [
-      2943.5,
-      733.5
-     ],
-     [
-      2793.2,
-      733.5
-     ],
-     [
-      2793.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 215"
-  },
-  {
-   "id": "logement-216-r2",
-   "nom": "Logement 216",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3125.5,
-      461.9
-     ],
-     [
-      3406.3,
-      461.9
-     ],
-     [
-      3406.3,
-      733.5
-     ],
-     [
-      3266.0,
-      733.5
-     ],
-     [
-      3266.0,
-      713.5
-     ],
-     [
-      3256.0,
-      713.5
-     ],
-     [
-      3256.0,
-      733.5
-     ],
-     [
-      3112.0,
-      733.5
-     ],
-     [
-      3112.0,
-      544.4
-     ],
-     [
-      3125.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 216"
-  },
-  {
-   "id": "ch-couple-217-r2",
-   "nom": "Ch. couple 217",
-   "niveau": "r2",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3792.8,
-      672.7
-     ],
-     [
-      3581.0,
-      715.9
-     ],
-     [
-      3578.0,
-      433.9
-     ],
-     [
-      3751.6,
-      410.0
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "21,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r2.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 217"
   },
   {
    "id": "degagement-escalier-sud-ouest-r3",
@@ -21490,7 +16764,7 @@
      ],
      [
       448.0,
-      652.2
+      653.1
      ],
      [
       401.7,
@@ -21510,912 +16784,6 @@
    "photo": null,
    "lien": null,
    "salleCad": "Dégagement escalier sud-ouest"
-  },
-  {
-   "id": "logement-304-r3",
-   "nom": "Logement 304",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      762.3,
-      98.9
-     ],
-     [
-      762.3,
-      118.9
-     ],
-     [
-      772.3,
-      118.9
-     ],
-     [
-      772.3,
-      98.9
-     ],
-     [
-      917.6,
-      98.9
-     ],
-     [
-      917.6,
-      290.5
-     ],
-     [
-      904.1,
-      290.5
-     ],
-     [
-      904.1,
-      373.0
-     ],
-     [
-      798.3,
-      373.0
-     ],
-     [
-      798.3,
-      335.1
-     ],
-     [
-      771.8,
-      335.1
-     ],
-     [
-      771.8,
-      373.0
-     ],
-     [
-      631.2,
-      373.0
-     ],
-     [
-      631.2,
-      290.5
-     ],
-     [
-      617.7,
-      290.5
-     ],
-     [
-      617.7,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 304"
-  },
-  {
-   "id": "ch-pmr-306-r3",
-   "nom": "Ch. PMR 306",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1227.0,
-      373.0
-     ],
-     [
-      1081.1,
-      373.0
-     ],
-     [
-      1081.1,
-      98.9
-     ],
-     [
-      1227.0,
-      98.9
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "16,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. PMR 306"
-  },
-  {
-   "id": "ch-307-r3",
-   "nom": "Ch. 307",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      490.8,
-      461.9
-     ],
-     [
-      594.2,
-      461.9
-     ],
-     [
-      594.2,
-      544.4
-     ],
-     [
-      607.7,
-      544.4
-     ],
-     [
-      607.7,
-      733.5
-     ],
-     [
-      463.0,
-      733.5
-     ],
-     [
-      463.0,
-      491.6
-     ],
-     [
-      490.8,
-      491.6
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "15,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. 307"
-  },
-  {
-   "id": "logement-308-r3",
-   "nom": "Logement 308",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      631.2,
-      461.9
-     ],
-     [
-      904.1,
-      461.9
-     ],
-     [
-      904.1,
-      544.4
-     ],
-     [
-      917.6,
-      544.4
-     ],
-     [
-      917.6,
-      733.5
-     ],
-     [
-      772.3,
-      733.5
-     ],
-     [
-      772.3,
-      713.5
-     ],
-     [
-      762.3,
-      713.5
-     ],
-     [
-      762.3,
-      733.5
-     ],
-     [
-      617.7,
-      733.5
-     ],
-     [
-      617.7,
-      544.4
-     ],
-     [
-      631.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 308"
-  },
-  {
-   "id": "logement-309-r3",
-   "nom": "Logement 309",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      941.1,
-      461.9
-     ],
-     [
-      1087.4,
-      461.9
-     ],
-     [
-      1087.4,
-      492.9
-     ],
-     [
-      1110.8,
-      492.9
-     ],
-     [
-      1110.8,
-      461.9
-     ],
-     [
-      1213.5,
-      461.9
-     ],
-     [
-      1213.5,
-      544.4
-     ],
-     [
-      1227.0,
-      544.4
-     ],
-     [
-      1227.0,
-      733.5
-     ],
-     [
-      1082.3,
-      733.5
-     ],
-     [
-      1082.3,
-      713.5
-     ],
-     [
-      1072.3,
-      713.5
-     ],
-     [
-      1072.3,
-      733.5
-     ],
-     [
-      927.6,
-      733.5
-     ],
-     [
-      927.6,
-      544.4
-     ],
-     [
-      941.1,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,6 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 309"
-  },
-  {
-   "id": "logement-310-r3",
-   "nom": "Logement 310",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1250.5,
-      461.9
-     ],
-     [
-      1531.7,
-      461.9
-     ],
-     [
-      1531.7,
-      544.4
-     ],
-     [
-      1545.2,
-      544.4
-     ],
-     [
-      1545.2,
-      733.5
-     ],
-     [
-      1396.1,
-      733.5
-     ],
-     [
-      1396.1,
-      713.5
-     ],
-     [
-      1386.1,
-      713.5
-     ],
-     [
-      1386.1,
-      733.5
-     ],
-     [
-      1237.0,
-      733.5
-     ],
-     [
-      1237.0,
-      544.4
-     ],
-     [
-      1250.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 310"
-  },
-  {
-   "id": "logement-311-r3",
-   "nom": "Logement 311",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1568.7,
-      544.4
-     ],
-     [
-      1568.7,
-      461.9
-     ],
-     [
-      1840.4,
-      461.9
-     ],
-     [
-      1840.4,
-      544.4
-     ],
-     [
-      1853.9,
-      544.4
-     ],
-     [
-      1853.9,
-      733.5
-     ],
-     [
-      1709.2,
-      733.5
-     ],
-     [
-      1709.2,
-      713.5
-     ],
-     [
-      1699.2,
-      713.5
-     ],
-     [
-      1699.2,
-      733.5
-     ],
-     [
-      1555.2,
-      733.5
-     ],
-     [
-      1555.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 311"
-  },
-  {
-   "id": "logement-312-r3",
-   "nom": "Logement 312",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      1877.4,
-      461.9
-     ],
-     [
-      2150.4,
-      461.9
-     ],
-     [
-      2150.4,
-      544.4
-     ],
-     [
-      2163.9,
-      544.4
-     ],
-     [
-      2163.9,
-      733.5
-     ],
-     [
-      2019.8,
-      733.5
-     ],
-     [
-      2019.8,
-      713.5
-     ],
-     [
-      2009.8,
-      713.5
-     ],
-     [
-      2009.8,
-      733.5
-     ],
-     [
-      1863.9,
-      733.5
-     ],
-     [
-      1863.9,
-      544.4
-     ],
-     [
-      1877.4,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,0 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 312"
-  },
-  {
-   "id": "logement-313-r3",
-   "nom": "Logement 313",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2187.4,
-      544.4
-     ],
-     [
-      2187.4,
-      461.9
-     ],
-     [
-      2461.0,
-      461.9
-     ],
-     [
-      2461.0,
-      544.4
-     ],
-     [
-      2474.5,
-      544.4
-     ],
-     [
-      2474.5,
-      733.5
-     ],
-     [
-      2329.2,
-      733.5
-     ],
-     [
-      2329.2,
-      713.5
-     ],
-     [
-      2319.2,
-      713.5
-     ],
-     [
-      2319.2,
-      733.5
-     ],
-     [
-      2173.9,
-      733.5
-     ],
-     [
-      2173.9,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,1 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 313"
-  },
-  {
-   "id": "logement-314-r3",
-   "nom": "Logement 314",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2498.0,
-      544.4
-     ],
-     [
-      2498.0,
-      461.9
-     ],
-     [
-      2769.7,
-      461.9
-     ],
-     [
-      2769.7,
-      544.4
-     ],
-     [
-      2783.2,
-      544.4
-     ],
-     [
-      2783.2,
-      733.5
-     ],
-     [
-      2639.1,
-      733.5
-     ],
-     [
-      2639.1,
-      713.5
-     ],
-     [
-      2629.1,
-      713.5
-     ],
-     [
-      2629.1,
-      733.5
-     ],
-     [
-      2484.5,
-      733.5
-     ],
-     [
-      2484.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 314"
-  },
-  {
-   "id": "logement-315-r3",
-   "nom": "Logement 315",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      2806.7,
-      544.4
-     ],
-     [
-      2806.7,
-      461.9
-     ],
-     [
-      3088.5,
-      461.9
-     ],
-     [
-      3088.5,
-      544.4
-     ],
-     [
-      3102.0,
-      544.4
-     ],
-     [
-      3102.0,
-      733.5
-     ],
-     [
-      2953.5,
-      733.5
-     ],
-     [
-      2953.5,
-      713.5
-     ],
-     [
-      2943.5,
-      713.5
-     ],
-     [
-      2943.5,
-      733.5
-     ],
-     [
-      2793.2,
-      733.5
-     ],
-     [
-      2793.2,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "32,9 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 315"
-  },
-  {
-   "id": "logement-316-r3",
-   "nom": "Logement 316",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3125.5,
-      461.9
-     ],
-     [
-      3406.3,
-      461.9
-     ],
-     [
-      3406.3,
-      733.5
-     ],
-     [
-      3266.0,
-      733.5
-     ],
-     [
-      3266.0,
-      713.5
-     ],
-     [
-      3256.0,
-      713.5
-     ],
-     [
-      3256.0,
-      733.5
-     ],
-     [
-      3112.0,
-      733.5
-     ],
-     [
-      3112.0,
-      544.4
-     ],
-     [
-      3125.5,
-      544.4
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "31,4 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Logement 316"
-  },
-  {
-   "id": "ch-couple-317-r3",
-   "nom": "Ch. couple 317",
-   "niveau": "r3",
-   "batiment": "Bât. 1",
-   "categorie": "hebergement",
-   "fiabilite": "C",
-   "qr": false,
-   "forme": {
-    "type": "poly",
-    "points": [
-     [
-      3792.8,
-      672.7
-     ],
-     [
-      3581.0,
-      715.9
-     ],
-     [
-      3578.0,
-      433.9
-     ],
-     [
-      3751.6,
-      410.0
-     ]
-    ]
-   },
-   "resume": "",
-   "surface": "21,3 m²",
-   "acces": "",
-   "equipements": [],
-   "coupure": [],
-   "risques": [],
-   "projet": "",
-   "source": "Plan vectoriel r3.dxf",
-   "remarques": "",
-   "photo": null,
-   "lien": null,
-   "salleCad": "Ch. couple 317"
   },
   {
    "id": "degagement-escalier-sud-ouest-r4",
@@ -22521,20 +16889,24 @@
     "type": "poly",
     "points": [
      [
-      594.2,
-      544.4
-     ],
-     [
-      594.2,
+      592.7,
       456.9
      ],
      [
-      631.2,
+      632.7,
       456.9
      ],
      [
-      631.2,
-      544.4
+      632.7,
+      521.9
+     ],
+     [
+      612.7,
+      543.4
+     ],
+     [
+      592.7,
+      521.9
      ]
     ]
    },
@@ -22563,20 +16935,24 @@
     "type": "poly",
     "points": [
      [
-      904.1,
-      544.4
-     ],
-     [
-      904.1,
+      902.6,
       456.9
      ],
      [
-      941.1,
+      942.6,
       456.9
      ],
      [
-      941.1,
-      544.4
+      942.6,
+      521.9
+     ],
+     [
+      922.6,
+      543.4
+     ],
+     [
+      902.6,
+      521.9
      ]
     ]
    },
@@ -22605,20 +16981,24 @@
     "type": "poly",
     "points": [
      [
-      1213.5,
-      544.4
-     ],
-     [
-      1213.5,
+      1212.0,
       456.9
      ],
      [
-      1250.5,
+      1252.0,
       456.9
      ],
      [
-      1250.5,
-      544.4
+      1252.0,
+      521.9
+     ],
+     [
+      1232.0,
+      543.4
+     ],
+     [
+      1212.0,
+      521.9
      ]
     ]
    },
@@ -22647,20 +17027,24 @@
     "type": "poly",
     "points": [
      [
-      1531.7,
-      544.4
-     ],
-     [
-      1531.7,
+      1530.2,
       456.9
      ],
      [
-      1568.7,
+      1570.2,
       456.9
      ],
      [
-      1568.7,
-      544.4
+      1570.2,
+      521.9
+     ],
+     [
+      1550.2,
+      543.4
+     ],
+     [
+      1530.2,
+      521.9
      ]
     ]
    },
@@ -22689,20 +17073,24 @@
     "type": "poly",
     "points": [
      [
-      1840.4,
-      544.4
-     ],
-     [
-      1840.4,
+      1838.9,
       456.9
      ],
      [
-      1877.4,
+      1878.9,
       456.9
      ],
      [
-      1877.4,
-      544.4
+      1878.9,
+      521.9
+     ],
+     [
+      1858.9,
+      543.4
+     ],
+     [
+      1838.9,
+      521.9
      ]
     ]
    },
@@ -22731,20 +17119,24 @@
     "type": "poly",
     "points": [
      [
-      2150.4,
-      544.4
-     ],
-     [
-      2150.4,
+      2148.9,
       456.9
      ],
      [
-      2187.4,
+      2188.9,
       456.9
      ],
      [
-      2187.4,
-      544.4
+      2188.9,
+      521.9
+     ],
+     [
+      2168.9,
+      543.4
+     ],
+     [
+      2148.9,
+      521.9
      ]
     ]
    },
@@ -22773,20 +17165,24 @@
     "type": "poly",
     "points": [
      [
-      2461.0,
-      544.4
-     ],
-     [
-      2461.0,
+      2459.5,
       456.9
      ],
      [
-      2498.0,
+      2499.5,
       456.9
      ],
      [
-      2498.0,
-      544.4
+      2499.5,
+      521.9
+     ],
+     [
+      2479.5,
+      543.4
+     ],
+     [
+      2459.5,
+      521.9
      ]
     ]
    },
@@ -22815,20 +17211,24 @@
     "type": "poly",
     "points": [
      [
-      2769.7,
-      544.4
-     ],
-     [
-      2769.7,
+      2768.2,
       456.9
      ],
      [
-      2806.7,
+      2808.2,
       456.9
      ],
      [
-      2806.7,
-      544.4
+      2808.2,
+      521.9
+     ],
+     [
+      2788.2,
+      543.4
+     ],
+     [
+      2768.2,
+      521.9
      ]
     ]
    },
@@ -22857,20 +17257,24 @@
     "type": "poly",
     "points": [
      [
-      3088.5,
-      544.4
-     ],
-     [
-      3088.5,
+      3087.0,
       456.9
      ],
      [
-      3125.5,
+      3127.0,
       456.9
      ],
      [
-      3125.5,
-      544.4
+      3127.0,
+      521.9
+     ],
+     [
+      3107.0,
+      543.4
+     ],
+     [
+      3087.0,
+      521.9
      ]
     ]
    },
@@ -22899,20 +17303,24 @@
     "type": "poly",
     "points": [
      [
-      594.2,
-      544.4
-     ],
-     [
-      594.2,
+      592.7,
       456.9
      ],
      [
-      631.2,
+      632.7,
       456.9
      ],
      [
-      631.2,
-      544.4
+      632.7,
+      521.9
+     ],
+     [
+      612.7,
+      543.4
+     ],
+     [
+      592.7,
+      521.9
      ]
     ]
    },
@@ -22941,20 +17349,24 @@
     "type": "poly",
     "points": [
      [
-      904.1,
-      544.4
-     ],
-     [
-      904.1,
+      902.6,
       456.9
      ],
      [
-      941.1,
+      942.6,
       456.9
      ],
      [
-      941.1,
-      544.4
+      942.6,
+      521.9
+     ],
+     [
+      922.6,
+      543.4
+     ],
+     [
+      902.6,
+      521.9
      ]
     ]
    },
@@ -22983,20 +17395,24 @@
     "type": "poly",
     "points": [
      [
-      1213.5,
-      544.4
-     ],
-     [
-      1213.5,
+      1212.0,
       456.9
      ],
      [
-      1250.5,
+      1252.0,
       456.9
      ],
      [
-      1250.5,
-      544.4
+      1252.0,
+      521.9
+     ],
+     [
+      1232.0,
+      543.4
+     ],
+     [
+      1212.0,
+      521.9
      ]
     ]
    },
@@ -23025,20 +17441,24 @@
     "type": "poly",
     "points": [
      [
-      1531.7,
-      544.4
-     ],
-     [
-      1531.7,
+      1530.2,
       456.9
      ],
      [
-      1568.7,
+      1570.2,
       456.9
      ],
      [
-      1568.7,
-      544.4
+      1570.2,
+      521.9
+     ],
+     [
+      1550.2,
+      543.4
+     ],
+     [
+      1530.2,
+      521.9
      ]
     ]
    },
@@ -23067,20 +17487,24 @@
     "type": "poly",
     "points": [
      [
-      1840.4,
-      544.4
-     ],
-     [
-      1840.4,
+      1838.9,
       456.9
      ],
      [
-      1877.4,
+      1878.9,
       456.9
      ],
      [
-      1877.4,
-      544.4
+      1878.9,
+      521.9
+     ],
+     [
+      1858.9,
+      543.4
+     ],
+     [
+      1838.9,
+      521.9
      ]
     ]
    },
@@ -23109,20 +17533,24 @@
     "type": "poly",
     "points": [
      [
-      2150.4,
-      544.4
-     ],
-     [
-      2150.4,
+      2148.9,
       456.9
      ],
      [
-      2187.4,
+      2188.9,
       456.9
      ],
      [
-      2187.4,
-      544.4
+      2188.9,
+      521.9
+     ],
+     [
+      2168.9,
+      543.4
+     ],
+     [
+      2148.9,
+      521.9
      ]
     ]
    },
@@ -23151,20 +17579,24 @@
     "type": "poly",
     "points": [
      [
-      2461.0,
-      544.4
-     ],
-     [
-      2461.0,
+      2459.5,
       456.9
      ],
      [
-      2498.0,
+      2499.5,
       456.9
      ],
      [
-      2498.0,
-      544.4
+      2499.5,
+      521.9
+     ],
+     [
+      2479.5,
+      543.4
+     ],
+     [
+      2459.5,
+      521.9
      ]
     ]
    },
@@ -23193,20 +17625,24 @@
     "type": "poly",
     "points": [
      [
-      2769.7,
-      544.4
-     ],
-     [
-      2769.7,
+      2768.2,
       456.9
      ],
      [
-      2806.7,
+      2808.2,
       456.9
      ],
      [
-      2806.7,
-      544.4
+      2808.2,
+      521.9
+     ],
+     [
+      2788.2,
+      543.4
+     ],
+     [
+      2768.2,
+      521.9
      ]
     ]
    },
@@ -23235,20 +17671,24 @@
     "type": "poly",
     "points": [
      [
-      3088.5,
-      544.4
-     ],
-     [
-      3088.5,
+      3087.0,
       456.9
      ],
      [
-      3125.5,
+      3127.0,
       456.9
      ],
      [
-      3125.5,
-      544.4
+      3127.0,
+      521.9
+     ],
+     [
+      3107.0,
+      543.4
+     ],
+     [
+      3087.0,
+      521.9
      ]
     ]
    },
@@ -23277,20 +17717,24 @@
     "type": "poly",
     "points": [
      [
-      594.2,
-      544.4
-     ],
-     [
-      594.2,
+      592.7,
       456.9
      ],
      [
-      631.2,
+      632.7,
       456.9
      ],
      [
-      631.2,
-      544.4
+      632.7,
+      521.9
+     ],
+     [
+      612.7,
+      543.4
+     ],
+     [
+      592.7,
+      521.9
      ]
     ]
    },
@@ -23319,20 +17763,24 @@
     "type": "poly",
     "points": [
      [
-      904.1,
-      544.4
-     ],
-     [
-      904.1,
+      902.6,
       456.9
      ],
      [
-      941.1,
+      942.6,
       456.9
      ],
      [
-      941.1,
-      544.4
+      942.6,
+      521.9
+     ],
+     [
+      922.6,
+      543.4
+     ],
+     [
+      902.6,
+      521.9
      ]
     ]
    },
@@ -23361,20 +17809,24 @@
     "type": "poly",
     "points": [
      [
-      1213.5,
-      544.4
-     ],
-     [
-      1213.5,
+      1212.0,
       456.9
      ],
      [
-      1250.5,
+      1252.0,
       456.9
      ],
      [
-      1250.5,
-      544.4
+      1252.0,
+      521.9
+     ],
+     [
+      1232.0,
+      543.4
+     ],
+     [
+      1212.0,
+      521.9
      ]
     ]
    },
@@ -23403,20 +17855,24 @@
     "type": "poly",
     "points": [
      [
-      1531.7,
-      544.4
-     ],
-     [
-      1531.7,
+      1530.2,
       456.9
      ],
      [
-      1568.7,
+      1570.2,
       456.9
      ],
      [
-      1568.7,
-      544.4
+      1570.2,
+      521.9
+     ],
+     [
+      1550.2,
+      543.4
+     ],
+     [
+      1530.2,
+      521.9
      ]
     ]
    },
@@ -23445,20 +17901,24 @@
     "type": "poly",
     "points": [
      [
-      1840.4,
-      544.4
-     ],
-     [
-      1840.4,
+      1838.9,
       456.9
      ],
      [
-      1877.4,
+      1878.9,
       456.9
      ],
      [
-      1877.4,
-      544.4
+      1878.9,
+      521.9
+     ],
+     [
+      1858.9,
+      543.4
+     ],
+     [
+      1838.9,
+      521.9
      ]
     ]
    },
@@ -23487,20 +17947,24 @@
     "type": "poly",
     "points": [
      [
-      2150.4,
-      544.4
-     ],
-     [
-      2150.4,
+      2148.9,
       456.9
      ],
      [
-      2187.4,
+      2188.9,
       456.9
      ],
      [
-      2187.4,
-      544.4
+      2188.9,
+      521.9
+     ],
+     [
+      2168.9,
+      543.4
+     ],
+     [
+      2148.9,
+      521.9
      ]
     ]
    },
@@ -23529,20 +17993,24 @@
     "type": "poly",
     "points": [
      [
-      2461.0,
-      544.4
-     ],
-     [
-      2461.0,
+      2459.5,
       456.9
      ],
      [
-      2498.0,
+      2499.5,
       456.9
      ],
      [
-      2498.0,
-      544.4
+      2499.5,
+      521.9
+     ],
+     [
+      2479.5,
+      543.4
+     ],
+     [
+      2459.5,
+      521.9
      ]
     ]
    },
@@ -23571,20 +18039,24 @@
     "type": "poly",
     "points": [
      [
-      2769.7,
-      544.4
-     ],
-     [
-      2769.7,
+      2768.2,
       456.9
      ],
      [
-      2806.7,
+      2808.2,
       456.9
      ],
      [
-      2806.7,
-      544.4
+      2808.2,
+      521.9
+     ],
+     [
+      2788.2,
+      543.4
+     ],
+     [
+      2768.2,
+      521.9
      ]
     ]
    },
@@ -23613,20 +18085,24 @@
     "type": "poly",
     "points": [
      [
-      3088.5,
-      544.4
-     ],
-     [
-      3088.5,
+      3087.0,
       456.9
      ],
      [
-      3125.5,
+      3127.0,
       456.9
      ],
      [
-      3125.5,
-      544.4
+      3127.0,
+      521.9
+     ],
+     [
+      3107.0,
+      543.4
+     ],
+     [
+      3087.0,
+      521.9
      ]
     ]
    },
@@ -23655,20 +18131,24 @@
     "type": "poly",
     "points": [
      [
-      594.2,
-      544.4
-     ],
-     [
-      594.2,
+      592.7,
       456.9
      ],
      [
-      631.2,
+      632.7,
       456.9
      ],
      [
-      631.2,
-      544.4
+      632.7,
+      521.9
+     ],
+     [
+      612.7,
+      543.4
+     ],
+     [
+      592.7,
+      521.9
      ]
     ]
    },
@@ -23697,20 +18177,24 @@
     "type": "poly",
     "points": [
      [
-      904.1,
-      544.4
-     ],
-     [
-      904.1,
+      902.6,
       456.9
      ],
      [
-      941.1,
+      942.6,
       456.9
      ],
      [
-      941.1,
-      544.4
+      942.6,
+      521.9
+     ],
+     [
+      922.6,
+      543.4
+     ],
+     [
+      902.6,
+      521.9
      ]
     ]
    },
@@ -23739,20 +18223,24 @@
     "type": "poly",
     "points": [
      [
-      1213.5,
-      544.4
-     ],
-     [
-      1213.5,
+      1212.0,
       456.9
      ],
      [
-      1250.5,
+      1252.0,
       456.9
      ],
      [
-      1250.5,
-      544.4
+      1252.0,
+      521.9
+     ],
+     [
+      1232.0,
+      543.4
+     ],
+     [
+      1212.0,
+      521.9
      ]
     ]
    },
@@ -23781,20 +18269,24 @@
     "type": "poly",
     "points": [
      [
-      1531.7,
-      544.4
-     ],
-     [
-      1531.7,
+      1530.2,
       456.9
      ],
      [
-      1568.7,
+      1570.2,
       456.9
      ],
      [
-      1568.7,
-      544.4
+      1570.2,
+      521.9
+     ],
+     [
+      1550.2,
+      543.4
+     ],
+     [
+      1530.2,
+      521.9
      ]
     ]
    },
@@ -23823,20 +18315,24 @@
     "type": "poly",
     "points": [
      [
-      1840.4,
-      544.4
-     ],
-     [
-      1840.4,
+      1838.9,
       456.9
      ],
      [
-      1877.4,
+      1878.9,
       456.9
      ],
      [
-      1877.4,
-      544.4
+      1878.9,
+      521.9
+     ],
+     [
+      1858.9,
+      543.4
+     ],
+     [
+      1838.9,
+      521.9
      ]
     ]
    },
@@ -23865,20 +18361,24 @@
     "type": "poly",
     "points": [
      [
-      2150.4,
-      544.4
-     ],
-     [
-      2150.4,
+      2148.9,
       456.9
      ],
      [
-      2187.4,
+      2188.9,
       456.9
      ],
      [
-      2187.4,
-      544.4
+      2188.9,
+      521.9
+     ],
+     [
+      2168.9,
+      543.4
+     ],
+     [
+      2148.9,
+      521.9
      ]
     ]
    },
@@ -23907,20 +18407,24 @@
     "type": "poly",
     "points": [
      [
-      2461.0,
-      544.4
-     ],
-     [
-      2461.0,
+      2459.5,
       456.9
      ],
      [
-      2498.0,
+      2499.5,
       456.9
      ],
      [
-      2498.0,
-      544.4
+      2499.5,
+      521.9
+     ],
+     [
+      2479.5,
+      543.4
+     ],
+     [
+      2459.5,
+      521.9
      ]
     ]
    },
@@ -23949,20 +18453,24 @@
     "type": "poly",
     "points": [
      [
-      2769.7,
-      544.4
-     ],
-     [
-      2769.7,
+      2768.2,
       456.9
      ],
      [
-      2806.7,
+      2808.2,
       456.9
      ],
      [
-      2806.7,
-      544.4
+      2808.2,
+      521.9
+     ],
+     [
+      2788.2,
+      543.4
+     ],
+     [
+      2768.2,
+      521.9
      ]
     ]
    },
@@ -23991,20 +18499,24 @@
     "type": "poly",
     "points": [
      [
-      3088.5,
-      544.4
-     ],
-     [
-      3088.5,
+      3087.0,
       456.9
      ],
      [
-      3125.5,
+      3127.0,
       456.9
      ],
      [
-      3125.5,
-      544.4
+      3127.0,
+      521.9
+     ],
+     [
+      3107.0,
+      543.4
+     ],
+     [
+      3087.0,
+      521.9
      ]
     ]
    },
@@ -24078,19 +18590,23 @@
     "type": "poly",
     "points": [
      [
-      594.2,
+      592.7,
       378.0
      ],
      [
-      594.2,
-      290.5
+      592.7,
+      313.0
      ],
      [
-      631.2,
-      290.5
+      612.7,
+      291.5
      ],
      [
-      631.2,
+      632.7,
+      313.0
+     ],
+     [
+      632.7,
       378.0
      ]
     ]
@@ -24120,19 +18636,23 @@
     "type": "poly",
     "points": [
      [
-      904.1,
+      902.6,
       378.0
      ],
      [
-      904.1,
-      290.5
+      902.6,
+      313.0
      ],
      [
-      941.1,
-      290.5
+      922.6,
+      291.5
      ],
      [
-      941.1,
+      942.6,
+      313.0
+     ],
+     [
+      942.6,
       378.0
      ]
     ]
@@ -24162,19 +18682,23 @@
     "type": "poly",
     "points": [
      [
-      594.2,
+      592.7,
       378.0
      ],
      [
-      594.2,
-      290.5
+      592.7,
+      313.0
      ],
      [
-      631.2,
-      290.5
+      612.7,
+      291.5
      ],
      [
-      631.2,
+      632.7,
+      313.0
+     ],
+     [
+      632.7,
       378.0
      ]
     ]
@@ -24204,19 +18728,23 @@
     "type": "poly",
     "points": [
      [
-      904.1,
+      902.6,
       378.0
      ],
      [
-      904.1,
-      290.5
+      902.6,
+      313.0
      ],
      [
-      941.1,
-      290.5
+      922.6,
+      291.5
      ],
      [
-      941.1,
+      942.6,
+      313.0
+     ],
+     [
+      942.6,
       378.0
      ]
     ]
@@ -24246,19 +18774,23 @@
     "type": "poly",
     "points": [
      [
-      594.2,
+      592.7,
       378.0
      ],
      [
-      594.2,
-      290.5
+      592.7,
+      313.0
      ],
      [
-      631.2,
-      290.5
+      612.7,
+      291.5
      ],
      [
-      631.2,
+      632.7,
+      313.0
+     ],
+     [
+      632.7,
       378.0
      ]
     ]
@@ -24288,19 +18820,23 @@
     "type": "poly",
     "points": [
      [
-      904.1,
+      902.6,
       378.0
      ],
      [
-      904.1,
-      290.5
+      902.6,
+      313.0
      ],
      [
-      941.1,
-      290.5
+      922.6,
+      291.5
      ],
      [
-      941.1,
+      942.6,
+      313.0
+     ],
+     [
+      942.6,
       378.0
      ]
     ]
@@ -24330,19 +18866,23 @@
     "type": "poly",
     "points": [
      [
-      594.2,
+      592.7,
       378.0
      ],
      [
-      594.2,
-      290.5
+      592.7,
+      313.0
      ],
      [
-      631.2,
-      290.5
+      612.7,
+      291.5
      ],
      [
-      631.2,
+      632.7,
+      313.0
+     ],
+     [
+      632.7,
       378.0
      ]
     ]
@@ -24372,19 +18912,23 @@
     "type": "poly",
     "points": [
      [
-      904.1,
+      902.6,
       378.0
      ],
      [
-      904.1,
-      290.5
+      902.6,
+      313.0
      ],
      [
-      941.1,
-      290.5
+      922.6,
+      291.5
      ],
      [
-      941.1,
+      942.6,
+      313.0
+     ],
+     [
+      942.6,
       378.0
      ]
     ]
@@ -24401,6 +18945,5098 @@
    "photo": null,
    "lien": null,
    "salleCad": "Gaine N2"
+  },
+  {
+   "id": "logement-couple-101-r1",
+   "nom": "Logement couple 101",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      91.0,
+      98.9
+     ],
+     [
+      450.5,
+      98.9
+     ],
+     [
+      450.5,
+      217.0
+     ],
+     [
+      375.3,
+      217.0
+     ],
+     [
+      375.3,
+      220.8
+     ],
+     [
+      371.5,
+      220.8
+     ],
+     [
+      371.5,
+      298.5
+     ],
+     [
+      91.0,
+      298.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "26,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 101"
+  },
+  {
+   "id": "studio-102-r1",
+   "nom": "Studio 102",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      371.5,
+      308.5
+     ],
+     [
+      371.5,
+      449.4
+     ],
+     [
+      91.0,
+      449.4
+     ],
+     [
+      91.0,
+      308.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 102"
+  },
+  {
+   "id": "studio-103-r1",
+   "nom": "Studio 103",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      490.8,
+      461.9
+     ],
+     [
+      592.7,
+      461.9
+     ],
+     [
+      592.7,
+      521.9
+     ],
+     [
+      607.7,
+      538.0
+     ],
+     [
+      607.7,
+      733.5
+     ],
+     [
+      463.0,
+      733.5
+     ],
+     [
+      463.0,
+      491.6
+     ],
+     [
+      490.8,
+      491.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 103"
+  },
+  {
+   "id": "studio-104-r1",
+   "nom": "Studio 104",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      763.6,
+      461.9
+     ],
+     [
+      763.6,
+      733.5
+     ],
+     [
+      617.7,
+      733.5
+     ],
+     [
+      617.7,
+      538.0
+     ],
+     [
+      632.7,
+      521.9
+     ],
+     [
+      632.7,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 104"
+  },
+  {
+   "id": "studio-105-r1",
+   "nom": "Studio 105",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      902.6,
+      461.9
+     ],
+     [
+      902.6,
+      521.9
+     ],
+     [
+      917.6,
+      538.0
+     ],
+     [
+      917.6,
+      733.5
+     ],
+     [
+      771.1,
+      733.5
+     ],
+     [
+      771.1,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,5 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 105"
+  },
+  {
+   "id": "studio-106-r1",
+   "nom": "Studio 106",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1073.6,
+      461.9
+     ],
+     [
+      1073.6,
+      733.5
+     ],
+     [
+      927.6,
+      733.5
+     ],
+     [
+      927.6,
+      538.0
+     ],
+     [
+      942.6,
+      521.9
+     ],
+     [
+      942.6,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 106"
+  },
+  {
+   "id": "studio-107-r1",
+   "nom": "Studio 107",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1110.8,
+      461.9
+     ],
+     [
+      1212.0,
+      461.9
+     ],
+     [
+      1212.0,
+      521.9
+     ],
+     [
+      1227.0,
+      538.0
+     ],
+     [
+      1227.0,
+      733.5
+     ],
+     [
+      1081.1,
+      733.5
+     ],
+     [
+      1081.1,
+      492.9
+     ],
+     [
+      1110.8,
+      492.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 107"
+  },
+  {
+   "id": "studio-108-r1",
+   "nom": "Studio 108",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1252.0,
+      461.9
+     ],
+     [
+      1387.3,
+      461.9
+     ],
+     [
+      1387.3,
+      733.5
+     ],
+     [
+      1237.0,
+      733.5
+     ],
+     [
+      1237.0,
+      538.0
+     ],
+     [
+      1252.0,
+      521.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 108"
+  },
+  {
+   "id": "studio-109-r1",
+   "nom": "Studio 109",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1530.2,
+      461.9
+     ],
+     [
+      1530.2,
+      521.9
+     ],
+     [
+      1545.2,
+      538.0
+     ],
+     [
+      1545.2,
+      733.5
+     ],
+     [
+      1394.8,
+      733.5
+     ],
+     [
+      1394.8,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 109"
+  },
+  {
+   "id": "studio-110-r1",
+   "nom": "Studio 110",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1570.2,
+      521.9
+     ],
+     [
+      1570.2,
+      461.9
+     ],
+     [
+      1700.5,
+      461.9
+     ],
+     [
+      1700.5,
+      733.5
+     ],
+     [
+      1555.2,
+      733.5
+     ],
+     [
+      1555.2,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 110"
+  },
+  {
+   "id": "studio-111-r1",
+   "nom": "Studio 111",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1838.9,
+      461.9
+     ],
+     [
+      1838.9,
+      521.9
+     ],
+     [
+      1853.9,
+      538.0
+     ],
+     [
+      1853.9,
+      733.5
+     ],
+     [
+      1708.0,
+      733.5
+     ],
+     [
+      1708.0,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 111"
+  },
+  {
+   "id": "studio-112-r1",
+   "nom": "Studio 112",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2011.1,
+      461.9
+     ],
+     [
+      2011.1,
+      733.5
+     ],
+     [
+      1863.9,
+      733.5
+     ],
+     [
+      1863.9,
+      538.0
+     ],
+     [
+      1878.9,
+      521.9
+     ],
+     [
+      1878.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 112"
+  },
+  {
+   "id": "studio-113-r1",
+   "nom": "Studio 113",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2148.9,
+      461.9
+     ],
+     [
+      2148.9,
+      521.9
+     ],
+     [
+      2163.9,
+      538.0
+     ],
+     [
+      2163.9,
+      733.5
+     ],
+     [
+      2018.6,
+      733.5
+     ],
+     [
+      2018.6,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 113"
+  },
+  {
+   "id": "studio-114-r1",
+   "nom": "Studio 114",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2188.9,
+      521.9
+     ],
+     [
+      2188.9,
+      461.9
+     ],
+     [
+      2320.4,
+      461.9
+     ],
+     [
+      2320.4,
+      733.5
+     ],
+     [
+      2173.9,
+      733.5
+     ],
+     [
+      2173.9,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,5 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 114"
+  },
+  {
+   "id": "studio-115-r1",
+   "nom": "Studio 115",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2459.5,
+      461.9
+     ],
+     [
+      2459.5,
+      521.9
+     ],
+     [
+      2474.5,
+      538.0
+     ],
+     [
+      2474.5,
+      733.5
+     ],
+     [
+      2327.9,
+      733.5
+     ],
+     [
+      2327.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,5 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 115"
+  },
+  {
+   "id": "studio-116-r1",
+   "nom": "Studio 116",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2499.5,
+      521.9
+     ],
+     [
+      2499.5,
+      461.9
+     ],
+     [
+      2630.4,
+      461.9
+     ],
+     [
+      2630.4,
+      733.5
+     ],
+     [
+      2484.5,
+      733.5
+     ],
+     [
+      2484.5,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 116"
+  },
+  {
+   "id": "studio-117-r1",
+   "nom": "Studio 117",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2768.2,
+      461.9
+     ],
+     [
+      2768.2,
+      521.9
+     ],
+     [
+      2783.2,
+      538.0
+     ],
+     [
+      2783.2,
+      733.5
+     ],
+     [
+      2637.9,
+      733.5
+     ],
+     [
+      2637.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 117"
+  },
+  {
+   "id": "studio-118-r1",
+   "nom": "Studio 118",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2808.2,
+      521.9
+     ],
+     [
+      2808.2,
+      461.9
+     ],
+     [
+      2944.8,
+      461.9
+     ],
+     [
+      2944.8,
+      733.5
+     ],
+     [
+      2793.2,
+      733.5
+     ],
+     [
+      2793.2,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 118"
+  },
+  {
+   "id": "studio-119-r1",
+   "nom": "Studio 119",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3087.0,
+      461.9
+     ],
+     [
+      3087.0,
+      521.9
+     ],
+     [
+      3102.0,
+      538.0
+     ],
+     [
+      3102.0,
+      733.5
+     ],
+     [
+      2952.3,
+      733.5
+     ],
+     [
+      2952.3,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 119"
+  },
+  {
+   "id": "studio-120-r1",
+   "nom": "Studio 120",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3112.0,
+      538.0
+     ],
+     [
+      3127.0,
+      521.9
+     ],
+     [
+      3127.0,
+      461.9
+     ],
+     [
+      3257.3,
+      461.9
+     ],
+     [
+      3257.3,
+      733.5
+     ],
+     [
+      3112.0,
+      733.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 120"
+  },
+  {
+   "id": "studio-121-r1",
+   "nom": "Studio 121",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3264.8,
+      461.9
+     ],
+     [
+      3406.3,
+      461.9
+     ],
+     [
+      3406.3,
+      733.5
+     ],
+     [
+      3264.8,
+      733.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 121"
+  },
+  {
+   "id": "studio-122-r1",
+   "nom": "Studio 122",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      592.7,
+      313.0
+     ],
+     [
+      592.7,
+      373.0
+     ],
+     [
+      460.5,
+      373.0
+     ],
+     [
+      460.5,
+      98.9
+     ],
+     [
+      607.7,
+      98.9
+     ],
+     [
+      607.7,
+      296.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 122"
+  },
+  {
+   "id": "studio-123-r1",
+   "nom": "Studio 123",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      617.7,
+      296.9
+     ],
+     [
+      617.7,
+      98.9
+     ],
+     [
+      763.6,
+      98.9
+     ],
+     [
+      763.6,
+      373.0
+     ],
+     [
+      632.7,
+      373.0
+     ],
+     [
+      632.7,
+      313.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 123"
+  },
+  {
+   "id": "studio-124-r1",
+   "nom": "Studio 124",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      771.8,
+      335.1
+     ],
+     [
+      771.1,
+      98.9
+     ],
+     [
+      917.6,
+      98.9
+     ],
+     [
+      917.6,
+      296.9
+     ],
+     [
+      902.6,
+      313.0
+     ],
+     [
+      902.6,
+      373.0
+     ],
+     [
+      798.3,
+      373.0
+     ],
+     [
+      798.3,
+      335.1
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,2 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 124"
+  },
+  {
+   "id": "studio-125-r1",
+   "nom": "Studio 125",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      927.6,
+      296.9
+     ],
+     [
+      927.6,
+      98.9
+     ],
+     [
+      1073.6,
+      98.9
+     ],
+     [
+      1073.6,
+      373.0
+     ],
+     [
+      942.6,
+      373.0
+     ],
+     [
+      942.6,
+      313.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 125"
+  },
+  {
+   "id": "studio-pmr-126-r1",
+   "nom": "Studio PMR 126",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1081.1,
+      373.0
+     ],
+     [
+      1081.1,
+      98.9
+     ],
+     [
+      1227.0,
+      98.9
+     ],
+     [
+      1227.0,
+      373.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio PMR 126"
+  },
+  {
+   "id": "logement-couple-127-r1",
+   "nom": "Logement couple 127",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3792.8,
+      672.7
+     ],
+     [
+      3581.0,
+      715.9
+     ],
+     [
+      3578.0,
+      433.9
+     ],
+     [
+      3751.6,
+      410.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "21,3 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 127"
+  },
+  {
+   "id": "studio-128-r1",
+   "nom": "Studio 128",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3802.7,
+      671.1
+     ],
+     [
+      3761.5,
+      408.6
+     ],
+     [
+      3921.9,
+      386.6
+     ],
+     [
+      3954.0,
+      653.2
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 128"
+  },
+  {
+   "id": "studio-129-r1",
+   "nom": "Studio 129",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4109.4,
+      653.2
+     ],
+     [
+      3961.5,
+      652.7
+     ],
+     [
+      3929.3,
+      385.6
+     ],
+     [
+      4103.4,
+      361.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "18,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 129"
+  },
+  {
+   "id": "studio-130-r1",
+   "nom": "Studio 130",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4114.5,
+      413.9
+     ],
+     [
+      4113.3,
+      356.1
+     ],
+     [
+      4120.6,
+      284.6
+     ],
+     [
+      4392.5,
+      245.7
+     ],
+     [
+      4416.7,
+      381.4
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 130"
+  },
+  {
+   "id": "studio-131-r1",
+   "nom": "Studio 131",
+   "niveau": "r1",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4442.2,
+      525.0
+     ],
+     [
+      4117.1,
+      543.6
+     ],
+     [
+      4114.7,
+      423.9
+     ],
+     [
+      4418.4,
+      391.2
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r1.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 131"
+  },
+  {
+   "id": "logement-couple-201-r2",
+   "nom": "Logement couple 201",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      371.5,
+      298.5
+     ],
+     [
+      91.0,
+      298.5
+     ],
+     [
+      91.0,
+      98.9
+     ],
+     [
+      450.5,
+      98.9
+     ],
+     [
+      450.5,
+      217.0
+     ],
+     [
+      375.3,
+      217.0
+     ],
+     [
+      375.3,
+      220.8
+     ],
+     [
+      371.5,
+      220.8
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "26,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 201"
+  },
+  {
+   "id": "studio-202-r2",
+   "nom": "Studio 202",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      91.0,
+      449.4
+     ],
+     [
+      91.0,
+      308.5
+     ],
+     [
+      371.5,
+      308.5
+     ],
+     [
+      371.5,
+      449.4
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 202"
+  },
+  {
+   "id": "grand-studio-203-r2",
+   "nom": "Grand studio 203",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      490.8,
+      461.9
+     ],
+     [
+      592.7,
+      461.9
+     ],
+     [
+      592.7,
+      521.9
+     ],
+     [
+      612.7,
+      543.4
+     ],
+     [
+      632.7,
+      521.9
+     ],
+     [
+      632.7,
+      461.9
+     ],
+     [
+      763.6,
+      461.9
+     ],
+     [
+      763.6,
+      733.5
+     ],
+     [
+      463.0,
+      733.5
+     ],
+     [
+      463.0,
+      491.6
+     ],
+     [
+      490.8,
+      491.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,2 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 203"
+  },
+  {
+   "id": "grand-studio-204-r2",
+   "nom": "Grand studio 204",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      902.6,
+      461.9
+     ],
+     [
+      902.6,
+      521.9
+     ],
+     [
+      922.6,
+      543.4
+     ],
+     [
+      942.6,
+      521.9
+     ],
+     [
+      942.6,
+      461.9
+     ],
+     [
+      1073.6,
+      461.9
+     ],
+     [
+      1073.6,
+      733.5
+     ],
+     [
+      771.1,
+      733.5
+     ],
+     [
+      771.1,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 204"
+  },
+  {
+   "id": "grand-studio-205-r2",
+   "nom": "Grand studio 205",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1110.8,
+      461.9
+     ],
+     [
+      1212.0,
+      461.9
+     ],
+     [
+      1212.0,
+      521.9
+     ],
+     [
+      1232.0,
+      543.4
+     ],
+     [
+      1252.0,
+      521.9
+     ],
+     [
+      1252.0,
+      461.9
+     ],
+     [
+      1387.3,
+      461.9
+     ],
+     [
+      1387.3,
+      733.5
+     ],
+     [
+      1081.1,
+      733.5
+     ],
+     [
+      1081.1,
+      492.9
+     ],
+     [
+      1110.8,
+      492.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 205"
+  },
+  {
+   "id": "grand-studio-206-r2",
+   "nom": "Grand studio 206",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1530.2,
+      461.9
+     ],
+     [
+      1530.2,
+      521.9
+     ],
+     [
+      1550.2,
+      543.4
+     ],
+     [
+      1570.2,
+      521.9
+     ],
+     [
+      1570.2,
+      461.9
+     ],
+     [
+      1700.5,
+      461.9
+     ],
+     [
+      1700.5,
+      733.5
+     ],
+     [
+      1394.8,
+      733.5
+     ],
+     [
+      1394.8,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 206"
+  },
+  {
+   "id": "grand-studio-207-r2",
+   "nom": "Grand studio 207",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1838.9,
+      461.9
+     ],
+     [
+      1838.9,
+      521.9
+     ],
+     [
+      1858.9,
+      543.4
+     ],
+     [
+      1878.9,
+      521.9
+     ],
+     [
+      1878.9,
+      461.9
+     ],
+     [
+      2011.1,
+      461.9
+     ],
+     [
+      2011.1,
+      733.5
+     ],
+     [
+      1708.0,
+      733.5
+     ],
+     [
+      1708.0,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 207"
+  },
+  {
+   "id": "grand-studio-208-r2",
+   "nom": "Grand studio 208",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2148.9,
+      461.9
+     ],
+     [
+      2148.9,
+      521.9
+     ],
+     [
+      2168.9,
+      543.4
+     ],
+     [
+      2188.9,
+      521.9
+     ],
+     [
+      2188.9,
+      461.9
+     ],
+     [
+      2320.4,
+      461.9
+     ],
+     [
+      2320.4,
+      733.5
+     ],
+     [
+      2018.6,
+      733.5
+     ],
+     [
+      2018.6,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 208"
+  },
+  {
+   "id": "grand-studio-209-r2",
+   "nom": "Grand studio 209",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2459.5,
+      461.9
+     ],
+     [
+      2459.5,
+      521.9
+     ],
+     [
+      2479.5,
+      543.4
+     ],
+     [
+      2499.5,
+      521.9
+     ],
+     [
+      2499.5,
+      461.9
+     ],
+     [
+      2630.4,
+      461.9
+     ],
+     [
+      2630.4,
+      733.5
+     ],
+     [
+      2327.9,
+      733.5
+     ],
+     [
+      2327.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 209"
+  },
+  {
+   "id": "grand-studio-210-r2",
+   "nom": "Grand studio 210",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2768.2,
+      461.9
+     ],
+     [
+      2768.2,
+      521.9
+     ],
+     [
+      2788.2,
+      543.4
+     ],
+     [
+      2808.2,
+      521.9
+     ],
+     [
+      2808.2,
+      461.9
+     ],
+     [
+      2944.8,
+      461.9
+     ],
+     [
+      2944.8,
+      733.5
+     ],
+     [
+      2637.9,
+      733.5
+     ],
+     [
+      2637.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,2 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 210"
+  },
+  {
+   "id": "grand-studio-211-r2",
+   "nom": "Grand studio 211",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3087.0,
+      461.9
+     ],
+     [
+      3087.0,
+      521.9
+     ],
+     [
+      3107.0,
+      543.4
+     ],
+     [
+      3127.0,
+      521.9
+     ],
+     [
+      3127.0,
+      461.9
+     ],
+     [
+      3257.3,
+      461.9
+     ],
+     [
+      3257.3,
+      733.5
+     ],
+     [
+      2952.3,
+      733.5
+     ],
+     [
+      2952.3,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 211"
+  },
+  {
+   "id": "studio-212-r2",
+   "nom": "Studio 212",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3406.3,
+      461.9
+     ],
+     [
+      3406.3,
+      733.5
+     ],
+     [
+      3264.8,
+      733.5
+     ],
+     [
+      3264.8,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 212"
+  },
+  {
+   "id": "grand-studio-213-r2",
+   "nom": "Grand studio 213",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      592.7,
+      373.0
+     ],
+     [
+      460.5,
+      373.0
+     ],
+     [
+      460.5,
+      98.9
+     ],
+     [
+      763.6,
+      98.9
+     ],
+     [
+      763.6,
+      373.0
+     ],
+     [
+      632.7,
+      373.0
+     ],
+     [
+      632.7,
+      313.0
+     ],
+     [
+      612.7,
+      291.5
+     ],
+     [
+      592.7,
+      313.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 213"
+  },
+  {
+   "id": "grand-studio-214-r2",
+   "nom": "Grand studio 214",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      771.8,
+      335.1
+     ],
+     [
+      771.1,
+      98.9
+     ],
+     [
+      1073.6,
+      98.9
+     ],
+     [
+      1073.6,
+      373.0
+     ],
+     [
+      942.6,
+      373.0
+     ],
+     [
+      942.6,
+      313.0
+     ],
+     [
+      922.6,
+      291.5
+     ],
+     [
+      902.6,
+      313.0
+     ],
+     [
+      902.6,
+      373.0
+     ],
+     [
+      798.3,
+      373.0
+     ],
+     [
+      798.3,
+      335.1
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 214"
+  },
+  {
+   "id": "studio-pmr-215-r2",
+   "nom": "Studio PMR 215",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1081.1,
+      373.0
+     ],
+     [
+      1081.1,
+      98.9
+     ],
+     [
+      1227.0,
+      98.9
+     ],
+     [
+      1227.0,
+      373.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio PMR 215"
+  },
+  {
+   "id": "logement-couple-216-r2",
+   "nom": "Logement couple 216",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3792.8,
+      672.7
+     ],
+     [
+      3581.0,
+      715.9
+     ],
+     [
+      3578.0,
+      433.9
+     ],
+     [
+      3751.6,
+      410.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "21,3 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 216"
+  },
+  {
+   "id": "grand-studio-217-r2",
+   "nom": "Grand studio 217",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3958.2,
+      652.7
+     ],
+     [
+      3802.7,
+      671.1
+     ],
+     [
+      3761.5,
+      408.6
+     ],
+     [
+      4103.4,
+      361.6
+     ],
+     [
+      4109.4,
+      653.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "35,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 217"
+  },
+  {
+   "id": "grand-studio-218-r2",
+   "nom": "Grand studio 218",
+   "niveau": "r2",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4442.2,
+      525.0
+     ],
+     [
+      4117.1,
+      543.6
+     ],
+     [
+      4113.3,
+      356.1
+     ],
+     [
+      4120.6,
+      284.6
+     ],
+     [
+      4392.5,
+      245.7
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r2.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 218"
+  },
+  {
+   "id": "logement-couple-301-r3",
+   "nom": "Logement couple 301",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      371.5,
+      298.5
+     ],
+     [
+      91.0,
+      298.5
+     ],
+     [
+      91.0,
+      98.9
+     ],
+     [
+      450.5,
+      98.9
+     ],
+     [
+      450.5,
+      217.0
+     ],
+     [
+      375.3,
+      217.0
+     ],
+     [
+      375.3,
+      220.8
+     ],
+     [
+      371.5,
+      220.8
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "26,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 301"
+  },
+  {
+   "id": "studio-302-r3",
+   "nom": "Studio 302",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      91.0,
+      449.4
+     ],
+     [
+      91.0,
+      308.5
+     ],
+     [
+      371.5,
+      308.5
+     ],
+     [
+      371.5,
+      449.4
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 302"
+  },
+  {
+   "id": "grand-studio-303-r3",
+   "nom": "Grand studio 303",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      490.8,
+      461.9
+     ],
+     [
+      592.7,
+      461.9
+     ],
+     [
+      592.7,
+      521.9
+     ],
+     [
+      612.7,
+      543.4
+     ],
+     [
+      632.7,
+      521.9
+     ],
+     [
+      632.7,
+      461.9
+     ],
+     [
+      763.6,
+      461.9
+     ],
+     [
+      763.6,
+      733.5
+     ],
+     [
+      463.0,
+      733.5
+     ],
+     [
+      463.0,
+      491.6
+     ],
+     [
+      490.8,
+      491.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,2 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 303"
+  },
+  {
+   "id": "grand-studio-304-r3",
+   "nom": "Grand studio 304",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      902.6,
+      461.9
+     ],
+     [
+      902.6,
+      521.9
+     ],
+     [
+      922.6,
+      543.4
+     ],
+     [
+      942.6,
+      521.9
+     ],
+     [
+      942.6,
+      461.9
+     ],
+     [
+      1073.6,
+      461.9
+     ],
+     [
+      1073.6,
+      733.5
+     ],
+     [
+      771.1,
+      733.5
+     ],
+     [
+      771.1,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 304"
+  },
+  {
+   "id": "grand-studio-305-r3",
+   "nom": "Grand studio 305",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1110.8,
+      461.9
+     ],
+     [
+      1212.0,
+      461.9
+     ],
+     [
+      1212.0,
+      521.9
+     ],
+     [
+      1232.0,
+      543.4
+     ],
+     [
+      1252.0,
+      521.9
+     ],
+     [
+      1252.0,
+      461.9
+     ],
+     [
+      1387.3,
+      461.9
+     ],
+     [
+      1387.3,
+      733.5
+     ],
+     [
+      1081.1,
+      733.5
+     ],
+     [
+      1081.1,
+      492.9
+     ],
+     [
+      1110.8,
+      492.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 305"
+  },
+  {
+   "id": "grand-studio-306-r3",
+   "nom": "Grand studio 306",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1530.2,
+      461.9
+     ],
+     [
+      1530.2,
+      521.9
+     ],
+     [
+      1550.2,
+      543.4
+     ],
+     [
+      1570.2,
+      521.9
+     ],
+     [
+      1570.2,
+      461.9
+     ],
+     [
+      1700.5,
+      461.9
+     ],
+     [
+      1700.5,
+      733.5
+     ],
+     [
+      1394.8,
+      733.5
+     ],
+     [
+      1394.8,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 306"
+  },
+  {
+   "id": "grand-studio-307-r3",
+   "nom": "Grand studio 307",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1838.9,
+      461.9
+     ],
+     [
+      1838.9,
+      521.9
+     ],
+     [
+      1858.9,
+      543.4
+     ],
+     [
+      1878.9,
+      521.9
+     ],
+     [
+      1878.9,
+      461.9
+     ],
+     [
+      2011.1,
+      461.9
+     ],
+     [
+      2011.1,
+      733.5
+     ],
+     [
+      1708.0,
+      733.5
+     ],
+     [
+      1708.0,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 307"
+  },
+  {
+   "id": "grand-studio-308-r3",
+   "nom": "Grand studio 308",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2148.9,
+      461.9
+     ],
+     [
+      2148.9,
+      521.9
+     ],
+     [
+      2168.9,
+      543.4
+     ],
+     [
+      2188.9,
+      521.9
+     ],
+     [
+      2188.9,
+      461.9
+     ],
+     [
+      2320.4,
+      461.9
+     ],
+     [
+      2320.4,
+      733.5
+     ],
+     [
+      2018.6,
+      733.5
+     ],
+     [
+      2018.6,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 308"
+  },
+  {
+   "id": "grand-studio-309-r3",
+   "nom": "Grand studio 309",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2459.5,
+      461.9
+     ],
+     [
+      2459.5,
+      521.9
+     ],
+     [
+      2479.5,
+      543.4
+     ],
+     [
+      2499.5,
+      521.9
+     ],
+     [
+      2499.5,
+      461.9
+     ],
+     [
+      2630.4,
+      461.9
+     ],
+     [
+      2630.4,
+      733.5
+     ],
+     [
+      2327.9,
+      733.5
+     ],
+     [
+      2327.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 309"
+  },
+  {
+   "id": "grand-studio-310-r3",
+   "nom": "Grand studio 310",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2768.2,
+      461.9
+     ],
+     [
+      2768.2,
+      521.9
+     ],
+     [
+      2788.2,
+      543.4
+     ],
+     [
+      2808.2,
+      521.9
+     ],
+     [
+      2808.2,
+      461.9
+     ],
+     [
+      2944.8,
+      461.9
+     ],
+     [
+      2944.8,
+      733.5
+     ],
+     [
+      2637.9,
+      733.5
+     ],
+     [
+      2637.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,2 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 310"
+  },
+  {
+   "id": "grand-studio-311-r3",
+   "nom": "Grand studio 311",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3087.0,
+      461.9
+     ],
+     [
+      3087.0,
+      521.9
+     ],
+     [
+      3107.0,
+      543.4
+     ],
+     [
+      3127.0,
+      521.9
+     ],
+     [
+      3127.0,
+      461.9
+     ],
+     [
+      3257.3,
+      461.9
+     ],
+     [
+      3257.3,
+      733.5
+     ],
+     [
+      2952.3,
+      733.5
+     ],
+     [
+      2952.3,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 311"
+  },
+  {
+   "id": "studio-312-r3",
+   "nom": "Studio 312",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3406.3,
+      461.9
+     ],
+     [
+      3406.3,
+      733.5
+     ],
+     [
+      3264.8,
+      733.5
+     ],
+     [
+      3264.8,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 312"
+  },
+  {
+   "id": "grand-studio-313-r3",
+   "nom": "Grand studio 313",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      592.7,
+      373.0
+     ],
+     [
+      460.5,
+      373.0
+     ],
+     [
+      460.5,
+      98.9
+     ],
+     [
+      763.6,
+      98.9
+     ],
+     [
+      763.6,
+      373.0
+     ],
+     [
+      632.7,
+      373.0
+     ],
+     [
+      632.7,
+      313.0
+     ],
+     [
+      612.7,
+      291.5
+     ],
+     [
+      592.7,
+      313.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 313"
+  },
+  {
+   "id": "grand-studio-314-r3",
+   "nom": "Grand studio 314",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      771.8,
+      335.1
+     ],
+     [
+      771.1,
+      98.9
+     ],
+     [
+      1073.6,
+      98.9
+     ],
+     [
+      1073.6,
+      373.0
+     ],
+     [
+      942.6,
+      373.0
+     ],
+     [
+      942.6,
+      313.0
+     ],
+     [
+      922.6,
+      291.5
+     ],
+     [
+      902.6,
+      313.0
+     ],
+     [
+      902.6,
+      373.0
+     ],
+     [
+      798.3,
+      373.0
+     ],
+     [
+      798.3,
+      335.1
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "31,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 314"
+  },
+  {
+   "id": "studio-pmr-315-r3",
+   "nom": "Studio PMR 315",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1081.1,
+      373.0
+     ],
+     [
+      1081.1,
+      98.9
+     ],
+     [
+      1227.0,
+      98.9
+     ],
+     [
+      1227.0,
+      373.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio PMR 315"
+  },
+  {
+   "id": "logement-couple-316-r3",
+   "nom": "Logement couple 316",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3792.8,
+      672.7
+     ],
+     [
+      3581.0,
+      715.9
+     ],
+     [
+      3578.0,
+      433.9
+     ],
+     [
+      3751.6,
+      410.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "21,3 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 316"
+  },
+  {
+   "id": "grand-studio-317-r3",
+   "nom": "Grand studio 317",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3958.2,
+      652.7
+     ],
+     [
+      3802.7,
+      671.1
+     ],
+     [
+      3761.5,
+      408.6
+     ],
+     [
+      4103.4,
+      361.6
+     ],
+     [
+      4109.4,
+      653.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "35,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 317"
+  },
+  {
+   "id": "grand-studio-318-r3",
+   "nom": "Grand studio 318",
+   "niveau": "r3",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4442.2,
+      525.0
+     ],
+     [
+      4117.1,
+      543.6
+     ],
+     [
+      4113.3,
+      356.1
+     ],
+     [
+      4120.6,
+      284.6
+     ],
+     [
+      4392.5,
+      245.7
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "32,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r3.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Grand studio 318"
+  },
+  {
+   "id": "logement-couple-401-r4",
+   "nom": "Logement couple 401",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      91.0,
+      98.9
+     ],
+     [
+      450.5,
+      98.9
+     ],
+     [
+      450.5,
+      217.0
+     ],
+     [
+      375.3,
+      217.0
+     ],
+     [
+      375.3,
+      220.8
+     ],
+     [
+      371.5,
+      220.8
+     ],
+     [
+      371.5,
+      298.5
+     ],
+     [
+      91.0,
+      298.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "26,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 401"
+  },
+  {
+   "id": "studio-402-r4",
+   "nom": "Studio 402",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      371.5,
+      308.5
+     ],
+     [
+      371.5,
+      449.4
+     ],
+     [
+      91.0,
+      449.4
+     ],
+     [
+      91.0,
+      308.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 402"
+  },
+  {
+   "id": "studio-403-r4",
+   "nom": "Studio 403",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      490.8,
+      461.9
+     ],
+     [
+      592.7,
+      461.9
+     ],
+     [
+      592.7,
+      521.9
+     ],
+     [
+      607.7,
+      538.0
+     ],
+     [
+      607.7,
+      733.5
+     ],
+     [
+      463.0,
+      733.5
+     ],
+     [
+      463.0,
+      491.6
+     ],
+     [
+      490.8,
+      491.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 403"
+  },
+  {
+   "id": "studio-404-r4",
+   "nom": "Studio 404",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      763.6,
+      461.9
+     ],
+     [
+      763.6,
+      733.5
+     ],
+     [
+      617.7,
+      733.5
+     ],
+     [
+      617.7,
+      538.0
+     ],
+     [
+      632.7,
+      521.9
+     ],
+     [
+      632.7,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 404"
+  },
+  {
+   "id": "studio-405-r4",
+   "nom": "Studio 405",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      902.6,
+      461.9
+     ],
+     [
+      902.6,
+      521.9
+     ],
+     [
+      917.6,
+      538.0
+     ],
+     [
+      917.6,
+      733.5
+     ],
+     [
+      771.1,
+      733.5
+     ],
+     [
+      771.1,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,5 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 405"
+  },
+  {
+   "id": "studio-406-r4",
+   "nom": "Studio 406",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1073.6,
+      461.9
+     ],
+     [
+      1073.6,
+      733.5
+     ],
+     [
+      927.6,
+      733.5
+     ],
+     [
+      927.6,
+      538.0
+     ],
+     [
+      942.6,
+      521.9
+     ],
+     [
+      942.6,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 406"
+  },
+  {
+   "id": "studio-407-r4",
+   "nom": "Studio 407",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1110.8,
+      461.9
+     ],
+     [
+      1212.0,
+      461.9
+     ],
+     [
+      1212.0,
+      521.9
+     ],
+     [
+      1227.0,
+      538.0
+     ],
+     [
+      1227.0,
+      733.5
+     ],
+     [
+      1081.1,
+      733.5
+     ],
+     [
+      1081.1,
+      492.9
+     ],
+     [
+      1110.8,
+      492.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 407"
+  },
+  {
+   "id": "studio-408-r4",
+   "nom": "Studio 408",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1252.0,
+      461.9
+     ],
+     [
+      1387.3,
+      461.9
+     ],
+     [
+      1387.3,
+      733.5
+     ],
+     [
+      1237.0,
+      733.5
+     ],
+     [
+      1237.0,
+      538.0
+     ],
+     [
+      1252.0,
+      521.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 408"
+  },
+  {
+   "id": "studio-409-r4",
+   "nom": "Studio 409",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1530.2,
+      461.9
+     ],
+     [
+      1530.2,
+      521.9
+     ],
+     [
+      1545.2,
+      538.0
+     ],
+     [
+      1545.2,
+      733.5
+     ],
+     [
+      1394.8,
+      733.5
+     ],
+     [
+      1394.8,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 409"
+  },
+  {
+   "id": "studio-410-r4",
+   "nom": "Studio 410",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1570.2,
+      521.9
+     ],
+     [
+      1570.2,
+      461.9
+     ],
+     [
+      1700.5,
+      461.9
+     ],
+     [
+      1700.5,
+      733.5
+     ],
+     [
+      1555.2,
+      733.5
+     ],
+     [
+      1555.2,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 410"
+  },
+  {
+   "id": "studio-411-r4",
+   "nom": "Studio 411",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1838.9,
+      461.9
+     ],
+     [
+      1838.9,
+      521.9
+     ],
+     [
+      1853.9,
+      538.0
+     ],
+     [
+      1853.9,
+      733.5
+     ],
+     [
+      1708.0,
+      733.5
+     ],
+     [
+      1708.0,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 411"
+  },
+  {
+   "id": "studio-412-r4",
+   "nom": "Studio 412",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2011.1,
+      461.9
+     ],
+     [
+      2011.1,
+      733.5
+     ],
+     [
+      1863.9,
+      733.5
+     ],
+     [
+      1863.9,
+      538.0
+     ],
+     [
+      1878.9,
+      521.9
+     ],
+     [
+      1878.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 412"
+  },
+  {
+   "id": "studio-413-r4",
+   "nom": "Studio 413",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2148.9,
+      461.9
+     ],
+     [
+      2148.9,
+      521.9
+     ],
+     [
+      2163.9,
+      538.0
+     ],
+     [
+      2163.9,
+      733.5
+     ],
+     [
+      2018.6,
+      733.5
+     ],
+     [
+      2018.6,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 413"
+  },
+  {
+   "id": "studio-414-r4",
+   "nom": "Studio 414",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2188.9,
+      521.9
+     ],
+     [
+      2188.9,
+      461.9
+     ],
+     [
+      2320.4,
+      461.9
+     ],
+     [
+      2320.4,
+      733.5
+     ],
+     [
+      2173.9,
+      733.5
+     ],
+     [
+      2173.9,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,5 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 414"
+  },
+  {
+   "id": "studio-415-r4",
+   "nom": "Studio 415",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2459.5,
+      461.9
+     ],
+     [
+      2459.5,
+      521.9
+     ],
+     [
+      2474.5,
+      538.0
+     ],
+     [
+      2474.5,
+      733.5
+     ],
+     [
+      2327.9,
+      733.5
+     ],
+     [
+      2327.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,5 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 415"
+  },
+  {
+   "id": "studio-416-r4",
+   "nom": "Studio 416",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2499.5,
+      521.9
+     ],
+     [
+      2499.5,
+      461.9
+     ],
+     [
+      2630.4,
+      461.9
+     ],
+     [
+      2630.4,
+      733.5
+     ],
+     [
+      2484.5,
+      733.5
+     ],
+     [
+      2484.5,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 416"
+  },
+  {
+   "id": "studio-417-r4",
+   "nom": "Studio 417",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2768.2,
+      461.9
+     ],
+     [
+      2768.2,
+      521.9
+     ],
+     [
+      2783.2,
+      538.0
+     ],
+     [
+      2783.2,
+      733.5
+     ],
+     [
+      2637.9,
+      733.5
+     ],
+     [
+      2637.9,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 417"
+  },
+  {
+   "id": "studio-418-r4",
+   "nom": "Studio 418",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2808.2,
+      521.9
+     ],
+     [
+      2808.2,
+      461.9
+     ],
+     [
+      2944.8,
+      461.9
+     ],
+     [
+      2944.8,
+      733.5
+     ],
+     [
+      2793.2,
+      733.5
+     ],
+     [
+      2793.2,
+      538.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 418"
+  },
+  {
+   "id": "studio-419-r4",
+   "nom": "Studio 419",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3087.0,
+      461.9
+     ],
+     [
+      3087.0,
+      521.9
+     ],
+     [
+      3102.0,
+      538.0
+     ],
+     [
+      3102.0,
+      733.5
+     ],
+     [
+      2952.3,
+      733.5
+     ],
+     [
+      2952.3,
+      461.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 419"
+  },
+  {
+   "id": "studio-420-r4",
+   "nom": "Studio 420",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3112.0,
+      538.0
+     ],
+     [
+      3127.0,
+      521.9
+     ],
+     [
+      3127.0,
+      461.9
+     ],
+     [
+      3257.3,
+      461.9
+     ],
+     [
+      3257.3,
+      733.5
+     ],
+     [
+      3112.0,
+      733.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 420"
+  },
+  {
+   "id": "studio-421-r4",
+   "nom": "Studio 421",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3264.8,
+      461.9
+     ],
+     [
+      3406.3,
+      461.9
+     ],
+     [
+      3406.3,
+      733.5
+     ],
+     [
+      3264.8,
+      733.5
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 421"
+  },
+  {
+   "id": "studio-422-r4",
+   "nom": "Studio 422",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      592.7,
+      313.0
+     ],
+     [
+      592.7,
+      373.0
+     ],
+     [
+      460.5,
+      373.0
+     ],
+     [
+      460.5,
+      98.9
+     ],
+     [
+      607.7,
+      98.9
+     ],
+     [
+      607.7,
+      296.9
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,7 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 422"
+  },
+  {
+   "id": "studio-423-r4",
+   "nom": "Studio 423",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      617.7,
+      296.9
+     ],
+     [
+      617.7,
+      98.9
+     ],
+     [
+      763.6,
+      98.9
+     ],
+     [
+      763.6,
+      373.0
+     ],
+     [
+      632.7,
+      373.0
+     ],
+     [
+      632.7,
+      313.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 423"
+  },
+  {
+   "id": "studio-424-r4",
+   "nom": "Studio 424",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      771.8,
+      335.1
+     ],
+     [
+      771.1,
+      98.9
+     ],
+     [
+      917.6,
+      98.9
+     ],
+     [
+      917.6,
+      296.9
+     ],
+     [
+      902.6,
+      313.0
+     ],
+     [
+      902.6,
+      373.0
+     ],
+     [
+      798.3,
+      373.0
+     ],
+     [
+      798.3,
+      335.1
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,2 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 424"
+  },
+  {
+   "id": "studio-425-r4",
+   "nom": "Studio 425",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      927.6,
+      296.9
+     ],
+     [
+      927.6,
+      98.9
+     ],
+     [
+      1073.6,
+      98.9
+     ],
+     [
+      1073.6,
+      373.0
+     ],
+     [
+      942.6,
+      373.0
+     ],
+     [
+      942.6,
+      313.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,6 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 425"
+  },
+  {
+   "id": "studio-pmr-426-r4",
+   "nom": "Studio PMR 426",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      1081.1,
+      373.0
+     ],
+     [
+      1081.1,
+      98.9
+     ],
+     [
+      1227.0,
+      98.9
+     ],
+     [
+      1227.0,
+      373.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,0 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio PMR 426"
+  },
+  {
+   "id": "logement-couple-427-r4",
+   "nom": "Logement couple 427",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3792.8,
+      672.7
+     ],
+     [
+      3581.0,
+      715.9
+     ],
+     [
+      3578.0,
+      433.9
+     ],
+     [
+      3751.6,
+      410.0
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "21,3 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Logement couple 427"
+  },
+  {
+   "id": "studio-428-r4",
+   "nom": "Studio 428",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      3802.7,
+      671.1
+     ],
+     [
+      3761.5,
+      408.6
+     ],
+     [
+      3921.9,
+      386.6
+     ],
+     [
+      3954.0,
+      653.2
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,8 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 428"
+  },
+  {
+   "id": "studio-429-r4",
+   "nom": "Studio 429",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4109.4,
+      653.2
+     ],
+     [
+      3961.5,
+      652.7
+     ],
+     [
+      3929.3,
+      385.6
+     ],
+     [
+      4103.4,
+      361.6
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "18,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 429"
+  },
+  {
+   "id": "studio-430-r4",
+   "nom": "Studio 430",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4114.5,
+      413.9
+     ],
+     [
+      4113.3,
+      356.1
+     ],
+     [
+      4120.6,
+      284.6
+     ],
+     [
+      4392.5,
+      245.7
+     ],
+     [
+      4416.7,
+      381.4
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "15,4 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 430"
+  },
+  {
+   "id": "studio-431-r4",
+   "nom": "Studio 431",
+   "niveau": "r4",
+   "batiment": "Bât. 1",
+   "categorie": "hebergement",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      4442.2,
+      525.0
+     ],
+     [
+      4117.1,
+      543.6
+     ],
+     [
+      4114.7,
+      423.9
+     ],
+     [
+      4418.4,
+      391.2
+     ]
+    ]
+   },
+   "resume": "",
+   "surface": "16,1 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "",
+   "source": "Plan vectoriel r4.dxf",
+   "remarques": "",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Studio 431"
   }
  ],
  "zonesProjet": [

@@ -66,7 +66,7 @@ def slug(s):
 
 def categorie(nom):
     n = nom.lower()
-    if re.match(r"ch\.? |logement", n):
+    if re.match(r"ch\.? |logement|(grand )?studio( pmr)? \d", n):
         return "hebergement"
     if n.startswith("salle d'eau"):
         return "sanitaires"

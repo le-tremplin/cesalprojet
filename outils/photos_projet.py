@@ -24,8 +24,8 @@ def surface(i):
 
 
 circ_haut = max([i for i in IDS if i.startswith("circulation-rdc-haut")], key=surface)
-chambres = {k: [l["id"] for l in D["locaux"] if l["niveau"] == k and re.match(r"Ch\.", l["nom"])] for k in ("r1", "r2", "r3", "r4")}
-logements = {k: [l["id"] for l in D["locaux"] if l["niveau"] == k and l["nom"].startswith("Logement")] for k in ("r2", "r3")}
+chambres = {k: [l["id"] for l in D["locaux"] if l["niveau"] == k and re.match(r"Ch\.|Studio( PMR)? \d|Logement couple", l["nom"])] for k in ("r1", "r2", "r3", "r4")}
+logements = {k: [l["id"] for l in D["locaux"] if l["niveau"] == k and l["nom"].startswith("Grand studio")] for k in ("r2", "r3")}
 toutes_chambres = sum(chambres.values(), [])
 tous_logements = sum(logements.values(), [])
 salles_de_cours = ["escalade-rdc-bas", "studio-musique-rdc-bas", "muscu-rdc-bas", "vestiaire-rdc-bas", "atelier-art-rdc-bas",

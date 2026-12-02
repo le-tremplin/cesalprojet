@@ -1,17 +1,17 @@
 {
  "genere_le": "2026-11-26",
- "travaux_ht": 7033298,
- "travaux_ttc": 7982060,
- "aleas_ht": 703330,
- "honoraires_ht": 984662,
- "total_ht": 8721289,
- "total_ttc": 9961860,
- "ratio_ht_m2": 1630,
+ "travaux_ht": 7098951,
+ "travaux_ttc": 8054459,
+ "aleas_ht": 709895,
+ "honoraires_ht": 993853,
+ "total_ht": 8802699,
+ "total_ttc": 10052528,
+ "ratio_ht_m2": 1645,
  "par_batiment": [
   {
    "nom": "Foyer · logements",
-   "ttc": 3882181,
-   "ht": 3506724
+   "ttc": 3954580,
+   "ht": 3572377
   },
   {
    "nom": "Bâtiment 1 · ERP sport, culture, restauration",
@@ -32,19 +32,19 @@
  "postes": [
   {
    "nom": "Gros œuvre",
-   "ttc": 1803854
+   "ttc": 1921554
   },
   {
    "nom": "Plomberie",
-   "ttc": 968073
+   "ttc": 924513
   },
   {
    "nom": "Chauffage et ventilation",
-   "ttc": 793477
+   "ttc": 792289
   },
   {
    "nom": "Équipements",
-   "ttc": 696660
+   "ttc": 665860
   },
   {
    "nom": "Aménagements spécifiques",
@@ -57,12 +57,12 @@
    "libelle": "de plancher hors parking, 3 bâtiments"
   },
   {
-   "valeur": "84",
-   "libelle": "studios aménagés (R+1 à R+4)"
+   "valeur": "72",
+   "libelle": "studios et logements couple (R+1 à R+4)"
   },
   {
-   "valeur": "20",
-   "libelle": "logements regroupés (R+2, R+3)"
+   "valeur": "26",
+   "libelle": "grands studios (R+2, R+3)"
   },
   {
    "valeur": "115",
@@ -76,7 +76,7 @@
  "enjeux": [
   {
    "titre": "Structure",
-   "texte": "Terrasse du RDC haut à vérifier (5 kN/m²) ; baies dans les refends des logements à valider par un BET."
+   "texte": "Terrasse du RDC haut à vérifier (5 kN/m²) ; refends démolis des grands studios à valider par un BET."
   },
   {
    "titre": "Sécurité ERP",

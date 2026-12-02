@@ -1,5 +1,5 @@
 {
- "ch-couple-101-r1": [
+ "logement-couple-101-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -25,7 +25,7 @@
    "date_prise": null
   }
  ],
- "ch-102-r1": [
+ "studio-102-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -51,7 +51,7 @@
    "date_prise": null
   }
  ],
- "ch-103-r1": [
+ "studio-103-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -77,7 +77,7 @@
    "date_prise": null
   }
  ],
- "ch-105-r1": [
+ "studio-104-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -103,7 +103,7 @@
    "date_prise": null
   }
  ],
- "ch-118-r1": [
+ "studio-105-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -129,7 +129,7 @@
    "date_prise": null
   }
  ],
- "ch-119-r1": [
+ "studio-106-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -155,7 +155,7 @@
    "date_prise": null
   }
  ],
- "ch-120-r1": [
+ "studio-107-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -181,7 +181,7 @@
    "date_prise": null
   }
  ],
- "ch-121-r1": [
+ "studio-108-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -207,7 +207,7 @@
    "date_prise": null
   }
  ],
- "ch-104-r1": [
+ "studio-109-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -233,7 +233,7 @@
    "date_prise": null
   }
  ],
- "ch-106-r1": [
+ "studio-110-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -259,7 +259,7 @@
    "date_prise": null
   }
  ],
- "ch-pmr-107-r1": [
+ "studio-111-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -285,7 +285,7 @@
    "date_prise": null
   }
  ],
- "ch-108-r1": [
+ "studio-112-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -311,7 +311,7 @@
    "date_prise": null
   }
  ],
- "ch-109-r1": [
+ "studio-113-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -337,7 +337,7 @@
    "date_prise": null
   }
  ],
- "ch-110-r1": [
+ "studio-114-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -363,7 +363,7 @@
    "date_prise": null
   }
  ],
- "ch-111-r1": [
+ "studio-115-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -389,7 +389,7 @@
    "date_prise": null
   }
  ],
- "ch-112-r1": [
+ "studio-116-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -415,7 +415,7 @@
    "date_prise": null
   }
  ],
- "ch-113-r1": [
+ "studio-117-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -441,7 +441,7 @@
    "date_prise": null
   }
  ],
- "ch-114-r1": [
+ "studio-118-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -467,7 +467,7 @@
    "date_prise": null
   }
  ],
- "ch-115-r1": [
+ "studio-119-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -493,7 +493,7 @@
    "date_prise": null
   }
  ],
- "ch-116-r1": [
+ "studio-120-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -519,7 +519,7 @@
    "date_prise": null
   }
  ],
- "ch-117-r1": [
+ "studio-121-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -545,7 +545,7 @@
    "date_prise": null
   }
  ],
- "ch-122-r1": [
+ "studio-122-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -571,7 +571,7 @@
    "date_prise": null
   }
  ],
- "ch-123-r1": [
+ "studio-123-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -597,7 +597,7 @@
    "date_prise": null
   }
  ],
- "ch-124-r1": [
+ "studio-124-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -623,7 +623,7 @@
    "date_prise": null
   }
  ],
- "ch-125-r1": [
+ "studio-125-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -649,7 +649,7 @@
    "date_prise": null
   }
  ],
- "ch-126-r1": [
+ "studio-pmr-126-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -675,7 +675,7 @@
    "date_prise": null
   }
  ],
- "ch-couple-127-r1": [
+ "logement-couple-127-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -701,7 +701,7 @@
    "date_prise": null
   }
  ],
- "ch-128-r1": [
+ "studio-128-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -727,7 +727,7 @@
    "date_prise": null
   }
  ],
- "ch-129-r1": [
+ "studio-129-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -753,7 +753,7 @@
    "date_prise": null
   }
  ],
- "ch-130-r1": [
+ "studio-130-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -779,7 +779,7 @@
    "date_prise": null
   }
  ],
- "ch-131-r1": [
+ "studio-131-r1": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -805,7 +805,7 @@
    "date_prise": null
   }
  ],
- "ch-couple-201-r2": [
+ "logement-couple-201-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -831,7 +831,7 @@
    "date_prise": null
   }
  ],
- "ch-202-r2": [
+ "studio-202-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -857,7 +857,7 @@
    "date_prise": null
   }
  ],
- "ch-203-r2": [
+ "studio-212-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -883,7 +883,7 @@
    "date_prise": null
   }
  ],
- "ch-205-r2": [
+ "studio-pmr-215-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -909,7 +909,7 @@
    "date_prise": null
   }
  ],
- "ch-218-r2": [
+ "logement-couple-216-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -935,7 +935,7 @@
    "date_prise": null
   }
  ],
- "ch-219-r2": [
+ "logement-couple-301-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -961,7 +961,7 @@
    "date_prise": null
   }
  ],
- "ch-220-r2": [
+ "studio-302-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -987,7 +987,7 @@
    "date_prise": null
   }
  ],
- "ch-221-r2": [
+ "studio-312-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1013,7 +1013,7 @@
    "date_prise": null
   }
  ],
- "ch-pmr-206-r2": [
+ "studio-pmr-315-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1039,7 +1039,7 @@
    "date_prise": null
   }
  ],
- "ch-207-r2": [
+ "logement-couple-316-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1065,7 +1065,7 @@
    "date_prise": null
   }
  ],
- "ch-couple-217-r2": [
+ "logement-couple-401-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1091,7 +1091,7 @@
    "date_prise": null
   }
  ],
- "ch-couple-301-r3": [
+ "studio-402-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1117,7 +1117,7 @@
    "date_prise": null
   }
  ],
- "ch-302-r3": [
+ "studio-403-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1143,7 +1143,7 @@
    "date_prise": null
   }
  ],
- "ch-303-r3": [
+ "studio-404-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1169,7 +1169,7 @@
    "date_prise": null
   }
  ],
- "ch-305-r3": [
+ "studio-405-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1195,7 +1195,7 @@
    "date_prise": null
   }
  ],
- "ch-318-r3": [
+ "studio-406-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1221,7 +1221,7 @@
    "date_prise": null
   }
  ],
- "ch-319-r3": [
+ "studio-407-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1247,7 +1247,7 @@
    "date_prise": null
   }
  ],
- "ch-320-r3": [
+ "studio-408-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1273,7 +1273,7 @@
    "date_prise": null
   }
  ],
- "ch-321-r3": [
+ "studio-409-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1299,7 +1299,7 @@
    "date_prise": null
   }
  ],
- "ch-pmr-306-r3": [
+ "studio-410-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1325,7 +1325,7 @@
    "date_prise": null
   }
  ],
- "ch-307-r3": [
+ "studio-411-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1351,7 +1351,7 @@
    "date_prise": null
   }
  ],
- "ch-couple-317-r3": [
+ "studio-412-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1377,7 +1377,7 @@
    "date_prise": null
   }
  ],
- "ch-couple-401-r4": [
+ "studio-413-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1403,7 +1403,7 @@
    "date_prise": null
   }
  ],
- "ch-402-r4": [
+ "studio-414-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1429,7 +1429,7 @@
    "date_prise": null
   }
  ],
- "ch-403-r4": [
+ "studio-415-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1455,7 +1455,7 @@
    "date_prise": null
   }
  ],
- "ch-404-r4": [
+ "studio-416-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1481,7 +1481,7 @@
    "date_prise": null
   }
  ],
- "ch-405-r4": [
+ "studio-417-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1507,7 +1507,7 @@
    "date_prise": null
   }
  ],
- "ch-406-r4": [
+ "studio-418-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1533,7 +1533,7 @@
    "date_prise": null
   }
  ],
- "ch-pmr-407-r4": [
+ "studio-419-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1559,7 +1559,7 @@
    "date_prise": null
   }
  ],
- "ch-408-r4": [
+ "studio-420-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1585,7 +1585,7 @@
    "date_prise": null
   }
  ],
- "ch-409-r4": [
+ "studio-421-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1611,7 +1611,7 @@
    "date_prise": null
   }
  ],
- "ch-410-r4": [
+ "studio-422-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1637,7 +1637,7 @@
    "date_prise": null
   }
  ],
- "ch-411-r4": [
+ "studio-423-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1663,7 +1663,7 @@
    "date_prise": null
   }
  ],
- "ch-412-r4": [
+ "studio-424-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1689,7 +1689,7 @@
    "date_prise": null
   }
  ],
- "ch-413-r4": [
+ "studio-425-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1715,7 +1715,7 @@
    "date_prise": null
   }
  ],
- "ch-414-r4": [
+ "studio-pmr-426-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1741,7 +1741,7 @@
    "date_prise": null
   }
  ],
- "ch-415-r4": [
+ "logement-couple-427-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1767,7 +1767,7 @@
    "date_prise": null
   }
  ],
- "ch-416-r4": [
+ "studio-428-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1793,7 +1793,7 @@
    "date_prise": null
   }
  ],
- "ch-417-r4": [
+ "studio-429-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1819,7 +1819,7 @@
    "date_prise": null
   }
  ],
- "ch-418-r4": [
+ "studio-430-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1845,7 +1845,7 @@
    "date_prise": null
   }
  ],
- "ch-419-r4": [
+ "studio-431-r4": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -1871,319 +1871,7 @@
    "date_prise": null
   }
  ],
- "ch-420-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-421-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-422-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-423-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-424-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-425-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-426-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-couple-427-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-428-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-429-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-430-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "ch-431-r4": [
-  {
-   "fichier": "photos/actuel--logement-individuel.webp",
-   "categorie": "existant",
-   "legende": "Chambre type du foyer, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
-   "categorie": "existant",
-   "legende": "Cellule sanitaire d'une chambre, état actuel",
-   "date_prise": "2026-11-27"
-  },
-  {
-   "fichier": "photos/futur-interieur--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : ambiance intérieure (projet)",
-   "date_prise": null
-  },
-  {
-   "fichier": "photos/futur-realiste--petit-logement-etage-1.webp",
-   "categorie": "futur",
-   "legende": "Petit logement étage 1 : rendu réaliste (projet)",
-   "date_prise": null
-  }
- ],
- "logement-204-r2": [
+ "grand-studio-203-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2215,7 +1903,7 @@
    "date_prise": null
   }
  ],
- "logement-208-r2": [
+ "grand-studio-204-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2247,7 +1935,7 @@
    "date_prise": null
   }
  ],
- "logement-209-r2": [
+ "grand-studio-205-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2279,7 +1967,7 @@
    "date_prise": null
   }
  ],
- "logement-210-r2": [
+ "grand-studio-206-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2311,7 +1999,7 @@
    "date_prise": null
   }
  ],
- "logement-211-r2": [
+ "grand-studio-207-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2343,7 +2031,7 @@
    "date_prise": null
   }
  ],
- "logement-212-r2": [
+ "grand-studio-208-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2375,7 +2063,7 @@
    "date_prise": null
   }
  ],
- "logement-213-r2": [
+ "grand-studio-209-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2407,7 +2095,7 @@
    "date_prise": null
   }
  ],
- "logement-214-r2": [
+ "grand-studio-210-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2439,7 +2127,7 @@
    "date_prise": null
   }
  ],
- "logement-215-r2": [
+ "grand-studio-211-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2471,7 +2159,7 @@
    "date_prise": null
   }
  ],
- "logement-216-r2": [
+ "grand-studio-213-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2503,7 +2191,7 @@
    "date_prise": null
   }
  ],
- "logement-304-r3": [
+ "grand-studio-214-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2535,7 +2223,7 @@
    "date_prise": null
   }
  ],
- "logement-308-r3": [
+ "grand-studio-217-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2567,7 +2255,7 @@
    "date_prise": null
   }
  ],
- "logement-309-r3": [
+ "grand-studio-218-r2": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2599,7 +2287,7 @@
    "date_prise": null
   }
  ],
- "logement-310-r3": [
+ "grand-studio-303-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2631,7 +2319,7 @@
    "date_prise": null
   }
  ],
- "logement-311-r3": [
+ "grand-studio-304-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2663,7 +2351,7 @@
    "date_prise": null
   }
  ],
- "logement-312-r3": [
+ "grand-studio-305-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2695,7 +2383,7 @@
    "date_prise": null
   }
  ],
- "logement-313-r3": [
+ "grand-studio-306-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2727,7 +2415,7 @@
    "date_prise": null
   }
  ],
- "logement-314-r3": [
+ "grand-studio-307-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2759,7 +2447,7 @@
    "date_prise": null
   }
  ],
- "logement-315-r3": [
+ "grand-studio-308-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
@@ -2791,7 +2479,199 @@
    "date_prise": null
   }
  ],
- "logement-316-r3": [
+ "grand-studio-309-r3": [
+  {
+   "fichier": "photos/actuel--logement-individuel.webp",
+   "categorie": "existant",
+   "legende": "Chambre type du foyer, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
+   "categorie": "existant",
+   "legende": "Cellule sanitaire d'une chambre, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/futur-interieur--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : rendu réaliste (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur2--grand-logement.webp",
+   "categorie": "futur",
+   "legende": "Grand logement : vue du projet",
+   "date_prise": null
+  }
+ ],
+ "grand-studio-310-r3": [
+  {
+   "fichier": "photos/actuel--logement-individuel.webp",
+   "categorie": "existant",
+   "legende": "Chambre type du foyer, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
+   "categorie": "existant",
+   "legende": "Cellule sanitaire d'une chambre, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/futur-interieur--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : rendu réaliste (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur2--grand-logement.webp",
+   "categorie": "futur",
+   "legende": "Grand logement : vue du projet",
+   "date_prise": null
+  }
+ ],
+ "grand-studio-311-r3": [
+  {
+   "fichier": "photos/actuel--logement-individuel.webp",
+   "categorie": "existant",
+   "legende": "Chambre type du foyer, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
+   "categorie": "existant",
+   "legende": "Cellule sanitaire d'une chambre, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/futur-interieur--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : rendu réaliste (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur2--grand-logement.webp",
+   "categorie": "futur",
+   "legende": "Grand logement : vue du projet",
+   "date_prise": null
+  }
+ ],
+ "grand-studio-313-r3": [
+  {
+   "fichier": "photos/actuel--logement-individuel.webp",
+   "categorie": "existant",
+   "legende": "Chambre type du foyer, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
+   "categorie": "existant",
+   "legende": "Cellule sanitaire d'une chambre, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/futur-interieur--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : rendu réaliste (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur2--grand-logement.webp",
+   "categorie": "futur",
+   "legende": "Grand logement : vue du projet",
+   "date_prise": null
+  }
+ ],
+ "grand-studio-314-r3": [
+  {
+   "fichier": "photos/actuel--logement-individuel.webp",
+   "categorie": "existant",
+   "legende": "Chambre type du foyer, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
+   "categorie": "existant",
+   "legende": "Cellule sanitaire d'une chambre, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/futur-interieur--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : rendu réaliste (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur2--grand-logement.webp",
+   "categorie": "futur",
+   "legende": "Grand logement : vue du projet",
+   "date_prise": null
+  }
+ ],
+ "grand-studio-317-r3": [
+  {
+   "fichier": "photos/actuel--logement-individuel.webp",
+   "categorie": "existant",
+   "legende": "Chambre type du foyer, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/actuel--salle-deau-logement-indi.webp",
+   "categorie": "existant",
+   "legende": "Cellule sanitaire d'une chambre, état actuel",
+   "date_prise": "2026-11-27"
+  },
+  {
+   "fichier": "photos/futur-interieur--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : ambiance intérieure (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur-realiste--grand-logement-etage-2.webp",
+   "categorie": "futur",
+   "legende": "Grand logement étage 2 : rendu réaliste (projet)",
+   "date_prise": null
+  },
+  {
+   "fichier": "photos/futur2--grand-logement.webp",
+   "categorie": "futur",
+   "legende": "Grand logement : vue du projet",
+   "date_prise": null
+  }
+ ],
+ "grand-studio-318-r3": [
   {
    "fichier": "photos/actuel--logement-individuel.webp",
    "categorie": "existant",
