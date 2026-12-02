@@ -58,8 +58,18 @@ def main():
 
     # --- entrée du foyer : la pièce d'entrée et le local poubelles sont séparés par le mur x ≈ 47,65 m
     ent = cellule(cv, murs, 45.5, 29.0)
-    zones["entree-rdc-haut"] = ent.intersection(box(0, 0, 47.62, 99))
-    zones["local-poubelles-rdc-haut"] = ent.intersection(box(47.68, 0, 99, 99))
+    # (au-dessus du mur du hall, y > 26,27 : les vantaux qui ouvrent sur le hall restent au hall ; les débattements
+    #  de porte intérieurs sont rendus à la pièce, sans triangle blanc)
+    secteurs = [sc for sc, _ in cv.secteurs_portes()]
+    # local poubelles : tout le sol libre entre ses murs (portes ignorées), donc débattement compris
+    libre = box(cv.x0, cv.y0, cv.x1, cv.y1).difference(cv.murs(portes=False)).intersection(box(47.68, 26.27, 48.93, 99))
+    lp = next((q for q in (libre.geoms if isinstance(libre, MultiPolygon) else [libre]) if q.contains(Point(48.3, 29.0))), None)
+    for i, clip in (("entree-rdc-haut", box(0, 26.27, 47.62, 99)),) + ((("local-poubelles-rdc-haut", box(47.68, 26.27, 48.93, 99)),) if lp is None else ()):
+        z = ent.intersection(clip)
+        z = unary_union([z] + [sc.buffer(0.02) for sc in secteurs if clip.contains(sc.centroid) and sc.distance(z) < 0.3]).intersection(clip)
+        zones[i] = max(z.geoms, key=lambda q: q.area) if isinstance(z, MultiPolygon) else z
+    if lp is not None:
+        zones["local-poubelles-rdc-haut"] = lp
 
     # --- bar du restaurant (bât. 1) : angle nord-ouest, contre le mur nord, hors débattement des portes
     # salle entière du restaurant = hachure « Restaurant » du DXF (208 m²), recalculée à chaque fois

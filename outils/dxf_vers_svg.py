@@ -117,7 +117,7 @@ class Conv:
         return corps
 
     # ------------------------------------------------------------- salles
-    def murs(self):
+    def murs(self, portes=True):
         polys = []
         fermes = []
         for e in self.msp.query('LWPOLYLINE[layer=="A-MURS"]'):
@@ -143,7 +143,7 @@ class Conv:
             if h is not None:
                 polys.append(h)
         # une porte ferme la pièce : vantail (ligne) + corde de son arc d'ouverture
-        for e in self.msp.query('*[layer=="A-PORTES"]'):
+        for e in (self.msp.query('*[layer=="A-PORTES"]') if portes else []):
             t = e.dxftype()
             if t == "LINE":
                 polys.append(LineString([(e.dxf.start.x, e.dxf.start.y), (e.dxf.end.x, e.dxf.end.y)]).buffer(0.03))
@@ -158,6 +158,37 @@ class Conv:
         for g, _, _ in self.boites():          # gaines et ascenseurs : exclus des pièces voisines
             polys.append(g)
         return unary_union(polys)
+
+    def secteurs_portes(self):
+        """Secteur balayé par chaque vantail : charnière + arc d'ouverture (arcs de 90° environ)."""
+        out = []
+        for e in self.msp.query('*[layer=="A-PORTES"]'):
+            if e.dxftype() not in ("ARC", "LWPOLYLINE"):
+                continue
+            try:
+                pts = [(v.x, v.y) for v in ezpath.make_path(e).flattening(0.03)]
+            except Exception:
+                continue
+            if len(pts) < 3:
+                continue
+            (x0, y0), (x1, y1) = pts[0], pts[-1]
+            corde = math.hypot(x1 - x0, y1 - y0)
+            if not (0.4 < corde < 2.0):
+                continue
+            if e.dxftype() == "ARC":
+                h = (e.dxf.center.x, e.dxf.center.y)
+            else:
+                mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+                am = pts[len(pts) // 2]
+                dx, dy = mx - am[0], my - am[1]
+                n_ = math.hypot(dx, dy)
+                if n_ < 0.02:
+                    continue
+                h = (mx + dx / n_ * corde / 2, my + dy / n_ * corde / 2)
+            sc = Polygon([h] + pts).buffer(0)
+            if sc.is_valid and 0.1 < sc.area < 2.0:
+                out.append((sc, LineString(pts)))
+        return out
 
     def boites(self):
         """Gaines techniques et cages d'ascenseur : chaque contour fermé est un local à part."""
@@ -308,6 +339,40 @@ class Conv:
                     libelle = nom if nom.startswith("Ascenseur") else f"Ascenseur {nom.replace('Asc.', '').strip()}".strip()
             out.append({"nom": libelle, "surface": (f"{g.area:.2f} m²" if genre in ("gaine", "ascenseur") else f"{g.area:.1f} m²").replace(".", ","), "x": round(x, 1), "y": round(y, 1),
                         "source": genre, "contour": [[round(a, 1), round(b, 1)] for a, b in (self.P(*q) for q in list(g.exterior.coords)[:-1])]})
+        # débattement des portes : le quart de cercle balayé par le vantail (fermé par le vantail et la corde de l'arc
+        # pour trouver les pièces) est rendu à la pièce dans laquelle la porte ouvre → plus de triangle blanc aux portes
+        secteurs = self.secteurs_portes()
+        if secteurs:
+            idx = [k for k, o in enumerate(out) if o["source"] in ("murs", "partage", "hachure", "logement") and o.get("contour")]
+            geos = {k: Polygon([((a / ECHELLE) + self.x0, self.y1 - b / ECHELLE) for a, b in out[k]["contour"]]).buffer(0) for k in idx}
+            for sc, arc in secteurs:
+                # pièce dans laquelle la porte ouvre : celle qui borde l'arc d'ouverture
+                contact = {k: arc.intersection(g.buffer(0.15)).length for k, g in geos.items()}
+                if not contact:
+                    continue
+                best = max(contact, key=contact.get)
+                if contact[best] < 0.4 * arc.length or geos[best].contains(sc.buffer(-0.02)):
+                    continue
+                for k in geos:
+                    if k != best and geos[k].intersection(sc).area > 0.01:
+                        geos[k] = geos[k].difference(sc.buffer(0.01))
+                geos[best] = unary_union([geos[best], sc.buffer(0.02)]).buffer(0.03).buffer(-0.03)
+            # petits interstices de sol restés sans pièce (entre deux vantaux, sas) : rendus à la pièce voisine
+            # qui les borde le plus
+            libre = cadre.difference(self.murs(portes=False))
+            couvert = unary_union(list(geos.values())).buffer(0.01)
+            reste = libre.difference(couvert)
+            for q in (reste.geoms if isinstance(reste, MultiPolygon) else [reste]):
+                if not (0.03 < q.area < 2.5) or q.intersects(bord):
+                    continue
+                contact = {k: q.buffer(0.06).intersection(g).area for k, g in geos.items()}
+                best = max(contact, key=contact.get) if contact else None
+                if best is not None and contact[best] > 0.01:          # ouvert sur la pièce (pas derrière un mur)
+                    geos[best] = unary_union([geos[best], q.buffer(0.02)]).buffer(0.03).buffer(-0.03)
+            for k, g in geos.items():
+                if isinstance(g, MultiPolygon):
+                    g = max(g.geoms, key=lambda q: q.area)
+                out[k]["contour"] = [[round(a, 1), round(b, 1)] for a, b in (self.P(*q) for q in list(g.simplify(0.03).exterior.coords)[:-1])]
         zp = []
         for z, col in zones:
             noms = [n for n, p in etiquettes if z.contains(p)]

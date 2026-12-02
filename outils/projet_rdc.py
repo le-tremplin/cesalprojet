@@ -267,22 +267,16 @@ def rdc_haut():
     texte(msp, "A-ANNOTATIONS", "ext.", 39.95, 26.75, 0.16)
     supprimer(msp, "A-SALLES-SURFACES", 35.0, 27.2, 38.5, 28.6)               # 21,8 m² → recalculée sans le triangle
     texte(msp, "A-SALLES-SURFACES", "21,3 m²", 36.73, 27.79, 0.2)
-    # 3) extension du hall d'accueil sous la VERRIÈRE existante, à l'est du hall d'exposition
-    #    (DOE : « expositions - rencontres », 2 travées de 7,60 m, même largeur que le hall d'exposition)
-    X0, X1 = 57.67, 57.67 + 2 * 7.60
-    retoucher_murs(msp, ouvertures=[box(57.40, 19.45, 57.72, 25.85)])          # hall d'expo ouvert sur la verrière
-    retoucher_murs(msp, ajouts=[box(57.40, 26.15, X1, 26.30), box(57.40, 18.94, X1, 19.09),
-                                box(X1 - 0.15, 18.94, X1, 21.82), box(X1 - 0.15, 23.42, X1, 26.30)])
-    for yy, sens in ((26.225, 1), (19.015, -1)):                                 # façades vitrées nord et sud
-        for k in (-0.04, 0.0, 0.04):
-            msp.add_line((X0 + 0.3, yy + k), (X1 - 0.3, yy + k), dxfattribs={"layer": "A-FENETRES"})
-    porte(msp, X1 - 0.075, 21.82, X1 - 0.075, 22.62, X1 + 0.725, 21.82)          # double porte sur l'extérieur (est)
-    porte(msp, X1 - 0.075, 23.42, X1 - 0.075, 22.62, X1 + 0.725, 23.42)
-    for x in (X0 + 7.60,):                                                     # trame de la verrière (repère)
-        msp.add_line((x, 19.09), (x, 26.15), dxfattribs={"layer": "A-ANNOTATIONS"})
-    texte(msp, "A-SALLES-TEXTE", "Extension de l'accueil – verrière", (X0 + X1) / 2, 23.0, 0.30)
-    texte(msp, "A-ANNOTATIONS", "Verrière existante (DOE : expositions - rencontres) — état à vérifier sur site", (X0 + X1) / 2, 19.7, 0.22)
-    zone(msp, [(X0 + 0.05, 19.15), (X1 - 0.2, 19.15), (X1 - 0.2, 26.1), (X0 + 0.05, 26.1)], (143, 160, 126))
+    # 3) pas d'extension sous verrière (consultation du groupe) : le hall d'exposition reste fermé à l'est
+    # 4) escalier extérieur au sud du hall d'exposition : recollé contre la façade existante (il flottait à 20 cm)
+    for e in list(msp.query('*[layer=="A-ESCALIERS"]')):
+        b = bbox.extents([e])
+        if b.has_data and b.extmin.x >= 53.8 and b.extmax.x <= 58.9 and b.extmin.y >= 17.3 and b.extmax.y <= 18.8:
+            e.translate(0, 18.94 - 18.74, 0)
+    # 6) triangle fermé par des murs sous le « WC PMR / ascenseur » du hall : vide inaccessible → dessiné en plein
+    retoucher_murs(msp, ajouts=[Polygon([(40.95, 17.05), (42.90, 17.05), (41.95, 16.00)]).buffer(0.04)])
+    # 5) escalier extérieur isolé à l'est du pop-up vêtements : retiré (n'existe pas)
+    supprimer(msp, "A-ESCALIERS", 62.6, 4.6, 64.3, 8.4)
 
     for t in msp.query('TEXT[layer=="A-CARTOUCHE"]'):
         if "PROJET" in t.dxf.text:
