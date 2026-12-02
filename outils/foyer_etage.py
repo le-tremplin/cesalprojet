@@ -239,11 +239,16 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
     ug, ul = uc + G_DEMI, uc - G_DEMI         # nus de la gaine côté kitchenette / côté salle d'eau
     pente = (vt - vd) / G_DEMI                # biais de la pointe (m par m)
     biais = lambda u: vt - abs(u - uc) * pente
-    DEB, EPC = 0.05, 0.07
+    DEB, EPC = 0.20, 0.07                     # débord en pointe : 20 cm dans l'axe de la flèche
     vp = vt + DEB                             # nu de la cloison côté pièce = bout du débord
     # débord en bout de flèche (pris dans le biais) et cloison basse de la salle d'eau
     mur_leger([P(uc, vt - 0.01), P(uc, vp)], ep=0.08)
     mur_leger([P(0.0, vp - EPC / 2), P(uc, vp - EPC / 2)], ep=EPC)
+    # côté kitchenette : joue en plaque de plâtre (5 cm) dans le prolongement du côté droit de la gaine, refermée sur le
+    # débord : la kitchenette s'adosse à un mur droit sur toute sa longueur ; le vide triangulaire derrière sert de
+    # gaine de cuisine (évacuation de l'évier, conduit de la hotte vers la VMC).
+    mur_leger([P(ug - 0.025, vd + 0.03), P(ug - 0.025, vp - EPC / 2)], ep=0.05)
+    mur_leger([P(uc, vp - EPC / 2), P(ug, vp - EPC / 2)], ep=EPC)
     seg = [P(0.0, vp - EPC / 2), P(uc, vp - EPC / 2)]
     porte(seg, 1.05, larg=0.73, ep=EPC, cote=cote_vers(seg, (0.0, sg)))                 # ouvre vers la pièce
     vi = vp - EPC                                                                         # nu intérieur de la cloison
@@ -257,18 +262,17 @@ def grand_studio(a, xc, c, y_c, y_f, seg_couloir, cote_porte):
     for f in (0.35, 0.65):
         vv = vd + f * (vi - vd)
         equip.append([P(ul, vv), P(min(uc - 0.04, ul + (vv - vd) / pente), vv)])
-    # plan de travail qui épouse la gaine, arrêté sur l'alignement du nu de la cloison
+    # kitchenette linéaire de 1,80 m, profondeur 60 cm, adossée à la gaine puis à la joue, arrêtée sur l'alignement de la
+    # cloison de la salle d'eau : réfrigérateur sous plan côté entrée, évier au centre, domino 2 plaques côté pièce
     k1 = ug + 0.60
-    plan = [P(ug, 0.03), P(k1, 0.03), P(k1, vp), P(uc + 0.04, vp), P(uc + 0.04, biais(uc + 0.04)), P(ug, vd), P(ug, 0.03)]
-    equip.append(plan)
-    equip.append(rect(ug + 0.03, 0.06, k1 - 0.03, 0.62))                               # réfrigérateur sous plan
-    equip.append([P(ug + 0.03, 0.06), P(k1 - 0.03, 0.62)])
-    equip.append(rect(ug + 0.10, 0.70, k1 - 0.10, 1.08))                               # évier
-    equip.append(cercle(P(ug + 0.30, 0.89), 0.04))
-    vh = vp - 0.25                                                                     # domino 2 plaques dans l'angle élargi
-    equip.append(rect(ug - 0.03, vh - 0.16, ug + 0.55, vh + 0.16))
-    for cu in (ug + 0.12, ug + 0.40):
-        equip.append(cercle(P(cu, vh), 0.10))
+    equip.append(rect(ug, 0.03, k1, vp))
+    equip.append(rect(ug + 0.04, 0.07, k1 - 0.04, 0.60))                               # réfrigérateur sous plan
+    equip.append(rect(ug + 0.08, 0.11, k1 - 0.08, 0.20))
+    equip.append(rect(ug + 0.08, 0.70, k1 - 0.10, 1.10))                               # évier
+    equip.append(cercle(P(ug + 0.28, 0.90), 0.04))
+    equip.append(rect(ug + 0.06, vp - 0.62, k1 - 0.06, vp - 0.08))                     # domino 2 plaques
+    for cv in (vp - 0.48, vp - 0.22):
+        equip.append(cercle(P(ug + 0.30, cv), 0.10))
     d0 = (a - seg_couloir[0][0]) / PX + 0.08 + k1 + 0.10                               # entrée à droite de la kitchenette
     porte(seg_couloir, d0, larg=0.85, ep=EP_REFEND, cote=cote_porte)
     equip.extend([rect(0.05, 2.95, 2.05, 4.40), rect(0.10, 3.00, 0.50, 4.35),          # lit 140 contre la cloison a

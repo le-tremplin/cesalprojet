@@ -177,10 +177,10 @@ def fiche(l):
         su = SURF_UNITES.get(niv, {}).get(l["nom"], {})
         det = (f"pièce {su['piece']:.1f} m² + salle d'eau {su['sde']:.1f} m²".replace(".", ",") if su.get("sde") else "")
         E.update(fonction_actuelle="[Plan] Deux chambres d'étudiant contiguës (cellules sanitaires et kitchenettes d'origine).",
-                 fonction_future="[Projet] Grand studio : pièce de vie d'environ 27 m², salle d'eau d'environ 4 m² avec WC, kitchenette 2 plaques.",
+                 fonction_future="[Projet] Grand studio : pièce de vie d'environ 27 m², salle d'eau d'environ 4,5 m² avec WC, kitchenette 2 plaques.",
                  configuration=f"[Projet] Deux anciennes chambres réunies autour du bloc des descentes ({sS}" + (f" : {det}" if det else "") + ") ; "
                                "refend du noyau démoli, gaine conservée ; salle d'eau jusqu'à l'axe de la gaine, cloison basse reçue par un débord en bout de flèche ; "
-                               "plan de travail qui épouse la gaine ; entrée créée à droite de la kitchenette.",
+                               "kitchenette linéaire adossée à la gaine et à une joue ; entrée créée à droite de la kitchenette.",
                  capacite="[Projet] 1 à 2 personnes", pmr="Non accessible (cheminements à vérifier)",
                  surface=f"[Plan] Deux chambres d'environ {S / 2:.1f} m² chacune".replace(".", ","),
                  surface_future=f"[Projet] {sS}" + (f" dont {det}" if det else ""),
@@ -196,13 +196,14 @@ def fiche(l):
              "vigilance": "Repérage amiante avant travaux (colles, joints des cellules).", "observations": vigil_site}
         F = {"description": "[Projet] Principe du dossier du groupe (plan R+3, grands studios) : les deux chambres sont réunies autour du bloc des "
                             "descentes conservé, entrée créée à droite de la kitchenette, anciennes portes rebouchées.\n"
-                            "Angle salle d'eau / gaine / kitchenette : la pointe de la gaine marque l'angle de la salle d'eau. Un débord maçonné "
-                            "(8 cm de large, 5 cm au-delà de la pointe) prolonge la flèche et reçoit la cloison basse (7 cm), qui part de la cloison "
-                            "mitoyenne et vient mourir dessus : aucune cloison neuve n'est fixée sur la gaine existante. Côté kitchenette, plus aucune "
-                            "cloison : le plan de travail (60 cm) longe la gaine puis son dosseret suit le biais de la pointe, ce qui élargit l'angle "
-                            "(≈ 1 m utile) où se loge le domino 2 plaques ; il s'arrête sur l'alignement du nu de la cloison de la salle d'eau, un seul "
-                            "front droit vers la pièce. Sous le plan : réfrigérateur côté entrée, évier au milieu.\n"
-                            "Salle d'eau (≈ 4 m², 1,61 m de profondeur) : douche 90 × 140 contre la cloison mitoyenne, vasque, WC suspendu contre la gaine "
+                            "Angle salle d'eau / gaine / kitchenette : la pointe de la gaine marque l'angle de la salle d'eau. Un débord en pointe "
+                            "(8 cm de large, 20 cm dans l'axe de la flèche) prolonge la gaine et reçoit la cloison basse (7 cm), qui part de la cloison "
+                            "mitoyenne : aucune cloison neuve n'est fixée sur la gaine existante. Côté kitchenette, une joue en plaque de plâtre (5 cm) "
+                            "prolonge le côté droit de la gaine jusqu'au débord : la kitchenette s'adosse à un mur droit sur toute sa longueur, et le vide "
+                            "triangulaire derrière la joue sert de gaine de cuisine (évacuation de l'évier, conduit de la hotte vers la VMC). Kitchenette "
+                            "linéaire de 1,80 m (profondeur 60 cm) arrêtée sur l'alignement de la cloison de la salle d'eau, un seul front droit vers la "
+                            "pièce : réfrigérateur sous plan côté entrée, évier au centre, domino 2 plaques côté pièce.\n"
+                            "Salle d'eau (≈ 4,5 m², 1,76 m de profondeur) : douche 90 × 140 contre la cloison mitoyenne, vasque, WC suspendu contre la gaine "
                             "(raccordement direct sur la chute), niche à étagères dans le triangle sous le biais de la pointe ; porte de 73 ouvrant vers la pièce.\n"
                             "Pièce de vie (≈ 27 m²) : lit 140, table, canapé, bureau, penderie.",
              "nouvelle_fonction": "Grand studio",
@@ -210,7 +211,7 @@ def fiche(l):
                         "coupe-feu des deux anciennes ; dépose des deux cellules ; cloisons de la salle d'eau ; kitchenette ; électricité ; VMC ; deux fenêtres ; sols, peintures.",
              "modifications": "Refend porteur démoli (à valider BET) ; une baie palière créée, deux rebouchées.",
              "amenagements": "Penderie, rangements hauts, table pour 2, canapé, bureau.",
-             "equipements": "Kitchenette : plan de travail épousant la gaine, domino 2 plaques induction, évier, réfrigérateur sous plan, hotte à recyclage ; douche 90 × 140, vasque, WC suspendu sur bâti-support, niche à étagères ; VMC hygro B.",
+             "equipements": "Kitchenette linéaire 1,80 m adossée à la gaine et à sa joue, domino 2 plaques induction, évier, réfrigérateur sous plan, hotte à recyclage ; douche 90 × 140, vasque, WC suspendu sur bâti-support, niche à étagères ; VMC hygro B.",
              "accessibilite": "Non prévu PMR.", "contraintes": "Gaine des descentes conservée (forme en flèche) ; plancher chauffant ; validation structure obligatoire.",
              "vigilance": "Décision structurelle à confirmer par un BET avant toute démolition.",
              "temporalite": "[Estimation] 6 à 8 semaines par grand studio, après validation structure."}
@@ -219,7 +220,8 @@ def fiche(l):
              L("Démolition", "Dépose de deux cellules sanitaires, deux kitchenettes et revêtements", 1, "forfait", 2300, tva_log),
              L("Gros œuvre", "Création d'une baie palière et rebouchage coupe-feu des deux anciennes", 1, "forfait", 2200, tva_log),
              L("Cloisons", "Cloisons de salle d'eau en plaques hydrofuges (7 cm)", 8.0, "m²", 65, tva_log),
-             L("Gros œuvre", "Débord maçonné en bout de gaine pour recevoir la cloison (5 cm)", 1, "u", 180, tva_log),
+             L("Gros œuvre", "Débord en pointe en bout de gaine (20 cm) pour recevoir la cloison", 1, "u", 260, tva_log),
+             L("Cloisons", "Joue en plaque de plâtre côté kitchenette (gaine de cuisine derrière)", 1.5, "m²", 70, tva_log),
              L("Plomberie", "Salle d'eau neuve (douche, vasque, WC) raccordée sur gaine", 1, "u", 7800, tva_log),
              L("Équipements", "Kitchenette 2 plaques équipée", 1, "u", 2800, tva_log),
              L("Électricité", "Installation neuve du logement", S, "m²", 75, tva_log),
