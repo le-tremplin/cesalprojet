@@ -4667,14 +4667,6 @@
    "date_prise": null
   }
  ],
- "gaine-g3-r1": [
-  {
-   "fichier": "photos/futur-general--plan-e1.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  }
- ],
  "gaine-g4-r1": [
   {
    "fichier": "photos/futur-general--plan-e1.webp",
@@ -4707,14 +4699,6 @@
    "date_prise": null
   }
  ],
- "gaine-g3-r2": [
-  {
-   "fichier": "photos/futur-general--plan-e1.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  }
- ],
  "gaine-g4-r2": [
   {
    "fichier": "photos/futur-general--plan-e1.webp",
@@ -4724,14 +4708,6 @@
   }
  ],
  "ascenseur-nord-r2": [
-  {
-   "fichier": "photos/futur-general--plan-e1.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  }
- ],
- "gaine-g3-r3": [
   {
    "fichier": "photos/futur-general--plan-e1.webp",
    "categorie": "autres",
@@ -4750,14 +4726,6 @@
  "ascenseur-nord-r3": [
   {
    "fichier": "photos/futur-general--plan-e1.webp",
-   "categorie": "autres",
-   "legende": "Plan du niveau (projet)",
-   "date_prise": null
-  }
- ],
- "gaine-g3-r4": [
-  {
-   "fichier": "photos/futur-general--plan-e4.webp",
    "categorie": "autres",
    "legende": "Plan du niveau (projet)",
    "date_prise": null

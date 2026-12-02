@@ -65,7 +65,8 @@ def texte_en_chemin(font, texte, taille, cx, y_base, largeur_max):
     return f'<path fill="{ENCRE}" d="{" ".join(d)}"/>', taille
 
 
-def qr_svg(url, titre, cote_mm, chemin):
+def qr_svg(url, titre, cote_mm, chemin, fond=None):
+    FOND_ = fond or FOND
     qr = segno.make(url, error="q", micro=False)
     mat = qr.matrix
     n = len(mat)
@@ -92,7 +93,7 @@ def qr_svg(url, titre, cote_mm, chemin):
     h = y2 + t2 * 0.9 + mod * 2
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{cote_mm}mm" height="{h:.2f}mm" viewBox="0 0 {cote_mm} {h:.3f}">
 <title>QR code · {titre} · {url}</title>
-<rect width="{cote_mm}" height="{h:.3f}" fill="{FOND}"/>
+<rect width="{cote_mm}" height="{h:.3f}" fill="{FOND_}"/>
 <path fill="{ENCRE}" shape-rendering="crispEdges" d="{"".join(rects)}"/>
 {p1}
 {p2}
@@ -119,6 +120,7 @@ def main():
         url, titre, nom = base, "Plans et locaux techniques", "qr-accueil"
     for cm in (12, 5):
         qr_svg(url, titre, cm * 10, sortie / f"{nom}-{cm}cm.svg")
+        qr_svg(url, titre, cm * 10, sortie / f"{nom}-blanc-{cm}cm.svg", fond="#FFFFFF")   # fond blanc
 
 
 if __name__ == "__main__":

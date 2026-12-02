@@ -77,7 +77,8 @@ boites = []     # gaines et ascenseurs : (calque, nom, x0, y0, x1, y1, fiabilit�
 equip = []      # mobilier / équipements dessinés (polylignes en pixels)
 # gaines techniques relevées sur le DOE Ex10a (carrés hachurés et blocs « GAINES »)
 # G1 (1022, 1815) et G2 (2005, 1812) : supprimées à la demande du groupe (plus nécessaires avec les gaines des descentes).
-GAINES = {3: (1505, 1617, 1547, 1677), 4: (2401, 1495, 2484, 1680), 5: (5707, 1950, 5795, 2190)}
+# G3 (1505, 1617) : supprimée à la demande du groupe.
+GAINES = {4: (2401, 1495, 2484, 1680), 5: (5707, 1950, 5795, 2190)}
 for i, (x0, y0, x1, y1) in GAINES.items():
     boites.append(("A-GAINES", f"Gaine G{i}", x0, y0, x1, y1, "C"))
 # Gaines techniques des noyaux sanitaires, relevées par le groupe (annotations bleues étage 1, jaunes étage 2) :
