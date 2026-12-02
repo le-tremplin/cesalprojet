@@ -728,7 +728,16 @@ async function demarrer() {
   setTimeout(() => $("#astuce").classList.add("cache"), 3500);
   const hl = () => ($("#hors-ligne").hidden = navigator.onLine);
   addEventListener("online", hl); addEventListener("offline", hl); hl();
-  if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    const avait = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(r => r.update()).catch(() => {});
+    // nouvelle version installée : on recharge une fois pour afficher les plans à jour
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      let deja = false;
+      try { deja = !!sessionStorage.getItem("maj-sw"); sessionStorage.setItem("maj-sw", "1"); } catch {}
+      if (avait && !deja) location.reload();
+    });
+  }
 }
 
 // interface pour le mode édition (edition.js)
