@@ -163,7 +163,11 @@ def amenager(O, U, V, W, D, lit=0.90, pmr=False, cuisine=True, gaine=True, decal
     mur_leger(([P(W, 0.0)] if decal else []) + [P(u0, 0.0), P(u0, ps), P(W, ps)])
     lp = 0.90 if pmr else 0.70
     seg = [P(u0, ps), P(u0, 0.0)]
-    porte(seg, 0.12, larg=lp, ep=0.08, cote=cote_vers(seg, (-U[0], -U[1])))          # ouvre vers la pièce                   # porte de la salle d'eau
+    # porte COULISSANTE en applique côté chambre (une porte battante balaierait la penderie et le placard à balais)
+    baie_sur(seg[0], seg[-1], 0.12, lp, 0.08)
+    v_h = ps - 0.12                                                                       # haut de la baie
+    equip.append(rect(u0 - 0.07, v_h - 2 * lp + 0.05, u0 - 0.03, v_h - lp + 0.05))       # vantail ouvert
+    equip.append([P(u0 - 0.09, v_h + 0.05), P(u0 - 0.09, v_h - 2 * lp)])                 # rail
     if pmr:
         equip.append(rect(W - 0.95, 0.05, W - 0.05, 0.95))                              # douche de plain-pied
         equip.append([P(W - 0.95, 0.05), P(W - 0.05, 0.95)])
@@ -190,13 +194,24 @@ def amenager(O, U, V, W, D, lit=0.90, pmr=False, cuisine=True, gaine=True, decal
         equip.append(rect(W - 0.55, k0 + 0.10, W - 0.15, k1 - 0.10))                    # évier
         for du in (0.30, 0.62):
             equip.append(cercle(P(u0 + du, (k0 + k1) / 2), 0.10))                       # 2 plaques
-    equip.append(rect0(0.0, 1.05, 0.60, 2.05))                                            # penderie
-    equip.append([P0(0.0, 1.05), P0(0.60, 2.05)])
     equip.append(rect0(0.0, D - 1.95, lit, D - 0.05))                                    # lit côté façade
     equip.append(rect0(0.05, D - 0.50, lit - 0.05, D - 0.10))                            # oreiller
-    if D - ps - decal > 2.40:
+    # Rangements CÔTÉ GAINE (principe du dossier du groupe) : l'entrée reste libre, passage de 1,15 m le long de la salle
+    # d'eau. Devant la kitchenette, 0,90 m de dégagement ; puis placard à balais (30 cm) et penderie (60 cm) dans un même
+    # meuble de 60 cm de profondeur ; bureau dans l'angle de la façade.
+    kfin = ps + decal + (0.65 if cuisine else 0.0)
+    if D - kfin > 2.40:
+        vr = kfin + 0.90
+        equip.append(rect0(W - 0.60, vr, W, vr + 0.30))                                  # placard à balais
+        equip.append([P0(W - 0.60, vr), P0(W, vr + 0.30)])
+        equip.append([P0(W - 0.60, vr + 0.30), P0(W, vr)])
+        equip.append(rect0(W - 0.60, vr + 0.30, W, min(vr + 0.90, D - 0.65)))           # penderie
+        equip.append([P0(W - 0.60, vr + 0.30), P0(W, min(vr + 0.90, D - 0.65))])
         equip.append(rect0(W - 1.20, D - 0.60, W, D - 0.05))                             # bureau côté gaine
-        equip.append(rect0(W - 0.45, ps + 0.85, W, ps + 1.75))                           # rangement côté gaine
+    else:                                                                                # unité trop courte : à l'entrée
+        equip.append(rect0(0.0, 1.05, 0.60, 1.35))
+        equip.append([P0(0.0, 1.05), P0(0.60, 1.35)])
+        equip.append([P0(0.0, 1.35), P0(0.60, 1.05)])
     return rect(u0, 0.0, W, ps)
 
 

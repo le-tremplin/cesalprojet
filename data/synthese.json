@@ -1,17 +1,17 @@
 {
  "genere_le": "2026-11-26",
- "travaux_ht": 7103861,
- "travaux_ttc": 8059860,
- "aleas_ht": 710386,
- "honoraires_ht": 994541,
- "total_ht": 8808788,
- "total_ttc": 10059294,
- "ratio_ht_m2": 1647,
+ "travaux_ht": 7149221,
+ "travaux_ttc": 8110836,
+ "aleas_ht": 714922,
+ "honoraires_ht": 1000891,
+ "total_ht": 8865034,
+ "total_ttc": 10122988,
+ "ratio_ht_m2": 1657,
  "par_batiment": [
   {
    "nom": "Foyer · logements",
-   "ttc": 3959981,
-   "ht": 3577287
+   "ttc": 4010957,
+   "ht": 3622647
   },
   {
    "nom": "Bâtiment 1 · ERP sport, culture, restauration",

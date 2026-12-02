@@ -148,13 +148,15 @@ def fiche(l):
                              + ("Salle d'eau PMR existante d'environ 4 m² (aire de rotation Ø 1,50 m), kitchenette, lit 90." if pmr else
                                 f"Salle d'eau 1,50 × 2,30 m, kitchenette dessous, lit {'140' if couple else '90'} côté façade (pas de gaine de noyau dans cette chambre)." if not su.get("gaine") else
                                 "Salle d'eau 1,75 × 2,10 m contre la gaine (douche 80 × 120 côté entrée, WC sous la pointe de la gaine, niche à étagères dans le "
-                                "triangle sous le biais de la pointe, vasque), kitchenette 2 plaques sous la salle d'eau, lit 90 côté façade, bureau et "
-                                "rangement côté gaine. Porte palière existante réutilisée.")),
+                                "triangle sous le biais de la pointe, vasque), porte coulissante en applique côté chambre ; kitchenette 2 plaques sous la "
+                                "salle d'eau ; côté gaine, après 90 cm de dégagement devant la kitchenette, un meuble de 60 cm de profondeur avec placard à "
+                                "balais (30 cm) et penderie (60 cm), puis bureau dans l'angle de la façade ; lit 90 côté façade, le long de la cloison. "
+                                "L'entrée reste libre : passage de 1,15 m le long de la salle d'eau. Porte palière existante réutilisée.")),
              "nouvelle_fonction": nature + " étudiant" + ("" if not couple else " (2 personnes)"),
              "travaux": "Dépose de la cellule sanitaire et de la kitchenette ; cloisons de salle d'eau en plaques hydrofuges (7 cm) ; salle d'eau neuve ; "
                         "kitchenette ; mise aux normes électriques ; bouches VMC hygroréglables ; remplacement de la fenêtre ; sols et peintures.",
              "modifications": "Aucune modification de la structure : refends et gaine restent en place ; porte palière existante conservée.",
-             "amenagements": "Penderie 1 m, bureau, rangement côté gaine, lit, rangements hauts au-dessus de la kitchenette.",
+             "amenagements": "Placard à balais 30 cm et penderie 60 cm côté gaine, bureau, lit, rangements hauts au-dessus de la kitchenette.",
              "equipements": "Évier, 2 plaques induction, réfrigérateur table-top, hotte à recyclage ; douche, vasque, WC ; VMC hygro B.",
              "accessibilite": "Studio PMR maintenu (au moins une unité adaptée par niveau)." if pmr else "Pas d'adaptation PMR possible dans cette surface.",
              "contraintes": "Réseaux d'évacuation imposés par la gaine existante (forme en flèche, qui empiète sur la salle d'eau) ; aucun percement du "
@@ -170,7 +172,8 @@ def fiche(l):
              L("Menuiseries", "Fenêtre PVC Uw ≤ 1,3", 1, "u", 1150, tva_log),
              L("Menuiseries", "Bloc-porte palière EI30 (baie existante)", 1, "u", 1250, tva_log)]
         B += finitions(S, tva_log)
-        B.append(L("Mobilier", f"Lit {'140' if couple else '90'}, penderie, bureau, rangements", 1, "forfait", 1700 if couple else 1300, 20))
+        B.append(L("Menuiseries", "Porte coulissante en applique de la salle d'eau (rail et vantail)", 1, "u", 480, tva_log))
+        B.append(L("Mobilier", f"Lit {'140' if couple else '90'}, meuble penderie + placard à balais, bureau, rangements", 1, "forfait", 1850 if couple else 1450, 20))
         hyp.append(f"Surface du plan : {sS}" + (f" ({det})" if det else "") + " ; hauteur sous plafond supposée 2,50 m.")
 
     elif f == "logement":
