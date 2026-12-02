@@ -22,7 +22,7 @@ import ezdxf
 from ezdxf import bbox
 from ezdxf import path as ezpath
 from ezdxf.enums import TextEntityAlignment
-from shapely.geometry import Polygon, box, MultiPolygon
+from shapely.geometry import Polygon, box, MultiPolygon, LineString
 from shapely.ops import unary_union
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -250,6 +250,39 @@ def rdc_haut():
     texte(msp, "A-ESCALIERS", "Escalier principal — demi-tournant balancé", 54.30, cy, 0.17)
     texte(msp, "A-ANNOTATIONS", "départ", xw + 0.35, y_s + 0.25, 0.16)
     texte(msp, "A-ANNOTATIONS", "Nb de marches à confirmer (hauteur d'étage non documentée)", 55.2, 32.05, 0.15)
+
+    # ---------------- corrections d'après le DOE annoté par le groupe (02 - RDC haut)
+    # 1) bas de la bande « entrée locaux pédagogiques » : c'est un VOILE existant, pas une porte
+    supprimer(msp, "A-PORTES", 41.25, 25.10, 43.40, 26.30)
+    retoucher_murs(msp, ajouts=[box(41.28, 26.09, 43.40, 26.37)])
+    # 2) angle sud-est de l'Accueil : la façade remonte en biais (pan vitré) jusqu'au voile de la bande ; le petit
+    #    triangle entre le pan vitré, le voile et la façade du hall est EXTÉRIEUR (sous l'auvent)
+    g0, g1 = (38.75, 26.21), (40.01, 27.69)                    # pied du pan vitré, rencontre avec le voile (x + y = 67,70)
+    retoucher_murs(msp, ajouts=[LineString([g0, g1]).buffer(0.06, cap_style=2)])
+    ux, uy = g1[0] - g0[0], g1[1] - g0[1]
+    n_ = math.hypot(ux, uy)
+    nx, ny = -uy / n_, ux / n_
+    for k in (-0.04, 0.0, 0.04):
+        msp.add_line((g0[0] + nx * k, g0[1] + ny * k), (g1[0] + nx * k, g1[1] + ny * k), dxfattribs={"layer": "A-FENETRES"})
+    texte(msp, "A-ANNOTATIONS", "ext.", 39.95, 26.75, 0.16)
+    supprimer(msp, "A-SALLES-SURFACES", 35.0, 27.2, 38.5, 28.6)               # 21,8 m² → recalculée sans le triangle
+    texte(msp, "A-SALLES-SURFACES", "21,3 m²", 36.73, 27.79, 0.2)
+    # 3) extension du hall d'accueil sous la VERRIÈRE existante, à l'est du hall d'exposition
+    #    (DOE : « expositions - rencontres », 2 travées de 7,60 m, même largeur que le hall d'exposition)
+    X0, X1 = 57.67, 57.67 + 2 * 7.60
+    retoucher_murs(msp, ouvertures=[box(57.40, 19.45, 57.72, 25.85)])          # hall d'expo ouvert sur la verrière
+    retoucher_murs(msp, ajouts=[box(57.40, 26.15, X1, 26.30), box(57.40, 18.94, X1, 19.09),
+                                box(X1 - 0.15, 18.94, X1, 21.82), box(X1 - 0.15, 23.42, X1, 26.30)])
+    for yy, sens in ((26.225, 1), (19.015, -1)):                                 # façades vitrées nord et sud
+        for k in (-0.04, 0.0, 0.04):
+            msp.add_line((X0 + 0.3, yy + k), (X1 - 0.3, yy + k), dxfattribs={"layer": "A-FENETRES"})
+    porte(msp, X1 - 0.075, 21.82, X1 - 0.075, 22.62, X1 + 0.725, 21.82)          # double porte sur l'extérieur (est)
+    porte(msp, X1 - 0.075, 23.42, X1 - 0.075, 22.62, X1 + 0.725, 23.42)
+    for x in (X0 + 7.60,):                                                     # trame de la verrière (repère)
+        msp.add_line((x, 19.09), (x, 26.15), dxfattribs={"layer": "A-ANNOTATIONS"})
+    texte(msp, "A-SALLES-TEXTE", "Extension de l'accueil – verrière", (X0 + X1) / 2, 23.0, 0.30)
+    texte(msp, "A-ANNOTATIONS", "Verrière existante (DOE : expositions - rencontres) — état à vérifier sur site", (X0 + X1) / 2, 19.7, 0.22)
+    zone(msp, [(X0 + 0.05, 19.15), (X1 - 0.2, 19.15), (X1 - 0.2, 26.1), (X0 + 0.05, 26.1)], (143, 160, 126))
 
     for t in msp.query('TEXT[layer=="A-CARTOUCHE"]'):
         if "PROJET" in t.dxf.text:

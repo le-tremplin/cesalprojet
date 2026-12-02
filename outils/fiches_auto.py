@@ -460,6 +460,19 @@ def fiche(l):
     for k in list(E):
         if not E[k]:
             E[k] = "[À vérifier sur site]" if k in ("pmr", "capacite") and f not in ("gaine", "vo", "vbvh") else E[k]
+    if "verrière" in l["nom"].lower() and f == "hall":                     # extension de l'accueil sous verrière existante
+        E["fonction_actuelle"] = "[Plan] Extension du hall d'accueil sous verrière (DOE : « expositions - rencontres »)"
+        E["fonction_future"] = "[Projet] Espace d'exposition et de rencontres, ouvert sur le hall d'exposition"
+        E["configuration"] = f"[Plan] {sS}, deux travées de 7,60 m sous verrière, façades nord et sud vitrées, double porte vers l'extérieur à l'est."
+        E["contraintes"] = "[À vérifier sur site] État de la verrière : vitrages, joints, étanchéité, structure porteuse, surchauffe l'été (protections solaires)."
+        B += [L("Menuiseries", "Diagnostic et révision de la verrière (joints, vitrages cassés, étanchéité)", S, "m²", 65, 20),
+              L("Aménagements spécifiques", "Protections solaires intérieures (stores toile) sous verrière", S, "m²", 55, 20),
+              L("Aménagements spécifiques", "Cimaises et rails d'accrochage pour expositions", 30, "ml", 45, 20)]
+        F["description"] = ("[Projet] Espace d'exposition et de rencontres dans le prolongement du hall d'exposition, sous la verrière existante : "
+                            "verrière révisée, stores intérieurs contre la surchauffe, cimaises d'accrochage, éclairage d'exposition ; "
+                            "la double porte est reste une sortie vers l'extérieur.")
+        F["travaux"] = "Diagnostic et révision de la verrière, protections solaires, cimaises, éclairage, sols et peinture."
+        hyp.append("Verrière supposée récupérable : un remplacement complet serait de l'ordre de 600 à 900 € HT/m².")
     B = [b for b in B if b["quantite"] and b["quantite"] > 0]
     return {"essentiel": E, "actuel": {k: v for k, v in A.items() if v}, "futur": {k: v for k, v in F.items() if v},
             "budget": {"tva": 20, "lignes": B, "hypotheses": " ".join(hyp + [AVERT])},

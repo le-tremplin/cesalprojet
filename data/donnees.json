@@ -1,5 +1,5 @@
 {
- "version": 23,
+ "version": 24,
  "majour": "2026-11-24",
  "site": {
   "nom": "Le Tremplin",
@@ -145,7 +145,7 @@
    "alt": "±0,00",
    "plan": {
     "vecto": "plans/rdc-haut.svg",
-    "w": 3472,
+    "w": 3830,
     "h": 3478,
     "source": "plans/cad/rdc-haut.dxf",
     "origine_m": [
@@ -1441,32 +1441,8 @@
       2137.1
      ],
      [
-      2012.6,
+      2015.9,
       2094.9
-     ],
-     [
-      2136.1,
-      2094.9
-     ],
-     [
-      2139.8,
-      2097.8
-     ],
-     [
-      2141.3,
-      2143.4
-     ],
-     [
-      2191.1,
-      2094.2
-     ],
-     [
-      2241.0,
-      2143.4
-     ],
-     [
-      2242.5,
-      2097.8
      ],
      [
       2301.7,
@@ -1901,10 +1877,6 @@
      [
       2519.8,
       3363.6
-     ],
-     [
-      2377.6,
-      3368.0
      ],
      [
       2215.6,
@@ -5888,19 +5860,15 @@
       1869.5
      ],
      [
-      2130.4,
-      2089.2
+      2064.8,
+      2023.6
      ],
      [
-      2011.1,
-      2089.2
+      1989.6,
+      2111.9
      ],
      [
-      1994.3,
-      2116.6
-     ],
-     [
-      1967.8,
+      1967.5,
       2090.6
      ],
      [
@@ -5918,14 +5886,14 @@
     ]
    },
    "resume": "",
-   "surface": "21,8 m²",
+   "surface": "21,3 m²",
    "acces": "",
    "equipements": [],
    "coupure": [],
    "risques": [],
    "projet": "",
    "source": "Plan vectoriel rdc-haut.dxf",
-   "remarques": "",
+   "remarques": "Angle sud-est corrigé d'après le DOE annoté : pan vitré en biais jusqu'au voile de la bande « entrée locaux pédagogiques » ; le petit triangle est extérieur (sous l'auvent) ; la double porte dessinée au bas de la bande était un voile existant.",
    "photo": null,
    "lien": null,
    "salleCad": "Accueil",
@@ -6991,7 +6959,7 @@
       2084.4
      ],
      [
-      2947.1,
+      2945.0,
       2089.2
      ],
      [
@@ -7045,10 +7013,6 @@
     "type": "poly",
     "points": [
      [
-      1486.3,
-      262.3
-     ],
-     [
       1331.0,
       262.3
      ],
@@ -7059,6 +7023,10 @@
      [
       1486.3,
       147.0
+     ],
+     [
+      1486.3,
+      262.3
      ]
     ]
    },
@@ -23437,6 +23405,48 @@
    "photo": null,
    "lien": null,
    "salleCad": "Studio 431"
+  },
+  {
+   "id": "extension-de-l-accueil-verriere-rdc-haut",
+   "nom": "Extension de l'accueil – verrière",
+   "niveau": "rdc-haut",
+   "batiment": "Bât. 1",
+   "categorie": "circulation",
+   "fiabilite": "C",
+   "qr": false,
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2961.0,
+      2445.0
+     ],
+     [
+      2961.0,
+      2097.5
+     ],
+     [
+      3708.5,
+      2097.5
+     ],
+     [
+      3708.5,
+      2445.0
+     ]
+    ]
+   },
+   "resume": "Extension du hall d'accueil sous la verrière existante (DOE : « expositions - rencontres »), deux travées de 7,60 m dans le prolongement du hall d'exposition.",
+   "surface": "103,9 m²",
+   "acces": "",
+   "equipements": [],
+   "coupure": [],
+   "risques": [],
+   "projet": "Espace d'exposition et de rencontres, ouvert sur le hall d'exposition (espace public).",
+   "source": "Plan vectoriel rdc-haut.dxf",
+   "remarques": "Oubliée dans la première version du plan, ajoutée d'après le DOE annoté par le groupe. État de la verrière (vitrages, étanchéité, structure) à vérifier sur site ; ouverture du hall d'exposition sur la verrière à confirmer.",
+   "photo": null,
+   "lien": null,
+   "salleCad": "Extension de l'accueil – verrière"
   }
  ],
  "zonesProjet": [
@@ -25198,6 +25208,35 @@
      [
       2840.0,
       2085.0
+     ]
+    ]
+   },
+   "texte": "",
+   "source": "Plan vectoriel rdc-haut.dxf (calque A-ZONES-PROJET)"
+  },
+  {
+   "id": "p-extension-de-l-accueil-verriere-rdc-haut",
+   "niveau": "rdc-haut",
+   "nom": "Extension de l'accueil – verrière",
+   "categorie": "circulation",
+   "forme": {
+    "type": "poly",
+    "points": [
+     [
+      2961.0,
+      2445.0
+     ],
+     [
+      2961.0,
+      2097.5
+     ],
+     [
+      3708.5,
+      2097.5
+     ],
+     [
+      3708.5,
+      2445.0
      ]
     ]
    },
